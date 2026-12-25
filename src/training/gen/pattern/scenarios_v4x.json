@@ -1,0 +1,7 @@
+{"note": "v4: what v3-mix-long misses (switches, lone risers, half-time, dropped beats, sparse music) plus decoys and static stretches",
+ "max_per_track": 3,
+ "scenarios": {"groove_switch": 0.5, "hat_only_switch": 0.2, "bass_only_switch": 0.25, "pitch_only_switch": 0.15,
+  "single_device_build": 0.3, "drumless_build": 0.2, "slow_build": 0.1, "fakeout_drop": 0.12, "anti_drop": 0.1, "cut_off_build": 0.12,
+  "decoy_mix_move": 0.2, "decoy_swell": 0.12, "decoy_filter": 0.2, "decoy_fill": 0.1, "swap_same_bar": 0.2, "staggered_entries": 0.1,
+  "dropped_beat": 0.2, "pause": 0.15, "two_bar_pattern": 0.15, "halftime_feel": 0.25, "doubletime_feel": 0.1, "static_stretch": 0.12, "busy_stretch": 0.12},
+ "by_genre": {"pop": {"acoustic_lineup": 0.4}, "band": {"acoustic_lineup": 0.35}}}

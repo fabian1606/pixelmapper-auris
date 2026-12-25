@@ -1,0 +1,16 @@
+files 629 good, 0 bad []
+kinds Counter({'real': 587, 'control': 28, 'repeat': 14}) | share of excerpts heard: median 1.0 min 0.95
+real songs per genre Counter({'hiphop': 100, 'pop': 100, 'band': 100, 'techno': 98, 'house': 65, 'dnb': 40, 'quiet': 28, 'vocal': 28, 'slowbuild': 28}) | genre named as the archive does 49%
+events per minute {'switch': 3.2, 'deviation': 1.99, 'enter': 3.54, 'leave': 2.38, 'release': 1.04}
+hidden controls (exact labels = reference): 28 songs, Tension r pooled 0.83, median 0.71
+   switch     reference  169, judge  393, agree  128 (chance 39) | of the judge's 33% right, 76% of the reference found
+   deviation  reference  535, judge  231, agree  157 (chance 72) | of the judge's 68% right, 29% of the reference found
+   enter      reference  306, judge  338, agree  200 (chance 58) | of the judge's 59% right, 65% of the reference found
+   leave      reference  265, judge  252, agree  153 (chance 40) | of the judge's 61% right, 58% of the reference found
+   release    reference  246, judge   95, agree   73 (chance 14) | of the judge's 77% right, 30% of the reference found
+same song twice (first = reference): 14 songs, Tension r pooled 0.82, median 0.85
+   switch     reference  175, judge  202, agree  145 (chance 51) | of the judge's 72% right, 83% of the reference found
+   deviation  reference  119, judge  136, agree   75 (chance 23) | of the judge's 55% right, 63% of the reference found
+   enter      reference  181, judge  196, agree  123 (chance 41) | of the judge's 63% right, 68% of the reference found
+   leave      reference  107, judge  123, agree   75 (chance 18) | of the judge's 61% right, 70% of the reference found
+   release    reference   70, judge   73, agree   59 (chance 8) | of the judge's 81% right, 84% of the reference found

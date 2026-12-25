@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pattern model — live</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="livepage">
+<header>
+  <h1>Pattern model <span class="muted">— live</span></h1>
+  <span class="spacer"></span>
+  <a href="./" class="link">Listening check</a>
+  <a href="review.html" class="link">Review mode</a>
+  <button id="theme" type="button">Theme</button>
+</header>
+<main>
+  <div id="setup">
+    <button id="go" type="button" class="primary">Start</button>
+    <label>Source <select id="source"></select></label>
+    <label>Model <select id="run"></select></label>
+    <label>Sweep <input id="sweep" type="number" min="5" max="600" step="5" value="30"> seconds</label>
+    <button id="rec" type="button" title="Stores what is playing on this Mac only. Press the space bar wherever the light should have reacted.">Record</button>
+    <div id="meter" title="Input level"><span></span></div>
+    <span id="status" class="muted" role="status"></span>
+    <span id="recinfo" class="muted" role="status"></span>
+  </div>
+  <p id="error" role="alert"></p>
+  <div id="beatstrip" aria-label="Bar and beat"></div>
+  <div id="live" aria-label="Live strip"></div>
+  <div id="stack">
+    <canvas id="lanes"></canvas>
+    <canvas id="cursor"></canvas>
+  </div>
+  <div id="panels"><section id="controls" aria-label="Sensitivity"></section></div>
+</main>
+<script type="module" src="live.js"></script>
+</body>
+</html>

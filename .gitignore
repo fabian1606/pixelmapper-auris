@@ -1,0 +1,9 @@
+# The data folder is a link to about 280 GB of audio, features and checkpoints (DATA.md).
+/data
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+.venv/
+node_modules/
+.DS_Store

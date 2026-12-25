@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pattern model — review</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="review">
+<header>
+  <h1>Pattern model <span class="muted">— review</span></h1>
+  <span id="progress" class="muted"></span>
+  <span class="spacer"></span>
+  <a href="./" class="link">Open the full viewer</a>
+  <button id="theme" type="button">Theme</button>
+</header>
+<div id="bar"><div id="bar-fill"></div></div>
+<main id="review">
+  <section id="start" class="card">
+    <h2>Listen and judge</h2>
+    <p>Short excerpts of real music play by themselves. You answer one question with one key; the next follows.
+       You never see what the model thinks before you answer. “Unsure” is a useful answer.</p>
+    <div class="modes">
+      <div class="mode">
+        <h3>Five minutes</h3>
+        <p>25 excerpts, picked where the model versions disagree or are unsure, plus 5 random ones.</p>
+        <button id="begin" type="button" class="primary">Start <kbd>Enter</kbd></button>
+        <p id="today" class="muted"></p>
+      </div>
+      <div class="mode">
+        <h3>Foundation session <span class="muted">— about two hours, once</span></h3>
+        <p>Eight blocks of about 15 minutes with breaks: half tapping along to whole tracks while tension builds,
+           half excerpt questions. You can stop after any item and continue later; nothing is lost.</p>
+        <button id="foundation" type="button" disabled>Not ready yet</button>
+        <p id="foundation-info" class="muted"></p>
+      </div>
+    </div>
+  </section>
+  <section id="item" class="card" hidden>
+    <p id="track" class="muted"></p>
+    <h2 id="question"></h2>
+    <div id="strips"></div>
+    <div id="answers"></div>
+    <p class="row2"><button type="button" id="replay">Replay <kbd>R</kbd></button>
+      <button type="button" id="bad" title="The excerpt is cut wrongly or the question makes no sense here">Bad question <kbd>B</kbd></button>
+      <span id="reveal" class="muted"></span></p>
+  </section>
+  <section id="tap" class="card" hidden>
+    <p id="tap-track" class="muted"></p>
+    <h2 id="tap-title">Hold a key while tension is building</h2>
+    <p id="tap-help"></p>
+    <canvas id="tap-strip"></canvas>
+    <div id="tap-keys">
+      <span class="keycap" data-key="build"><kbd>F</kbd> building</span>
+      <span class="keycap" data-key="strong"><kbd>J</kbd> building strongly</span>
+      <span class="keycap" data-key="release"><kbd>Space</kbd> it releases now</span>
+    </div>
+    <p class="row2"><button type="button" id="tap-go" class="primary">Start <kbd>Enter</kbd></button>
+      <button type="button" id="tap-redo" hidden>Redo this track <kbd>R</kbd></button>
+      <span id="tap-status" class="muted"></span></p>
+  </section>
+  <section id="pause" class="card" hidden>
+    <h2 id="pause-title">Block done</h2>
+    <p id="pause-text"></p>
+    <button id="continue" type="button" class="primary">Continue <kbd>Enter</kbd></button>
+  </section>
+  <section id="done" class="card" hidden>
+    <h2 id="done-title">Done for today</h2>
+    <p id="done-text"></p>
+    <p><button id="more" type="button">Ten more</button> <a class="link" href="./">Open the full viewer</a></p>
+    <div id="dashboard"></div>
+  </section>
+  <audio id="audio" preload="auto"></audio>
+  <p id="error" role="alert"></p>
+</main>
+<script type="module" src="review.js"></script>
+</body>
+</html>

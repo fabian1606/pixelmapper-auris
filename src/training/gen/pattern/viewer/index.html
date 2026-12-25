@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pattern model — listening check</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Pattern model <span class="muted">— listening check</span></h1>
+  <label class="muted" for="run">Model</label>
+  <select id="run" title="Compare model versions on the same track; the position stays"></select>
+  <span id="model-info" class="muted"></span>
+  <span class="spacer"></span>
+  <a href="live.html" class="link" title="Analyse what is playing right now">Live</a>
+  <a href="review.html" class="link" title="Short excerpts, one question each">Review mode</a>
+  <button id="theme" type="button" title="Switch between light and dark">Theme</button>
+</header>
+<div id="layout">
+  <aside id="tracks" aria-label="Tracks"></aside>
+  <main>
+    <div id="head">
+      <h2 id="title">Loading…</h2>
+      <p id="subtitle" class="muted"></p>
+    </div>
+    <div id="transport">
+      <button id="play" type="button" class="primary">Play</button>
+      <span id="clock">0:00.0</span>
+      <span id="now-state" class="chip"></span>
+      <span class="spacer"></span>
+      <span class="muted hint">Click a lane to jump there · pinch or Ctrl + wheel to zoom · drag in “Whole track” to pick a region · Space plays</span>
+      <button id="fit" type="button">Show whole track</button>
+    </div>
+    <div id="beatstrip" aria-label="Bar and beat"></div>
+    <audio id="audio" preload="auto"></audio>
+    <div id="live" aria-label="Live strip"></div>
+    <canvas id="overview" height="44"></canvas>
+    <div id="stack">
+      <canvas id="lanes"></canvas>
+      <canvas id="cursor"></canvas>
+    </div>
+    <div id="legend" class="muted"></div>
+    <div id="panels">
+      <section id="controls" aria-label="Sensitivity"></section>
+      <section id="feedback" aria-label="Your judgement"></section>
+    </div>
+    <p id="error" role="alert"></p>
+  </main>
+</div>
+<div id="menu" hidden></div>
+<script type="module" src="app.js"></script>
+</body>
+</html>

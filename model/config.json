@@ -1,0 +1,98 @@
+{
+ "name": "v9.1",
+ "sample_rate": 22050,
+ "hop": 1024,
+ "mel_bands": 80,
+ "channels": [
+  "beat",
+  "downbeat",
+  "section",
+  "switch",
+  "fill",
+  "enter",
+  "leave",
+  "release",
+  "size.switch",
+  "size.fill",
+  "size.enter",
+  "size.leave",
+  "size.release",
+  "fade",
+  "state.groove",
+  "state.breakdown",
+  "state.buildup",
+  "state.drop",
+  "state.silence",
+  "energy",
+  "tension",
+  "same1",
+  "same4",
+  "age"
+ ],
+ "state_channels": [
+  14,
+  19
+ ],
+ "thresholds": {
+  "switch": 0.55,
+  "fill": 0.5,
+  "enter": 0.5,
+  "leave": 0.65,
+  "release": 0.5,
+  "section": 0.8
+ },
+ "fall": 0.6,
+ "gap": {
+  "section": 2.0
+ },
+ "pattern": {
+  "stem_channels": 16,
+  "fast_channels": 144,
+  "fast_dilations": [
+   1,
+   2,
+   4,
+   8,
+   16,
+   32,
+   64
+  ],
+  "slow_channels": 208,
+  "slow_dilations": [
+   1,
+   2,
+   4,
+   8,
+   16,
+   32
+  ],
+  "head_channels": 128,
+  "kernel": 3,
+  "lag_channels": 160,
+  "wide": 192
+ },
+ "grid": {
+  "stem_channels": 12,
+  "fast_channels": 112,
+  "fast_dilations": [
+   1,
+   2,
+   4,
+   8,
+   16,
+   32,
+   64
+  ],
+  "slow_channels": 136,
+  "slow_dilations": [
+   1,
+   2,
+   4,
+   8,
+   16,
+   32
+  ],
+  "head_channels": 96,
+  "kernel": 3
+ }
+}

@@ -1,0 +1,5426 @@
+{
+ "n_tracks": 339,
+ "n_dev": 168,
+ "n_test": 171,
+ "tolerance_s": 3.0,
+ "runs": {
+  "v3-mix-long": {
+   "test, in sync": {
+    "tracks": 112,
+    "minutes": 570.0,
+    "tension_episodes": {
+     "n": 383,
+     "share_in_build": 0.436,
+     "outside_n": 216,
+     "outside_ending_at_a_mark": 0.213,
+     "outside_peak_median": 0.39,
+     "inside_peak_median": 0.61
+    },
+    "builds": {
+     "n": 211,
+     "tension_inside": 0.166,
+     "tension_outside": 0.082,
+     "auc": 0.67,
+     "auc_shifted": 0.49,
+     "rise_inside": 0.137,
+     "rise_shifted": -0.002
+    },
+    "drops": {
+     "n": 147,
+     "tension_raised_before": 0.81,
+     "shifted": 0.333,
+     "lead_s_median": 1.2,
+     "lead_s_p25_p75": [
+      -0.0,
+      4.2
+     ]
+    },
+    "release_vs_drop": {
+     "n_ref": 147,
+     "recall": 0.762,
+     "recall_shifted": 0.276,
+     "precision": 0.063,
+     "precision_shifted": 0.023,
+     "cues_per_min": 3.14,
+     "delay_median_s": -0.1,
+     "delay_p90_s": 1.18
+    },
+    "enter_vs_break_end": {
+     "n_ref": 131,
+     "recall": 0.634,
+     "recall_shifted": 0.192,
+     "precision": 0.058,
+     "precision_shifted": 0.017,
+     "cues_per_min": 2.53,
+     "delay_median_s": 0.47,
+     "delay_p90_s": 1.87
+    },
+    "leave_vs_break_start": {
+     "n_ref": 131,
+     "recall": 0.718,
+     "recall_shifted": 0.226,
+     "precision": 0.057,
+     "precision_shifted": 0.018,
+     "cues_per_min": 2.9,
+     "delay_median_s": 0.63,
+     "delay_p90_s": 1.8
+    },
+    "enter_vs_drop": {
+     "n_ref": 147,
+     "recall": 0.707,
+     "recall_shifted": 0.241,
+     "precision": 0.072,
+     "precision_shifted": 0.025,
+     "cues_per_min": 2.53,
+     "delay_median_s": 0.16,
+     "delay_p90_s": 1.64
+    }
+   },
+   "dev, in sync": {
+    "tracks": 111,
+    "minutes": 571.7,
+    "tension_episodes": {
+     "n": 453,
+     "share_in_build": 0.419,
+     "outside_n": 263,
+     "outside_ending_at_a_mark": 0.232,
+     "outside_peak_median": 0.43,
+     "inside_peak_median": 0.61
+    },
+    "builds": {
+     "n": 201,
+     "tension_inside": 0.182,
+     "tension_outside": 0.083,
+     "auc": 0.702,
+     "auc_shifted": 0.484,
+     "rise_inside": 0.153,
+     "rise_shifted": -0.002
+    },
+    "drops": {
+     "n": 154,
+     "tension_raised_before": 0.838,
+     "shifted": 0.311,
+     "lead_s_median": 2.7,
+     "lead_s_p25_p75": [
+      0.6,
+      6.7
+     ]
+    },
+    "release_vs_drop": {
+     "n_ref": 154,
+     "recall": 0.812,
+     "recall_shifted": 0.308,
+     "precision": 0.07,
+     "precision_shifted": 0.027,
+     "cues_per_min": 3.11,
+     "delay_median_s": -0.29,
+     "delay_p90_s": 1.43
+    },
+    "enter_vs_break_end": {
+     "n_ref": 127,
+     "recall": 0.693,
+     "recall_shifted": 0.218,
+     "precision": 0.061,
+     "precision_shifted": 0.019,
+     "cues_per_min": 2.51,
+     "delay_median_s": 0.71,
+     "delay_p90_s": 1.7
+    },
+    "leave_vs_break_start": {
+     "n_ref": 127,
+     "recall": 0.772,
+     "recall_shifted": 0.247,
+     "precision": 0.06,
+     "precision_shifted": 0.019,
+     "cues_per_min": 2.87,
+     "delay_median_s": 0.41,
+     "delay_p90_s": 1.69
+    },
+    "enter_vs_drop": {
+     "n_ref": 154,
+     "recall": 0.786,
+     "recall_shifted": 0.242,
+     "precision": 0.084,
+     "precision_shifted": 0.026,
+     "cues_per_min": 2.51,
+     "delay_median_s": -0.11,
+     "delay_p90_s": 1.51
+    }
+   },
+   "dev, misaligned": {
+    "tracks": 11,
+    "minutes": 52.7,
+    "tension_episodes": {
+     "n": 15,
+     "share_in_build": 0.8,
+     "outside_n": 3,
+     "outside_ending_at_a_mark": 0.333,
+     "outside_peak_median": 0.38,
+     "inside_peak_median": 0.58
+    },
+    "builds": {
+     "n": 21,
+     "tension_inside": 0.146,
+     "tension_outside": 0.067,
+     "auc": 0.7,
+     "auc_shifted": 0.48,
+     "rise_inside": 0.113,
+     "rise_shifted": 0.009
+    },
+    "drops": {
+     "n": 19,
+     "tension_raised_before": 0.842,
+     "shifted": 0.279,
+     "lead_s_median": 2.9,
+     "lead_s_p25_p75": [
+      1.9,
+      4.0
+     ]
+    },
+    "release_vs_drop": {
+     "n_ref": 19,
+     "recall": 0.789,
+     "recall_shifted": 0.326,
+     "precision": 0.082,
+     "precision_shifted": 0.034,
+     "cues_per_min": 3.49,
+     "delay_median_s": -0.79,
+     "delay_p90_s": 2.49
+    },
+    "enter_vs_break_end": {
+     "n_ref": 7,
+     "recall": 0.571,
+     "recall_shifted": 0.243,
+     "precision": 0.029,
+     "precision_shifted": 0.013,
+     "cues_per_min": 2.58,
+     "delay_median_s": 1.39,
+     "delay_p90_s": 2.39
+    },
+    "leave_vs_break_start": {
+     "n_ref": 7,
+     "recall": 0.714,
+     "recall_shifted": 0.25,
+     "precision": 0.039,
+     "precision_shifted": 0.014,
+     "cues_per_min": 2.41,
+     "delay_median_s": 0.05,
+     "delay_p90_s": 0.37
+    },
+    "enter_vs_drop": {
+     "n_ref": 19,
+     "recall": 0.842,
+     "recall_shifted": 0.258,
+     "precision": 0.118,
+     "precision_shifted": 0.036,
+     "cues_per_min": 2.58,
+     "delay_median_s": -0.36,
+     "delay_p90_s": 2.48
+    }
+   },
+   "misaligned": {
+    "tracks": 23,
+    "minutes": 106.4,
+    "tension_episodes": {
+     "n": 57,
+     "share_in_build": 0.596,
+     "outside_n": 23,
+     "outside_ending_at_a_mark": 0.13,
+     "outside_peak_median": 0.51,
+     "inside_peak_median": 0.58
+    },
+    "builds": {
+     "n": 44,
+     "tension_inside": 0.16,
+     "tension_outside": 0.072,
+     "auc": 0.694,
+     "auc_shifted": 0.486,
+     "rise_inside": 0.133,
+     "rise_shifted": -0.001
+    },
+    "drops": {
+     "n": 39,
+     "tension_raised_before": 0.846,
+     "shifted": 0.296,
+     "lead_s_median": 2.7,
+     "lead_s_p25_p75": [
+      0.6,
+      3.8
+     ]
+    },
+    "release_vs_drop": {
+     "n_ref": 39,
+     "recall": 0.692,
+     "recall_shifted": 0.315,
+     "precision": 0.074,
+     "precision_shifted": 0.034,
+     "cues_per_min": 3.44,
+     "delay_median_s": -0.05,
+     "delay_p90_s": 2.31
+    },
+    "enter_vs_break_end": {
+     "n_ref": 21,
+     "recall": 0.619,
+     "recall_shifted": 0.26,
+     "precision": 0.049,
+     "precision_shifted": 0.02,
+     "cues_per_min": 2.51,
+     "delay_median_s": 0.98,
+     "delay_p90_s": 2.14
+    },
+    "leave_vs_break_start": {
+     "n_ref": 21,
+     "recall": 0.476,
+     "recall_shifted": 0.205,
+     "precision": 0.041,
+     "precision_shifted": 0.018,
+     "cues_per_min": 2.26,
+     "delay_median_s": 0.19,
+     "delay_p90_s": 1.64
+    },
+    "enter_vs_drop": {
+     "n_ref": 39,
+     "recall": 0.769,
+     "recall_shifted": 0.215,
+     "precision": 0.112,
+     "precision_shifted": 0.031,
+     "cues_per_min": 2.51,
+     "delay_median_s": 0.36,
+     "delay_p90_s": 2.25
+    }
+   },
+   "dev, no evidence": {
+    "tracks": 5,
+    "minutes": 25.9,
+    "tension_episodes": {
+     "n": 15,
+     "share_in_build": 0.133,
+     "outside_n": 13,
+     "outside_ending_at_a_mark": 0.077,
+     "outside_peak_median": 0.36,
+     "inside_peak_median": 0.54
+    },
+    "builds": {
+     "n": 5,
+     "tension_inside": 0.114,
+     "tension_outside": 0.083,
+     "auc": 0.542,
+     "auc_shifted": 0.506,
+     "rise_inside": 0.11,
+     "rise_shifted": -0.017
+    },
+    "drops": {
+     "n": 0,
+     "tension_raised_before": 0.0,
+     "shifted": 0.0,
+     "lead_s_median": null,
+     "lead_s_p25_p75": null
+    },
+    "release_vs_drop": {
+     "n_ref": 0,
+     "recall": 0.0,
+     "recall_shifted": 0.0,
+     "precision": 0.0,
+     "precision_shifted": 0.0,
+     "cues_per_min": 3.44,
+     "delay_median_s": null,
+     "delay_p90_s": null
+    },
+    "enter_vs_break_end": {
+     "n_ref": 3,
+     "recall": 0.667,
+     "recall_shifted": 0.15,
+     "precision": 0.034,
+     "precision_shifted": 0.008,
+     "cues_per_min": 2.24,
+     "delay_median_s": 1.17,
+     "delay_p90_s": 1.23
+    },
+    "leave_vs_break_start": {
+     "n_ref": 3,
+     "recall": 0.667,
+     "recall_shifted": 0.283,
+     "precision": 0.021,
+     "precision_shifted": 0.009,
+     "cues_per_min": 3.67,
+     "delay_median_s": 2.27,
+     "delay_p90_s": 2.27
+    },
+    "enter_vs_drop": {
+     "n_ref": 0,
+     "recall": 0.0,
+     "recall_shifted": 0.0,
+     "precision": 0.0,
+     "precision_shifted": 0.0,
+     "cues_per_min": 2.24,
+     "delay_median_s": null,
+     "delay_p90_s": null
+    }
+   },
+   "no evidence": {
+    "tracks": 11,
+    "minutes": 54.1,
+    "tension_episodes": {
+     "n": 28,
+     "share_in_build": 0.321,
+     "outside_n": 19,
+     "outside_ending_at_a_mark": 0.158,
+     "outside_peak_median": 0.35,
+     "inside_peak_median": 0.47
+    },
+    "builds": {
+     "n": 12,
+     "tension_inside": 0.175,
+     "tension_outside": 0.093,
+     "auc": 0.674,
+     "auc_shifted": 0.462,
+     "rise_inside": 0.128,
+     "rise_shifted": -0.019
+    },
+    "drops": {
+     "n": 0,
+     "tension_raised_before": 0.0,
+     "shifted": 0.0,
+     "lead_s_median": null,
+     "lead_s_p25_p75": null
+    },
+    "release_vs_drop": {
+     "n_ref": 0,
+     "recall": 0.0,
+     "recall_shifted": 0.0,
+     "precision": 0.0,
+     "precision_shifted": 0.0,
+     "cues_per_min": 2.72,
+     "delay_median_s": null,
+     "delay_p90_s": null
+    },
+    "enter_vs_break_end": {
+     "n_ref": 6,
+     "recall": 0.833,
+     "recall_shifted": 0.117,
+     "precision": 0.05,
+     "precision_shifted": 0.007,
+     "cues_per_min": 1.85,
+     "delay_median_s": -0.34,
+     "delay_p90_s": 1.18
+    },
+    "leave_vs_break_start": {
+     "n_ref": 6,
+     "recall": 0.667,
+     "recall_shifted": 0.217,
+     "precision": 0.02,
+     "precision_shifted": 0.007,
+     "cues_per_min": 3.62,
+     "delay_median_s": 0.75,
+     "delay_p90_s": 2.27
+    },
+    "enter_vs_drop": {
+     "n_ref": 0,
+     "recall": 0.0,
+     "recall_shifted": 0.0,
+     "precision": 0.0,
+     "precision_shifted": 0.0,
+     "cues_per_min": 1.85,
+     "delay_median_s": null,
+     "delay_p90_s": null
+    }
+   },
+   "dev, doubtful": {
+    "tracks": 41,
+    "minutes": 195.3,
+    "tension_episodes": {
+     "n": 161,
+     "share_in_build": 0.366,
+     "outside_n": 102,
+     "outside_ending_at_a_mark": 0.196,
+     "outside_peak_median": 0.41,
+     "inside_peak_median": 0.57
+    },
+    "builds": {
+     "n": 65,
+     "tension_inside": 0.185,
+     "tension_outside": 0.085,
+     "auc": 0.695,
+     "auc_shifted": 0.485,
+     "rise_inside": 0.17,
+     "rise_shifted": 0.001
+    },
+    "drops": {
+     "n": 51,
+     "tension_raised_before": 0.745,
+     "shifted": 0.309,
+     "lead_s_median": 1.6,
+     "lead_s_p25_p75": [
+      0.5,
+      5.5
+     ]
+    },
+    "release_vs_drop": {
+     "n_ref": 51,
+     "recall": 0.725,
+     "recall_shifted": 0.304,
+     "precision": 0.06,
+     "precision_shifted": 0.025,
+     "cues_per_min": 3.13,
+     "delay_median_s": -1.28,
+     "delay_p90_s": 2.03
+    },
+    "enter_vs_break_end": {
+     "n_ref": 42,
+     "recall": 0.643,
+     "recall_shifted": 0.212,
+     "precision": 0.055,
+     "precision_shifted": 0.018,
+     "cues_per_min": 2.52,
+     "delay_median_s": 0.71,
+     "delay_p90_s": 1.86
+    },
+    "leave_vs_break_start": {
+     "n_ref": 42,
+     "recall": 0.548,
+     "recall_shifted": 0.193,
+     "precision": 0.047,
+     "precision_shifted": 0.016,
+     "cues_per_min": 2.53,
+     "delay_median_s": 0.66,
+     "delay_p90_s": 1.73
+    },
+    "enter_vs_drop": {
+     "n_ref": 51,
+     "recall": 0.647,
+     "recall_shifted": 0.229,
+     "precision": 0.067,
+     "precision_shifted": 0.024,
+     "cues_per_min": 2.52,
+     "delay_median_s": -0.89,
+     "delay_p90_s": 2.15
+    }
+   },
+   "doubtful": {
+    "tracks": 82,
+    "minutes": 395.6,
+    "tension_episodes": {
+     "n": 309,
+     "share_in_build": 0.369,
+     "outside_n": 195,
+     "outside_ending_at_a_mark": 0.179,
+     "outside_peak_median": 0.39,
+     "inside_peak_median": 0.57
+    },
+    "builds": {
+     "n": 127,
+     "tension_inside": 0.174,
+     "tension_outside": 0.082,
+     "auc": 0.694,
+     "auc_shifted": 0.483,
+     "rise_inside": 0.153,
+     "rise_shifted": -0.0
+    },
+    "drops": {
+     "n": 95,
+     "tension_raised_before": 0.747,
+     "shifted": 0.329,
+     "lead_s_median": 2.0,
+     "lead_s_p25_p75": [
+      0.0,
+      6.2
+     ]
+    },
+    "release_vs_drop": {
+     "n_ref": 95,
+     "recall": 0.684,
+     "recall_shifted": 0.313,
+     "precision": 0.05,
+     "precision_shifted": 0.023,
+     "cues_per_min": 3.26,
+     "delay_median_s": -0.57,
+     "delay_p90_s": 1.9
+    },
+    "enter_vs_break_end": {
+     "n_ref": 86,
+     "recall": 0.64,
+     "recall_shifted": 0.22,
+     "precision": 0.055,
+     "precision_shifted": 0.019,
+     "cues_per_min": 2.52,
+     "delay_median_s": 0.74,
+     "delay_p90_s": 1.83
+    },
+    "leave_vs_break_start": {
+     "n_ref": 86,
+     "recall": 0.593,
+     "recall_shifted": 0.208,
+     "precision": 0.05,
+     "precision_shifted": 0.017,
+     "cues_per_min": 2.59,
+     "delay_median_s": 0.52,
+     "delay_p90_s": 2.04
+    },
+    "enter_vs_drop": {
+     "n_ref": 95,
+     "recall": 0.579,
+     "recall_shifted": 0.236,
+     "precision": 0.055,
+     "precision_shifted": 0.022,
+     "cues_per_min": 2.52,
+     "delay_median_s": -0.56,
+     "delay_p90_s": 1.78
+    }
+   },
+   "test, doubtful": {
+    "tracks": 41,
+    "minutes": 200.2,
+    "tension_episodes": {
+     "n": 148,
+     "share_in_build": 0.372,
+     "outside_n": 93,
+     "outside_ending_at_a_mark": 0.161,
+     "outside_peak_median": 0.38,
+     "inside_peak_median": 0.58
+    },
+    "builds": {
+     "n": 62,
+     "tension_inside": 0.162,
+     "tension_outside": 0.08,
+     "auc": 0.693,
+     "auc_shifted": 0.481,
+     "rise_inside": 0.134,
+     "rise_shifted": -0.001
+    },
+    "drops": {
+     "n": 44,
+     "tension_raised_before": 0.75,
+     "shifted": 0.352,
+     "lead_s_median": 2.2,
+     "lead_s_p25_p75": [
+      0.0,
+      6.7
+     ]
+    },
+    "release_vs_drop": {
+     "n_ref": 44,
+     "recall": 0.636,
+     "recall_shifted": 0.324,
+     "precision": 0.041,
+     "precision_shifted": 0.021,
+     "cues_per_min": 3.39,
+     "delay_median_s": -0.18,
+     "delay_p90_s": 1.43
+    },
+    "enter_vs_break_end": {
+     "n_ref": 44,
+     "recall": 0.636,
+     "recall_shifted": 0.227,
+     "precision": 0.056,
+     "precision_shifted": 0.02,
+     "cues_per_min": 2.52,
+     "delay_median_s": 0.79,
+     "delay_p90_s": 1.78
+    },
+    "leave_vs_break_start": {
+     "n_ref": 44,
+     "recall": 0.636,
+     "recall_shifted": 0.222,
+     "precision": 0.053,
+     "precision_shifted": 0.018,
+     "cues_per_min": 2.65,
+     "delay_median_s": 0.18,
+     "delay_p90_s": 2.36
+    },
+    "enter_vs_drop": {
+     "n_ref": 44,
+     "recall": 0.5,
+     "recall_shifted": 0.243,
+     "precision": 0.044,
+     "precision_shifted": 0.021,
+     "cues_per_min": 2.52,
+     "delay_median_s": -0.22,
+     "delay_p90_s": 1.52
+    }
+   },
+   "test, misaligned": {
+    "tracks": 12,
+    "minutes": 53.7,
+    "tension_episodes": {
+     "n": 42,
+     "share_in_build": 0.524,
+     "outside_n": 20,
+     "outside_ending_at_a_mark": 0.1,
+     "outside_peak_median": 0.53,
+     "inside_peak_median": 0.56
+    },
+    "builds": {
+     "n": 23,
+     "tension_inside": 0.177,
+     "tension_outside": 0.078,
+     "auc": 0.687,
+     "auc_shifted": 0.493,
+     "rise_inside": 0.157,
+     "rise_shifted": -0.014
+    },
+    "drops": {
+     "n": 20,
+     "tension_raised_before": 0.85,
+     "shifted": 0.312,
+     "lead_s_median": 1.2,
+     "lead_s_p25_p75": [
+      0.1,
+      3.6
+     ]
+    },
+    "release_vs_drop": {
+     "n_ref": 20,
+     "recall": 0.6,
+     "recall_shifted": 0.305,
+     "precision": 0.066,
+     "precision_shifted": 0.034,
+     "cues_per_min": 3.39,
+     "delay_median_s": 0.83,
+     "delay_p90_s": 2.02
+    },
+    "enter_vs_break_end": {
+     "n_ref": 14,
+     "recall": 0.643,
+     "recall_shifted": 0.268,
+     "precision": 0.069,
+     "precision_shifted": 0.029,
+     "cues_per_min": 2.44,
+     "delay_median_s": 0.98,
+     "delay_p90_s": 1.64
+    },
+    "leave_vs_break_start": {
+     "n_ref": 14,
+     "recall": 0.357,
+     "recall_shifted": 0.182,
+     "precision": 0.044,
+     "precision_shifted": 0.022,
+     "cues_per_min": 2.12,
+     "delay_median_s": 0.34,
+     "delay_p90_s": 1.92
+    },
+    "enter_vs_drop": {
+     "n_ref": 20,
+     "recall": 0.7,
+     "recall_shifted": 0.175,
+     "precision": 0.107,
+     "precision_shifted": 0.027,
+     "cues_per_min": 2.44,
+     "delay_median_s": 0.76,
+     "delay_p90_s": 1.87
+    }
+   },
+   "test, no evidence": {
+    "tracks": 6,
+    "minutes": 28.2,
+    "tension_episodes": {
+     "n": 13,
+     "share_in_build": 0.538,
+     "outside_n": 6,
+     "outside_ending_at_a_mark": 0.333,
+     "outside_peak_median": 0.34,
+     "inside_peak_median": 0.47
+    },
+    "builds": {
+     "n": 7,
+     "tension_inside": 0.22,
+     "tension_outside": 0.1,
+     "auc": 0.773,
+     "auc_shifted": 0.428,
+     "rise_inside": 0.141,
+     "rise_shifted": -0.02
+    },
+    "drops": {
+     "n": 0,
+     "tension_raised_before": 0.0,
+     "shifted": 0.0,
+     "lead_s_median": null,
+     "lead_s_p25_p75": null
+    },
+    "release_vs_drop": {
+     "n_ref": 0,
+     "recall": 0.0,
+     "recall_shifted": 0.0,
+     "precision": 0.0,
+     "precision_shifted": 0.0,
+     "cues_per_min": 2.05,
+     "delay_median_s": null,
+     "delay_p90_s": null
+    },
+    "enter_vs_break_end": {
+     "n_ref": 3,
+     "recall": 1.0,
+     "recall_shifted": 0.083,
+     "precision": 0.071,
+     "precision_shifted": 0.006,
+     "cues_per_min": 1.49,
+     "delay_median_s": -0.89,
+     "delay_p90_s": -0.45
+    },
+    "leave_vs_break_start": {
+     "n_ref": 3,
+     "recall": 0.667,
+     "recall_shifted": 0.15,
+     "precision": 0.02,
+     "precision_shifted": 0.004,
+     "cues_per_min": 3.58,
+     "delay_median_s": -0.9,
+     "delay_p90_s": -0.8
+    },
+    "enter_vs_drop": {
+     "n_ref": 0,
+     "recall": 0.0,
+     "recall_shifted": 0.0,
+     "precision": 0.0,
+     "precision_shifted": 0.0,
+     "cues_per_min": 1.49,
+     "delay_median_s": null,
+     "delay_p90_s": null
+    }
+   }
+  },
+  "v4.1": {
+   "test, in sync": {
+    "tracks": 112,
+    "minutes": 570.0,
+    "tension_episodes": {
+     "n": 380,
+     "share_in_build": 0.445,
+     "outside_n": 211,
+     "outside_ending_at_a_mark": 0.227,
+     "outside_peak_median": 0.39,
+     "inside_peak_median": 0.58
+    },
+    "builds": {
+     "n": 211,
+     "tension_inside": 0.17,
+     "tension_outside": 0.085,
+     "auc": 0.684,
+     "auc_shifted": 0.49,
+     "rise_inside": 0.14,
+     "rise_shifted": -0.003
+    },
+    "drops": {
+     "n": 147,
+     "tension_raised_before": 0.782,
+     "shifted": 0.279,
+     "lead_s_median": 1.8,
+     "lead_s_p25_p75": [
+      0.1,
+      5.1
+     ]
+    },
+    "release_vs_drop": {
+     "n_ref": 147,
+     "recall": 0.735,
+     "recall_shifted": 0.286,
+     "precision": 0.062,
+     "precision_shifted": 0.024,
+     "cues_per_min": 3.04,
+     "delay_median_s": -0.07,
+     "delay_p90_s": 1.49
+    },
+    "enter_vs_break_end": {
+     "n_ref": 131,
+     "recall": 0.695,
+     "recall_shifted": 0.226,
+     "precision": 0.053,
+     "precision_shifted": 0.017,
+     "cues_per_min": 2.99,
+     "delay_median_s": 0.54,
+     "delay_p90_s": 1.83
+    },
+    "leave_vs_break_start": {
+     "n_ref": 131,
+     "recall": 0.771,
+     "recall_shifted": 0.255,
+     "precision": 0.054,
+     "precision_shifted": 0.018,
+     "cues_per_min": 3.29,
+     "delay_median_s": 0.35,
+     "delay_p90_s": 2.0
+    },
+    "enter_vs_drop": {
+     "n_ref": 147,
+     "recall": 0.755,
+     "recall_shifted": 0.277,
+     "precision": 0.065,
+     "precision_shifted": 0.024,
+     "cues_per_min": 2.99,
+     "delay_median_s": 0.11,
+     "delay_p90_s": 1.43
+    }
+   },
+   "dev, in sync": {
+    "tracks": 111,
+    "minutes": 571.7,
+    "tension_episodes": {
+     "n": 435,
+     "share_in_build": 0.446,
+     "outside_n": 241,
+     "outside_ending_at_a_mark": 0.224,
+     "outside_peak_median": 0.44,
+     "inside_peak_median": 0.6
+    },
+    "builds": {
+     "n": 201,
+     "tension_inside": 0.184,
+     "tension_outside": 0.086,
+     "auc": 0.717,
+     "auc_shifted": 0.482,
+     "rise_inside": 0.152,
+     "rise_shifted": -0.003
+    },
+    "drops": {
+     "n": 154,
+     "tension_raised_before": 0.857,
+     "shifted": 0.275,
+     "lead_s_median": 2.0,
+     "lead_s_p25_p75": [
+      0.6,
+      6.1
+     ]
+    },
+    "release_vs_drop": {
+     "n_ref": 154,
+     "recall": 0.805,
+     "recall_shifted": 0.307,
+     "precision": 0.07,
+     "precision_shifted": 0.027,
+     "cues_per_min": 3.12,
+     "delay_median_s": -0.37,
+     "delay_p90_s": 1.33
+    },
+    "enter_vs_break_end": {
+     "n_ref": 127,
+     "recall": 0.701,
+     "recall_shifted": 0.257,
+     "precision": 0.052,
+     "precision_shifted": 0.019,
+     "cues_per_min": 3.02,
+     "delay_median_s": 0.68,
+     "delay_p90_s": 1.66
+    },
+    "leave_vs_break_start": {
+     "n_ref": 127,
+     "recall": 0.78,
+     "recall_shifted": 0.283,
+     "precision": 0.051,
+     "precision_shifted": 0.019,
+     "cues_per_min": 3.38,
+     "delay_median_s": 0.25,
+     "delay_p90_s": 1.55
+    },
+    "enter_vs_drop": {
+     "n_ref": 154,
+     "recall": 0.831,
+     "recall_shifted": 0.294,
+     "precision": 0.074,
+     "precision_shifted": 0.026,
+     "cues_per_min": 3.02,
+     "delay_median_s": -0.17,
+     "delay_p90_s": 1.47
+    }
+   },
+   "dev, misaligned": {
+    "tracks": 11,
+    "minutes": 52.7,
+    "tension_episodes": {
+     "n": 19,
+     "share_in_build": 0.684,
+     "outside_n": 6,
+     "outside_ending_at_a_mark": 0.5,
+     "outside_peak_median": 0.45,
+     "inside_peak_median": 0.58
+    },
+    "builds": {
+     "n": 21,
+     "tension_inside": 0.147,
+     "tension_outside": 0.07,
+     "auc": 0.693,
+     "auc_shifted": 0.48,
+     "rise_inside": 0.115,
+     "rise_shifted": 0.009
+    },
+    "drops": {
+     "n": 19,
+     "tension_raised_before": 0.789,
+     "shifted": 0.253,
+     "lead_s_median": 2.8,
+     "lead_s_p25_p75": [
+      2.2,
+      4.0
+     ]
+    },
+    "release_vs_drop": {
+     "n_ref": 19,
+     "recall": 0.526,
+     "recall_shifted": 0.342,
+     "precision": 0.057,
+     "precision_shifted": 0.037,
+     "cues_per_min": 3.34,
+     "delay_median_s": -0.51,
+     "delay_p90_s": 2.29
+    },
+    "enter_vs_break_end": {
+     "n_ref": 7,
+     "recall": 0.571,
+     "recall_shifted": 0.264,
+     "precision": 0.025,
+     "precision_shifted": 0.012,
+     "cues_per_min": 2.98,
+     "delay_median_s": 0.95,
+     "delay_p90_s": 2.12
+    },
+    "leave_vs_break_start": {
+     "n_ref": 7,
+     "recall": 1.0,
+     "recall_shifted": 0.3,
+     "precision": 0.049,
+     "precision_shifted": 0.015,
+     "cues_per_min": 2.73,
+     "delay_median_s": 0.07,
+     "delay_p90_s": 0.99
+    },
+    "enter_vs_drop": {
+     "n_ref": 19,
+     "recall": 0.737,
+     "recall_shifted": 0.311,
+     "precision": 0.089,
+     "precision_shifted": 0.038,
+     "cues_per_min": 2.98,
+     "delay_median_s": 0.09,
+     "delay_p90_s": 1.87
+    }
+   },
+   "misaligned": {
+    "tracks": 23,
+    "minutes": 106.4,
+    "tension_episodes": {
+     "n": 60,
+     "share_in_build": 0.6,
+     "outside_n": 24,
+     "outside_ending_at_a_mark": 0.292,
+     "outside_peak_median": 0.5,
+     "inside_peak_median": 0.58
+    },
+    "builds": {
+     "n": 44,
+     "tension_inside": 0.158,
+     "tension_outside": 0.074,
+     "auc": 0.69,
+     "auc_shifted": 0.489,
+     "rise_inside": 0.138,
+     "rise_shifted": -0.001
+    },
+    "drops": {
+     "n": 39,
+     "tension_raised_before": 0.821,
+     "shifted": 0.253,
+     "lead_s_median": 2.5,
+     "lead_s_p25_p75": [
+      0.5,
+      3.7
+     ]
+    },
+    "release_vs_drop": {
+     "n_ref": 39,
+     "recall": 0.59,
+     "recall_shifted": 0.317,
+     "precision": 0.064,
+     "precision_shifted": 0.034,
+     "cues_per_min": 3.39,
+     "delay_median_s": -0.23,
+     "delay_p90_s": 2.14
+    },
+    "enter_vs_break_end": {
+     "n_ref": 21,
+     "recall": 0.667,
+     "recall_shifted": 0.276,
+     "precision": 0.043,
+     "precision_shifted": 0.018,
+     "cues_per_min": 3.04,
+     "delay_median_s": 0.93,
+     "delay_p90_s": 1.71
+    },
+    "leave_vs_break_start": {
+     "n_ref": 21,
+     "recall": 0.571,
+     "recall_shifted": 0.25,
+     "precision": 0.043,
+     "precision_shifted": 0.019,
+     "cues_per_min": 2.63,
+     "delay_median_s": 0.01,
+     "delay_p90_s": 1.61
+    },
+    "enter_vs_drop": {
+     "n_ref": 39,
+     "recall": 0.718,
+     "recall_shifted": 0.254,
+     "precision": 0.086,
+     "precision_shifted": 0.031,
+     "cues_per_min": 3.04,
+     "delay_median_s": 0.54,
+     "delay_p90_s": 2.18
+    }
+   },
+   "dev, no evidence": {
+    "tracks": 5,
+    "minutes": 25.9,
+    "tension_episodes": {
+     "n": 13,
+     "share_in_build": 0.077,
+     "outside_n": 12,
+     "outside_ending_at_a_mark": 0.167,
+     "outside_peak_median": 0.46,
+     "inside_peak_median": 0.66
+    },
+    "builds": {
+     "n": 5,
+     "tension_inside": 0.115,
+     "tension_outside": 0.086,
+     "auc": 0.535,
+     "auc_shifted": 0.496,
+     "rise_inside": 0.109,
+     "rise_shifted": -0.021
+    },
+    "drops": {
+     "n": 0,
+     "tension_raised_before": 0.0,
+     "shifted": 0.0,
+     "lead_s_median": null,
+     "lead_s_p25_p75": null
+    },
+    "release_vs_drop": {
+     "n_ref": 0,
+     "recall": 0.0,
+     "recall_shifted": 0.0,
+     "precision": 0.0,
+     "precision_shifted": 0.0,
+     "cues_per_min": 2.63,
+     "delay_median_s": null,
+     "delay_p90_s": null
+    },
+    "enter_vs_break_end": {
+     "n_ref": 3,
+     "recall": 0.667,
+     "recall_shifted": 0.3,
+     "precision": 0.029,
+     "precision_shifted": 0.013,
+     "cues_per_min": 2.71,
+     "delay_median_s": 1.31,
+     "delay_p90_s": 1.45
+    },
+    "leave_vs_break_start": {
+     "n_ref": 3,
+     "recall": 1.0,
+     "recall_shifted": 0.267,
+     "precision": 0.028,
+     "precision_shifted": 0.007,
+     "cues_per_min": 4.13,
+     "delay_median_s": 0.97,
+     "delay_p90_s": 1.1
+    },
+    "enter_vs_drop": {
+     "n_ref": 0,
+     "recall": 0.0,
+     "recall_shifted": 0.0,
+     "precision": 0.0,
+     "precision_shifted": 0.0,
+     "cues_per_min": 2.71,
+     "delay_median_s": null,
+     "delay_p90_s": null
+    }
+   },
+   "no evidence": {
+    "tracks": 11,
+    "minutes": 54.1,
+    "tension_episodes": {
+     "n": 25,
+     "share_in_build": 0.24,
+     "outside_n": 19,
+     "outside_ending_at_a_mark": 0.158,
+     "outside_peak_median": 0.4,
+     "inside_peak_median": 0.54
+    },
+    "builds": {
+     "n": 12,
+     "tension_inside": 0.166,
+     "tension_outside": 0.089,
+     "auc": 0.682,
+     "auc_shifted": 0.456,
+     "rise_inside": 0.126,
+     "rise_shifted": -0.019
+    },
+    "drops": {
+     "n": 0,
+     "tension_raised_before": 0.0,
+     "shifted": 0.0,
+     "lead_s_median": null,
+     "lead_s_p25_p75": null
+    },
+    "release_vs_drop": {
+     "n_ref": 0,
+     "recall": 0.0,
+     "recall_shifted": 0.0,
+     "precision": 0.0,
+     "precision_shifted": 0.0,
+     "cues_per_min": 2.18,
+     "delay_median_s": null,
+     "delay_p90_s": null
+    },
+    "enter_vs_break_end": {
+     "n_ref": 6,
+     "recall": 0.667,
+     "recall_shifted": 0.2,
+     "precision": 0.034,
+     "precision_shifted": 0.01,
+     "cues_per_min": 2.16,
+     "delay_median_s": 0.4,
+     "delay_p90_s": 1.38
+    },
+    "leave_vs_break_start": {
+     "n_ref": 6,
+     "recall": 0.833,
+     "recall_shifted": 0.242,
+     "precision": 0.023,
+     "precision_shifted": 0.007,
+     "cues_per_min": 3.94,
+     "delay_median_s": 0.66,
+     "delay_p90_s": 1.07
+    },
+    "enter_vs_drop": {
+     "n_ref": 0,
+     "recall": 0.0,
+     "recall_shifted": 0.0,
+     "precision": 0.0,
+     "precision_shifted": 0.0,
+     "cues_per_min": 2.16,
+     "delay_median_s": null,
+     "delay_p90_s": null
+    }
+   },
+   "dev, doubtful": {
+    "tracks": 41,
+    "minutes": 195.3,
+    "tension_episodes": {
+     "n": 153,
+     "share_in_build": 0.399,
+     "outside_n": 92,
+     "outside_ending_at_a_mark": 0.228,
+     "outside_peak_median": 0.44,
+     "inside_peak_median": 0.58
+    },
+    "builds": {
+     "n": 65,
+     "tension_inside": 0.196,
+     "tension_outside": 0.087,
+     "auc": 0.718,
+     "auc_shifted": 0.478,
+     "rise_inside": 0.174,
+     "rise_shifted": 0.002
+    },
+    "drops": {
+     "n": 51,
+     "tension_raised_before": 0.765,
+     "shifted": 0.254,
+     "lead_s_median": 3.2,
+     "lead_s_p25_p75": [
+      0.7,
+      8.8
+     ]
+    },
+    "release_vs_drop": {
+     "n_ref": 51,
+     "recall": 0.706,
+     "recall_shifted": 0.288,
+     "precision": 0.058,
+     "precision_shifted": 0.024,
+     "cues_per_min": 3.16,
+     "delay_median_s": -0.98,
+     "delay_p90_s": 2.06
+    },
+    "enter_vs_break_end": {
+     "n_ref": 42,
+     "recall": 0.762,
+     "recall_shifted": 0.242,
+     "precision": 0.055,
+     "precision_shifted": 0.018,
+     "cues_per_min": 2.95,
+     "delay_median_s": 0.63,
+     "delay_p90_s": 1.74
+    },
+    "leave_vs_break_start": {
+     "n_ref": 42,
+     "recall": 0.548,
+     "recall_shifted": 0.232,
+     "precision": 0.039,
+     "precision_shifted": 0.017,
+     "cues_per_min": 2.99,
+     "delay_median_s": 0.06,
+     "delay_p90_s": 1.66
+    },
+    "enter_vs_drop": {
+     "n_ref": 51,
+     "recall": 0.686,
+     "recall_shifted": 0.262,
+     "precision": 0.061,
+     "precision_shifted": 0.023,
+     "cues_per_min": 2.95,
+     "delay_median_s": -0.89,
+     "delay_p90_s": 2.09
+    }
+   },
+   "doubtful": {
+    "tracks": 82,
+    "minutes": 395.6,
+    "tension_episodes": {
+     "n": 304,
+     "share_in_build": 0.372,
+     "outside_n": 191,
+     "outside_ending_at_a_mark": 0.188,
+     "outside_peak_median": 0.4,
+     "inside_peak_median": 0.58
+    },
+    "builds": {
+     "n": 127,
+     "tension_inside": 0.18,
+     "tension_outside": 0.085,
+     "auc": 0.713,
+     "auc_shifted": 0.477,
+     "rise_inside": 0.154,
+     "rise_shifted": -0.0
+    },
+    "drops": {
+     "n": 95,
+     "tension_raised_before": 0.768,
+     "shifted": 0.273,
+     "lead_s_median": 2.6,
+     "lead_s_p25_p75": [
+      0.6,
+      8.4
+     ]
+    },
+    "release_vs_drop": {
+     "n_ref": 95,
+     "recall": 0.726,
+     "recall_shifted": 0.299,
+     "precision": 0.055,
+     "precision_shifted": 0.023,
+     "cues_per_min": 3.19,
+     "delay_median_s": -0.39,
+     "delay_p90_s": 1.94
+    },
+    "enter_vs_break_end": {
+     "n_ref": 86,
+     "recall": 0.733,
+     "recall_shifted": 0.253,
+     "precision": 0.053,
+     "precision_shifted": 0.018,
+     "cues_per_min": 3.02,
+     "delay_median_s": 0.62,
+     "delay_p90_s": 1.79
+    },
+    "leave_vs_break_start": {
+     "n_ref": 86,
+     "recall": 0.593,
+     "recall_shifted": 0.227,
+     "precision": 0.044,
+     "precision_shifted": 0.017,
+     "cues_per_min": 2.96,
+     "delay_median_s": 0.19,
+     "delay_p90_s": 1.72
+    },
+    "enter_vs_drop": {
+     "n_ref": 95,
+     "recall": 0.695,
+     "recall_shifted": 0.273,
+     "precision": 0.055,
+     "precision_shifted": 0.022,
+     "cues_per_min": 3.02,
+     "delay_median_s": -0.49,
+     "delay_p90_s": 2.01
+    }
+   },
+   "test, doubtful": {
+    "tracks": 41,
+    "minutes": 200.2,
+    "tension_episodes": {
+     "n": 151,
+     "share_in_build": 0.344,
+     "outside_n": 99,
+     "outside_ending_at_a_mark": 0.152,
+     "outside_peak_median": 0.38,
+     "inside_peak_median": 0.56
+    },
+    "builds": {
+     "n": 62,
+     "tension_inside": 0.163,
+     "tension_outside": 0.082,
+     "auc": 0.709,
+     "auc_shifted": 0.475,
+     "rise_inside": 0.132,
+     "rise_shifted": -0.003
+    },
+    "drops": {
+     "n": 44,
+     "tension_raised_before": 0.773,
+     "shifted": 0.295,
+     "lead_s_median": 1.6,
+     "lead_s_p25_p75": [
+      0.6,
+      6.9
+     ]
+    },
+    "release_vs_drop": {
+     "n_ref": 44,
+     "recall": 0.75,
+     "recall_shifted": 0.312,
+     "precision": 0.051,
+     "precision_shifted": 0.021,
+     "cues_per_min": 3.22,
+     "delay_median_s": 0.23,
+     "delay_p90_s": 1.71
+    },
+    "enter_vs_break_end": {
+     "n_ref": 44,
+     "recall": 0.705,
+     "recall_shifted": 0.265,
+     "precision": 0.05,
+     "precision_shifted": 0.019,
+     "cues_per_min": 3.08,
+     "delay_median_s": 0.62,
+     "delay_p90_s": 1.79
+    },
+    "leave_vs_break_start": {
+     "n_ref": 44,
+     "recall": 0.636,
+     "recall_shifted": 0.223,
+     "precision": 0.048,
+     "precision_shifted": 0.017,
+     "cues_per_min": 2.93,
+     "delay_median_s": 0.27,
+     "delay_p90_s": 1.79
+    },
+    "enter_vs_drop": {
+     "n_ref": 44,
+     "recall": 0.705,
+     "recall_shifted": 0.286,
+     "precision": 0.05,
+     "precision_shifted": 0.02,
+     "cues_per_min": 3.08,
+     "delay_median_s": 0.11,
+     "delay_p90_s": 1.71
+    }
+   },
+   "test, misaligned": {
+    "tracks": 12,
+    "minutes": 53.7,
+    "tension_episodes": {
+     "n": 41,
+     "share_in_build": 0.561,
+     "outside_n": 18,
+     "outside_ending_at_a_mark": 0.222,
+     "outside_peak_median": 0.51,
+     "inside_peak_median": 0.55
+    },
+    "builds": {
+     "n": 23,
+     "tension_inside": 0.173,
+     "tension_outside": 0.078,
+     "auc": 0.688,
+     "auc_shifted": 0.499,
+     "rise_inside": 0.165,
+     "rise_shifted": -0.014
+    },
+    "drops": {
+     "n": 20,
+     "tension_raised_before": 0.85,
+     "shifted": 0.253,
+     "lead_s_median": 1.2,
+     "lead_s_p25_p75": [
+      0.3,
+      3.6
+     ]
+    },
+    "release_vs_drop": {
+     "n_ref": 20,
+     "recall": 0.65,
+     "recall_shifted": 0.293,
+     "precision": 0.07,
+     "precision_shifted": 0.032,
+     "cues_per_min": 3.45,
+     "delay_median_s": 0.18,
+     "delay_p90_s": 1.9
+    },
+    "enter_vs_break_end": {
+     "n_ref": 14,
+     "recall": 0.714,
+     "recall_shifted": 0.282,
+     "precision": 0.06,
+     "precision_shifted": 0.024,
+     "cues_per_min": 3.11,
+     "delay_median_s": 0.93,
+     "delay_p90_s": 1.71
+    },
+    "leave_vs_break_start": {
+     "n_ref": 14,
+     "recall": 0.357,
+     "recall_shifted": 0.225,
+     "precision": 0.037,
+     "precision_shifted": 0.023,
+     "cues_per_min": 2.53,
+     "delay_median_s": -0.06,
+     "delay_p90_s": 1.92
+    },
+    "enter_vs_drop": {
+     "n_ref": 20,
+     "recall": 0.7,
+     "recall_shifted": 0.2,
+     "precision": 0.084,
+     "precision_shifted": 0.024,
+     "cues_per_min": 3.11,
+     "delay_median_s": 0.83,
+     "delay_p90_s": 2.13
+    }
+   },
+   "test, no evidence": {
+    "tracks": 6,
+    "minutes": 28.2,
+    "tension_episodes": {
+     "n": 12,
+     "share_in_build": 0.417,
+     "outside_n": 7,
+     "outside_ending_at_a_mark": 0.143,
+     "outside_peak_median": 0.36,
+     "inside_peak_median": 0.41
+    },
+    "builds": {
+     "n": 7,
+     "tension_inside": 0.205,
+     "tension_outside": 0.092,
+     "auc": 0.792,
+     "auc_shifted": 0.427,
+     "rise_inside": 0.139,
+     "rise_shifted": -0.018
+    },
+    "drops": {
+     "n": 0,
+     "tension_raised_before": 0.0,
+     "shifted": 0.0,
+     "lead_s_median": null,
+     "lead_s_p25_p75": null
+    },
+    "release_vs_drop": {
+     "n_ref": 0,
+     "recall": 0.0,
+     "recall_shifted": 0.0,
+     "precision": 0.0,
+     "precision_shifted": 0.0,
+     "cues_per_min": 1.77,
+     "delay_median_s": null,
+     "delay_p90_s": null
+    },
+    "enter_vs_break_end": {
+     "n_ref": 3,
+     "recall": 0.667,
+     "recall_shifted": 0.1,
+     "precision": 0.043,
+     "precision_shifted": 0.006,
+     "cues_per_min": 1.66,
+     "delay_median_s": -0.81,
+     "delay_p90_s": -0.43
+    },
+    "leave_vs_break_start": {
+     "n_ref": 3,
+     "recall": 0.667,
+     "recall_shifted": 0.217,
+     "precision": 0.019,
+     "precision_shifted": 0.006,
+     "cues_per_min": 3.75,
+     "delay_median_s": -0.18,
+     "delay_p90_s": 0.5
+    },
+    "enter_vs_drop": {
+     "n_ref": 0,
+     "recall": 0.0,
+     "recall_shifted": 0.0,
+     "precision": 0.0,
+     "precision_shifted": 0.0,
+     "cues_per_min": 1.66,
+     "delay_median_s": null,
+     "delay_p90_s": null
+    }
+   }
+  },
+  "v6": {
+   "test, in sync": {
+    "tracks": 112,
+    "minutes": 570.0,
+    "tension_episodes": {
+     "n": 401,
+     "share_in_build": 0.431,
+     "outside_n": 228,
+     "outside_ending_at_a_mark": 0.206,
+     "outside_peak_median": 0.4,
+     "inside_peak_median": 0.6
+    },
+    "builds": {
+     "n": 211,
+     "tension_inside": 0.166,
+     "tension_outside": 0.079,
+     "auc": 0.682,
+     "auc_shifted": 0.488,
+     "rise_inside": 0.156,
+     "rise_shifted": 0.0
+    },
+    "drops": {
+     "n": 147,
+     "tension_raised_before": 0.884,
+     "shifted": 0.356,
+     "lead_s_median": 2.0,
+     "lead_s_p25_p75": [
+      -0.2,
+      5.7
+     ]
+    },
+    "release_vs_drop": {
+     "n_ref": 147,
+     "recall": 0.871,
+     "recall_shifted": 0.306,
+     "precision": 0.067,
+     "precision_shifted": 0.023,
+     "cues_per_min": 3.37,
+     "delay_median_s": 0.06,
+     "delay_p90_s": 1.09
+    },
+    "enter_vs_break_end": {
+     "n_ref": 131,
+     "recall": 0.687,
+     "recall_shifted": 0.239,
+     "precision": 0.053,
+     "precision_shifted": 0.018,
+     "cues_per_min": 2.99,
+     "delay_median_s": 0.62,
+     "delay_p90_s": 1.74
+    },
+    "leave_vs_break_start": {
+     "n_ref": 131,
+     "recall": 0.779,
+     "recall_shifted": 0.19,
+     "precision": 0.074,
+     "precision_shifted": 0.018,
+     "cues_per_min": 2.42,
+     "delay_median_s": 0.69,
+     "delay_p90_s": 1.94
+    },
+    "enter_vs_drop": {
+     "n_ref": 147,
+     "recall": 0.81,
+     "recall_shifted": 0.285,
+     "precision": 0.07,
+     "precision_shifted": 0.025,
+     "cues_per_min": 2.99,
+     "delay_median_s": 0.18,
+     "delay_p90_s": 1.47
+    }
+   },
+   "dev, in sync": {
+    "tracks": 111,
+    "minutes": 571.7,
+    "tension_episodes": {
+     "n": 471,
+     "share_in_build": 0.42,
+     "outside_n": 273,
+     "outside_ending_at_a_mark": 0.223,
+     "outside_peak_median": 0.44,
+     "inside_peak_median": 0.6
+    },
+    "builds": {
+     "n": 201,
+     "tension_inside": 0.181,
+     "tension_outside": 0.08,
+     "auc": 0.718,
+     "auc_shifted": 0.485,
+     "rise_inside": 0.157,
+     "rise_shifted": -0.002
+    },
+    "drops": {
+     "n": 154,
+     "tension_raised_before": 0.922,
+     "shifted": 0.349,
+     "lead_s_median": 1.9,
+     "lead_s_p25_p75": [
+      0.3,
+      5.8
+     ]
+    },
+    "release_vs_drop": {
+     "n_ref": 154,
+     "recall": 0.929,
+     "recall_shifted": 0.329,
+     "precision": 0.072,
+     "precision_shifted": 0.026,
+     "cues_per_min": 3.47,
+     "delay_median_s": -0.2,
+     "delay_p90_s": 1.44
+    },
+    "enter_vs_break_end": {
+     "n_ref": 127,
+     "recall": 0.654,
+     "recall_shifted": 0.267,
+     "precision": 0.048,
+     "precision_shifted": 0.019,
+     "cues_per_min": 3.05,
+     "delay_median_s": 0.62,
+     "delay_p90_s": 1.68
+    },
+    "leave_vs_break_start": {
+     "n_ref": 127,
+     "recall": 0.835,
+     "recall_shifted": 0.214,
+     "precision": 0.081,
+     "precision_shifted": 0.021,
+     "cues_per_min": 2.29,
+     "delay_median_s": 0.4,
+     "delay_p90_s": 1.58
+    },
+    "enter_vs_drop": {
+     "n_ref": 154,
+     "recall": 0.818,
+     "recall_shifted": 0.298,
+     "precision": 0.072,
+     "precision_shifted": 0.026,
+     "cues_per_min": 3.05,
+     "delay_median_s": -0.14,
+     "delay_p90_s": 1.53
+    }
+   },
+   "dev, misaligned": {
+    "tracks": 11,
+    "minutes": 52.7,
+    "tension_episodes": {
+     "n": 39,
+     "share_in_build": 0.436,
+     "outside_n": 22,
+     "outside_ending_at_a_mark": 0.136,
+     "outside_peak_median": 0.45,
+     "inside_peak_median": 0.54
+    },
+    "builds": {
+     "n": 21,
+     "tension_inside": 0.156,
+     "tension_outside": 0.069,
+     "auc": 0.731,
+     "auc_shifted": 0.487,
+     "rise_inside": 0.119,
+     "rise_shifted": 0.015
+    },
+    "drops": {
+     "n": 19,
+     "tension_raised_before": 0.947,
+     "shifted": 0.339,
+     "lead_s_median": 1.0,
+     "lead_s_p25_p75": [
+      -0.4,
+      3.1
+     ]
+    },
+    "release_vs_drop": {
+     "n_ref": 19,
+     "recall": 0.895,
+     "recall_shifted": 0.379,
+     "precision": 0.075,
+     "precision_shifted": 0.032,
+     "cues_per_min": 4.3,
+     "delay_median_s": 0.14,
+     "delay_p90_s": 2.31
+    },
+    "enter_vs_break_end": {
+     "n_ref": 7,
+     "recall": 0.429,
+     "recall_shifted": 0.286,
+     "precision": 0.017,
+     "precision_shifted": 0.012,
+     "cues_per_min": 3.28,
+     "delay_median_s": 0.53,
+     "delay_p90_s": 2.06
+    },
+    "leave_vs_break_start": {
+     "n_ref": 7,
+     "recall": 0.571,
+     "recall_shifted": 0.279,
+     "precision": 0.032,
+     "precision_shifted": 0.016,
+     "cues_per_min": 2.35,
+     "delay_median_s": 0.2,
+     "delay_p90_s": 0.44
+    },
+    "enter_vs_drop": {
+     "n_ref": 19,
+     "recall": 0.842,
+     "recall_shifted": 0.321,
+     "precision": 0.092,
+     "precision_shifted": 0.035,
+     "cues_per_min": 3.28,
+     "delay_median_s": -0.51,
+     "delay_p90_s": 1.65
+    }
+   },
+   "misaligned": {
+    "tracks": 23,
+    "minutes": 106.4,
+    "tension_episodes": {
+     "n": 85,
+     "share_in_build": 0.459,
+     "outside_n": 46,
+     "outside_ending_at_a_mark": 0.174,
+     "outside_peak_median": 0.45,
+     "inside_peak_median": 0.53
+    },
+    "builds": {
+     "n": 44,
+     "tension_inside": 0.159,
+     "tension_outside": 0.069,
+     "auc": 0.717,
+     "auc_shifted": 0.493,
+     "rise_inside": 0.148,
+     "rise_shifted": 0.002
+    },
+    "drops": {
+     "n": 39,
+     "tension_raised_before": 0.897,
+     "shifted": 0.321,
+     "lead_s_median": 1.6,
+     "lead_s_p25_p75": [
+      0.1,
+      3.6
+     ]
+    },
+    "release_vs_drop": {
+     "n_ref": 39,
+     "recall": 0.846,
+     "recall_shifted": 0.323,
+     "precision": 0.078,
+     "precision_shifted": 0.03,
+     "cues_per_min": 3.99,
+     "delay_median_s": 0.14,
+     "delay_p90_s": 2.21
+    },
+    "enter_vs_break_end": {
+     "n_ref": 21,
+     "recall": 0.667,
+     "recall_shifted": 0.271,
+     "precision": 0.043,
+     "precision_shifted": 0.017,
+     "cues_per_min": 3.08,
+     "delay_median_s": 0.69,
+     "delay_p90_s": 2.2
+    },
+    "leave_vs_break_start": {
+     "n_ref": 21,
+     "recall": 0.333,
+     "recall_shifted": 0.214,
+     "precision": 0.032,
+     "precision_shifted": 0.02,
+     "cues_per_min": 2.07,
+     "delay_median_s": 0.16,
+     "delay_p90_s": 0.97
+    },
+    "enter_vs_drop": {
+     "n_ref": 39,
+     "recall": 0.769,
+     "recall_shifted": 0.254,
+     "precision": 0.091,
+     "precision_shifted": 0.03,
+     "cues_per_min": 3.08,
+     "delay_median_s": -0.03,
+     "delay_p90_s": 2.09
+    }
+   },
+   "dev, no evidence": {
+    "tracks": 5,
+    "minutes": 25.9,
+    "tension_episodes": {
+     "n": 23,
+     "share_in_build": 0.043,
+     "outside_n": 22,
+     "outside_ending_at_a_mark": 0.045,
+     "outside_peak_median": 0.36,
+     "inside_peak_median": 0.69
+    },
+    "builds": {
+     "n": 5,
+     "tension_inside": 0.093,
+     "tension_outside": 0.071,
+     "auc": 0.509,
+     "auc_shifted": 0.487,
+     "rise_inside": 0.104,
+     "rise_shifted": -0.023
+    },
+    "drops": {
+     "n": 0,
+     "tension_raised_before": 0.0,
+     "shifted": 0.0,
+     "lead_s_median": null,
+     "lead_s_p25_p75": null
+    },
+    "release_vs_drop": {
+     "n_ref": 0,
+     "recall": 0.0,
+     "recall_shifted": 0.0,
+     "precision": 0.0,
+     "precision_shifted": 0.0,
+     "cues_per_min": 2.9,
+     "delay_median_s": null,
+     "delay_p90_s": null
+    },
+    "enter_vs_break_end": {
+     "n_ref": 3,
+     "recall": 0.667,
+     "recall_shifted": 0.283,
+     "precision": 0.025,
+     "precision_shifted": 0.011,
+     "cues_per_min": 3.05,
+     "delay_median_s": 1.33,
+     "delay_p90_s": 1.49
+    },
+    "leave_vs_break_start": {
+     "n_ref": 3,
+     "recall": 1.0,
+     "recall_shifted": 0.217,
+     "precision": 0.038,
+     "precision_shifted": 0.008,
+     "cues_per_min": 3.05,
+     "delay_median_s": 1.16,
+     "delay_p90_s": 2.16
+    },
+    "enter_vs_drop": {
+     "n_ref": 0,
+     "recall": 0.0,
+     "recall_shifted": 0.0,
+     "precision": 0.0,
+     "precision_shifted": 0.0,
+     "cues_per_min": 3.05,
+     "delay_median_s": null,
+     "delay_p90_s": null
+    }
+   },
+   "no evidence": {
+    "tracks": 11,
+    "minutes": 54.1,
+    "tension_episodes": {
+     "n": 42,
+     "share_in_build": 0.19,
+     "outside_n": 34,
+     "outside_ending_at_a_mark": 0.059,
+     "outside_peak_median": 0.37,
+     "inside_peak_median": 0.58
+    },
+    "builds": {
+     "n": 12,
+     "tension_inside": 0.177,
+     "tension_outside": 0.081,
+     "auc": 0.687,
+     "auc_shifted": 0.459,
+     "rise_inside": 0.144,
+     "rise_shifted": -0.019
+    },
+    "drops": {
+     "n": 0,
+     "tension_raised_before": 0.0,
+     "shifted": 0.0,
+     "lead_s_median": null,
+     "lead_s_p25_p75": null
+    },
+    "release_vs_drop": {
+     "n_ref": 0,
+     "recall": 0.0,
+     "recall_shifted": 0.0,
+     "precision": 0.0,
+     "precision_shifted": 0.0,
+     "cues_per_min": 2.38,
+     "delay_median_s": null,
+     "delay_p90_s": null
+    },
+    "enter_vs_break_end": {
+     "n_ref": 6,
+     "recall": 0.667,
+     "recall_shifted": 0.183,
+     "precision": 0.031,
+     "precision_shifted": 0.009,
+     "cues_per_min": 2.35,
+     "delay_median_s": 0.4,
+     "delay_p90_s": 1.41
+    },
+    "leave_vs_break_start": {
+     "n_ref": 6,
+     "recall": 0.833,
+     "recall_shifted": 0.142,
+     "precision": 0.035,
+     "precision_shifted": 0.006,
+     "cues_per_min": 2.66,
+     "delay_median_s": 0.99,
+     "delay_p90_s": 1.91
+    },
+    "enter_vs_drop": {
+     "n_ref": 0,
+     "recall": 0.0,
+     "recall_shifted": 0.0,
+     "precision": 0.0,
+     "precision_shifted": 0.0,
+     "cues_per_min": 2.35,
+     "delay_median_s": null,
+     "delay_p90_s": null
+    }
+   },
+   "dev, doubtful": {
+    "tracks": 41,
+    "minutes": 195.3,
+    "tension_episodes": {
+     "n": 174,
+     "share_in_build": 0.351,
+     "outside_n": 113,
+     "outside_ending_at_a_mark": 0.257,
+     "outside_peak_median": 0.46,
+     "inside_peak_median": 0.63
+    },
+    "builds": {
+     "n": 65,
+     "tension_inside": 0.188,
+     "tension_outside": 0.083,
+     "auc": 0.712,
+     "auc_shifted": 0.482,
+     "rise_inside": 0.178,
+     "rise_shifted": 0.005
+    },
+    "drops": {
+     "n": 51,
+     "tension_raised_before": 0.824,
+     "shifted": 0.32,
+     "lead_s_median": 2.4,
+     "lead_s_p25_p75": [
+      1.0,
+      6.7
+     ]
+    },
+    "release_vs_drop": {
+     "n_ref": 51,
+     "recall": 0.824,
+     "recall_shifted": 0.285,
+     "precision": 0.062,
+     "precision_shifted": 0.022,
+     "cues_per_min": 3.45,
+     "delay_median_s": -0.76,
+     "delay_p90_s": 1.05
+    },
+    "enter_vs_break_end": {
+     "n_ref": 42,
+     "recall": 0.619,
+     "recall_shifted": 0.237,
+     "precision": 0.046,
+     "precision_shifted": 0.018,
+     "cues_per_min": 2.88,
+     "delay_median_s": 0.6,
+     "delay_p90_s": 2.01
+    },
+    "leave_vs_break_start": {
+     "n_ref": 42,
+     "recall": 0.571,
+     "recall_shifted": 0.18,
+     "precision": 0.055,
+     "precision_shifted": 0.017,
+     "cues_per_min": 2.24,
+     "delay_median_s": 0.11,
+     "delay_p90_s": 1.83
+    },
+    "enter_vs_drop": {
+     "n_ref": 51,
+     "recall": 0.627,
+     "recall_shifted": 0.258,
+     "precision": 0.057,
+     "precision_shifted": 0.023,
+     "cues_per_min": 2.88,
+     "delay_median_s": -1.49,
+     "delay_p90_s": 1.72
+    }
+   },
+   "doubtful": {
+    "tracks": 82,
+    "minutes": 395.6,
+    "tension_episodes": {
+     "n": 326,
+     "share_in_build": 0.35,
+     "outside_n": 212,
+     "outside_ending_at_a_mark": 0.222,
+     "outside_peak_median": 0.45,
+     "inside_peak_median": 0.61
+    },
+    "builds": {
+     "n": 127,
+     "tension_inside": 0.171,
+     "tension_outside": 0.081,
+     "auc": 0.694,
+     "auc_shifted": 0.48,
+     "rise_inside": 0.163,
+     "rise_shifted": 0.002
+    },
+    "drops": {
+     "n": 95,
+     "tension_raised_before": 0.821,
+     "shifted": 0.341,
+     "lead_s_median": 2.2,
+     "lead_s_p25_p75": [
+      0.6,
+      5.8
+     ]
+    },
+    "release_vs_drop": {
+     "n_ref": 95,
+     "recall": 0.853,
+     "recall_shifted": 0.304,
+     "precision": 0.06,
+     "precision_shifted": 0.021,
+     "cues_per_min": 3.44,
+     "delay_median_s": -0.46,
+     "delay_p90_s": 1.43
+    },
+    "enter_vs_break_end": {
+     "n_ref": 86,
+     "recall": 0.628,
+     "recall_shifted": 0.238,
+     "precision": 0.048,
+     "precision_shifted": 0.018,
+     "cues_per_min": 2.85,
+     "delay_median_s": 0.63,
+     "delay_p90_s": 1.71
+    },
+    "leave_vs_break_start": {
+     "n_ref": 86,
+     "recall": 0.581,
+     "recall_shifted": 0.178,
+     "precision": 0.058,
+     "precision_shifted": 0.018,
+     "cues_per_min": 2.18,
+     "delay_median_s": 0.42,
+     "delay_p90_s": 2.69
+    },
+    "enter_vs_drop": {
+     "n_ref": 95,
+     "recall": 0.642,
+     "recall_shifted": 0.27,
+     "precision": 0.054,
+     "precision_shifted": 0.023,
+     "cues_per_min": 2.85,
+     "delay_median_s": -0.5,
+     "delay_p90_s": 2.0
+    }
+   },
+   "test, doubtful": {
+    "tracks": 41,
+    "minutes": 200.2,
+    "tension_episodes": {
+     "n": 152,
+     "share_in_build": 0.349,
+     "outside_n": 99,
+     "outside_ending_at_a_mark": 0.182,
+     "outside_peak_median": 0.42,
+     "inside_peak_median": 0.56
+    },
+    "builds": {
+     "n": 62,
+     "tension_inside": 0.152,
+     "tension_outside": 0.079,
+     "auc": 0.674,
+     "auc_shifted": 0.477,
+     "rise_inside": 0.148,
+     "rise_shifted": -0.001
+    },
+    "drops": {
+     "n": 44,
+     "tension_raised_before": 0.818,
+     "shifted": 0.366,
+     "lead_s_median": 1.6,
+     "lead_s_p25_p75": [
+      -0.1,
+      5.7
+     ]
+    },
+    "release_vs_drop": {
+     "n_ref": 44,
+     "recall": 0.886,
+     "recall_shifted": 0.326,
+     "precision": 0.057,
+     "precision_shifted": 0.021,
+     "cues_per_min": 3.43,
+     "delay_median_s": -0.04,
+     "delay_p90_s": 1.57
+    },
+    "enter_vs_break_end": {
+     "n_ref": 44,
+     "recall": 0.636,
+     "recall_shifted": 0.24,
+     "precision": 0.05,
+     "precision_shifted": 0.019,
+     "cues_per_min": 2.82,
+     "delay_median_s": 0.63,
+     "delay_p90_s": 1.5
+    },
+    "leave_vs_break_start": {
+     "n_ref": 44,
+     "recall": 0.591,
+     "recall_shifted": 0.177,
+     "precision": 0.061,
+     "precision_shifted": 0.018,
+     "cues_per_min": 2.13,
+     "delay_median_s": 0.58,
+     "delay_p90_s": 2.82
+    },
+    "enter_vs_drop": {
+     "n_ref": 44,
+     "recall": 0.659,
+     "recall_shifted": 0.284,
+     "precision": 0.051,
+     "precision_shifted": 0.022,
+     "cues_per_min": 2.82,
+     "delay_median_s": 0.28,
+     "delay_p90_s": 2.16
+    }
+   },
+   "test, misaligned": {
+    "tracks": 12,
+    "minutes": 53.7,
+    "tension_episodes": {
+     "n": 46,
+     "share_in_build": 0.478,
+     "outside_n": 24,
+     "outside_ending_at_a_mark": 0.208,
+     "outside_peak_median": 0.46,
+     "inside_peak_median": 0.47
+    },
+    "builds": {
+     "n": 23,
+     "tension_inside": 0.164,
+     "tension_outside": 0.069,
+     "auc": 0.7,
+     "auc_shifted": 0.501,
+     "rise_inside": 0.183,
+     "rise_shifted": -0.013
+    },
+    "drops": {
+     "n": 20,
+     "tension_raised_before": 0.85,
+     "shifted": 0.302,
+     "lead_s_median": 1.7,
+     "lead_s_p25_p75": [
+      0.3,
+      3.9
+     ]
+    },
+    "release_vs_drop": {
+     "n_ref": 20,
+     "recall": 0.8,
+     "recall_shifted": 0.27,
+     "precision": 0.081,
+     "precision_shifted": 0.027,
+     "cues_per_min": 3.69,
+     "delay_median_s": 0.23,
+     "delay_p90_s": 2.12
+    },
+    "enter_vs_break_end": {
+     "n_ref": 14,
+     "recall": 0.786,
+     "recall_shifted": 0.264,
+     "precision": 0.071,
+     "precision_shifted": 0.024,
+     "cues_per_min": 2.89,
+     "delay_median_s": 0.85,
+     "delay_p90_s": 1.71
+    },
+    "leave_vs_break_start": {
+     "n_ref": 14,
+     "recall": 0.214,
+     "recall_shifted": 0.182,
+     "precision": 0.031,
+     "precision_shifted": 0.027,
+     "cues_per_min": 1.79,
+     "delay_median_s": -0.19,
+     "delay_p90_s": 1.27
+    },
+    "enter_vs_drop": {
+     "n_ref": 20,
+     "recall": 0.7,
+     "recall_shifted": 0.19,
+     "precision": 0.09,
+     "precision_shifted": 0.025,
+     "cues_per_min": 2.89,
+     "delay_median_s": 0.32,
+     "delay_p90_s": 1.87
+    }
+   },
+   "test, no evidence": {
+    "tracks": 6,
+    "minutes": 28.2,
+    "tension_episodes": {
+     "n": 19,
+     "share_in_build": 0.368,
+     "outside_n": 12,
+     "outside_ending_at_a_mark": 0.083,
+     "outside_peak_median": 0.4,
+     "inside_peak_median": 0.58
+    },
+    "builds": {
+     "n": 7,
+     "tension_inside": 0.24,
+     "tension_outside": 0.087,
+     "auc": 0.821,
+     "auc_shifted": 0.438,
+     "rise_inside": 0.174,
+     "rise_shifted": -0.017
+    },
+    "drops": {
+     "n": 0,
+     "tension_raised_before": 0.0,
+     "shifted": 0.0,
+     "lead_s_median": null,
+     "lead_s_p25_p75": null
+    },
+    "release_vs_drop": {
+     "n_ref": 0,
+     "recall": 0.0,
+     "recall_shifted": 0.0,
+     "precision": 0.0,
+     "precision_shifted": 0.0,
+     "cues_per_min": 1.91,
+     "delay_median_s": null,
+     "delay_p90_s": null
+    },
+    "enter_vs_break_end": {
+     "n_ref": 3,
+     "recall": 0.667,
+     "recall_shifted": 0.083,
+     "precision": 0.042,
+     "precision_shifted": 0.005,
+     "cues_per_min": 1.7,
+     "delay_median_s": -0.81,
+     "delay_p90_s": -0.43
+    },
+    "leave_vs_break_start": {
+     "n_ref": 3,
+     "recall": 0.667,
+     "recall_shifted": 0.067,
+     "precision": 0.031,
+     "precision_shifted": 0.003,
+     "cues_per_min": 2.3,
+     "delay_median_s": -0.92,
+     "delay_p90_s": -0.84
+    },
+    "enter_vs_drop": {
+     "n_ref": 0,
+     "recall": 0.0,
+     "recall_shifted": 0.0,
+     "precision": 0.0,
+     "precision_shifted": 0.0,
+     "cues_per_min": 1.7,
+     "delay_median_s": null,
+     "delay_p90_s": null
+    }
+   }
+  },
+  "v7": {
+   "test, in sync": {
+    "tracks": 112,
+    "minutes": 570.0,
+    "tension_episodes": {
+     "n": 491,
+     "share_in_build": 0.385,
+     "outside_n": 302,
+     "outside_ending_at_a_mark": 0.192,
+     "outside_peak_median": 0.45,
+     "inside_peak_median": 0.64
+    },
+    "builds": {
+     "n": 211,
+     "tension_inside": 0.168,
+     "tension_outside": 0.078,
+     "auc": 0.664,
+     "auc_shifted": 0.49,
+     "rise_inside": 0.174,
+     "rise_shifted": -0.001
+    },
+    "drops": {
+     "n": 147,
+     "tension_raised_before": 0.912,
+     "shifted": 0.4,
+     "lead_s_median": 2.2,
+     "lead_s_p25_p75": [
+      -0.1,
+      5.7
+     ]
+    },
+    "release_vs_drop": {
+     "n_ref": 147,
+     "recall": 0.898,
+     "recall_shifted": 0.32,
+     "precision": 0.066,
+     "precision_shifted": 0.024,
+     "cues_per_min": 3.5,
+     "delay_median_s": -0.07,
+     "delay_p90_s": 1.01
+    },
+    "enter_vs_break_end": {
+     "n_ref": 131,
+     "recall": 0.695,
+     "recall_shifted": 0.231,
+     "precision": 0.053,
+     "precision_shifted": 0.018,
+     "cues_per_min": 3.01,
+     "delay_median_s": 0.6,
+     "delay_p90_s": 1.63
+    },
+    "leave_vs_break_start": {
+     "n_ref": 131,
+     "recall": 0.832,
+     "recall_shifted": 0.219,
+     "precision": 0.068,
+     "precision_shifted": 0.018,
+     "cues_per_min": 2.82,
+     "delay_median_s": 0.57,
+     "delay_p90_s": 1.81
+    },
+    "enter_vs_drop": {
+     "n_ref": 147,
+     "recall": 0.844,
+     "recall_shifted": 0.289,
+     "precision": 0.072,
+     "precision_shifted": 0.025,
+     "cues_per_min": 3.01,
+     "delay_median_s": 0.16,
+     "delay_p90_s": 1.53
+    }
+   },
+   "dev, in sync": {
+    "tracks": 111,
+    "minutes": 571.7,
+    "tension_episodes": {
+     "n": 586,
+     "share_in_build": 0.374,
+     "outside_n": 367,
+     "outside_ending_at_a_mark": 0.21,
+     "outside_peak_median": 0.48,
+     "inside_peak_median": 0.66
+    },
+    "builds": {
+     "n": 201,
+     "tension_inside": 0.183,
+     "tension_outside": 0.082,
+     "auc": 0.692,
+     "auc_shifted": 0.487,
+     "rise_inside": 0.166,
+     "rise_shifted": -0.003
+    },
+    "drops": {
+     "n": 154,
+     "tension_raised_before": 0.922,
+     "shifted": 0.404,
+     "lead_s_median": 2.1,
+     "lead_s_p25_p75": [
+      -0.1,
+      6.2
+     ]
+    },
+    "release_vs_drop": {
+     "n_ref": 154,
+     "recall": 0.935,
+     "recall_shifted": 0.353,
+     "precision": 0.067,
+     "precision_shifted": 0.025,
+     "cues_per_min": 3.75,
+     "delay_median_s": -0.19,
+     "delay_p90_s": 1.28
+    },
+    "enter_vs_break_end": {
+     "n_ref": 127,
+     "recall": 0.701,
+     "recall_shifted": 0.267,
+     "precision": 0.051,
+     "precision_shifted": 0.019,
+     "cues_per_min": 3.05,
+     "delay_median_s": 0.68,
+     "delay_p90_s": 1.72
+    },
+    "leave_vs_break_start": {
+     "n_ref": 127,
+     "recall": 0.929,
+     "recall_shifted": 0.257,
+     "precision": 0.072,
+     "precision_shifted": 0.02,
+     "cues_per_min": 2.86,
+     "delay_median_s": 0.38,
+     "delay_p90_s": 1.43
+    },
+    "enter_vs_drop": {
+     "n_ref": 154,
+     "recall": 0.838,
+     "recall_shifted": 0.305,
+     "precision": 0.074,
+     "precision_shifted": 0.027,
+     "cues_per_min": 3.05,
+     "delay_median_s": -0.2,
+     "delay_p90_s": 1.45
+    }
+   },
+   "dev, misaligned": {
+    "tracks": 11,
+    "minutes": 52.7,
+    "tension_episodes": {
+     "n": 46,
+     "share_in_build": 0.413,
+     "outside_n": 27,
+     "outside_ending_at_a_mark": 0.185,
+     "outside_peak_median": 0.57,
+     "inside_peak_median": 0.61
+    },
+    "builds": {
+     "n": 21,
+     "tension_inside": 0.168,
+     "tension_outside": 0.063,
+     "auc": 0.731,
+     "auc_shifted": 0.49,
+     "rise_inside": 0.148,
+     "rise_shifted": 0.013
+    },
+    "drops": {
+     "n": 19,
+     "tension_raised_before": 0.947,
+     "shifted": 0.368,
+     "lead_s_median": 1.5,
+     "lead_s_p25_p75": [
+      0.5,
+      3.8
+     ]
+    },
+    "release_vs_drop": {
+     "n_ref": 19,
+     "recall": 0.842,
+     "recall_shifted": 0.368,
+     "precision": 0.073,
+     "precision_shifted": 0.032,
+     "cues_per_min": 4.15,
+     "delay_median_s": 0.2,
+     "delay_p90_s": 2.33
+    },
+    "enter_vs_break_end": {
+     "n_ref": 7,
+     "recall": 0.571,
+     "recall_shifted": 0.25,
+     "precision": 0.024,
+     "precision_shifted": 0.01,
+     "cues_per_min": 3.22,
+     "delay_median_s": 0.95,
+     "delay_p90_s": 2.15
+    },
+    "leave_vs_break_start": {
+     "n_ref": 7,
+     "recall": 0.857,
+     "recall_shifted": 0.286,
+     "precision": 0.034,
+     "precision_shifted": 0.011,
+     "cues_per_min": 3.32,
+     "delay_median_s": 0.09,
+     "delay_p90_s": 0.47
+    },
+    "enter_vs_drop": {
+     "n_ref": 19,
+     "recall": 0.842,
+     "recall_shifted": 0.305,
+     "precision": 0.094,
+     "precision_shifted": 0.034,
+     "cues_per_min": 3.22,
+     "delay_median_s": 0.14,
+     "delay_p90_s": 2.48
+    }
+   },
+   "misaligned": {
+    "tracks": 23,
+    "minutes": 106.4,
+    "tension_episodes": {
+     "n": 93,
+     "share_in_build": 0.409,
+     "outside_n": 55,
+     "outside_ending_at_a_mark": 0.236,
+     "outside_peak_median": 0.53,
+     "inside_peak_median": 0.6
+    },
+    "builds": {
+     "n": 44,
+     "tension_inside": 0.162,
+     "tension_outside": 0.063,
+     "auc": 0.704,
+     "auc_shifted": 0.495,
+     "rise_inside": 0.167,
+     "rise_shifted": 0.001
+    },
+    "drops": {
+     "n": 39,
+     "tension_raised_before": 0.897,
+     "shifted": 0.326,
+     "lead_s_median": 1.7,
+     "lead_s_p25_p75": [
+      0.3,
+      4.5
+     ]
+    },
+    "release_vs_drop": {
+     "n_ref": 39,
+     "recall": 0.821,
+     "recall_shifted": 0.333,
+     "precision": 0.074,
+     "precision_shifted": 0.03,
+     "cues_per_min": 4.06,
+     "delay_median_s": 0.24,
+     "delay_p90_s": 2.15
+    },
+    "enter_vs_break_end": {
+     "n_ref": 21,
+     "recall": 0.667,
+     "recall_shifted": 0.271,
+     "precision": 0.043,
+     "precision_shifted": 0.018,
+     "cues_per_min": 3.04,
+     "delay_median_s": 0.93,
+     "delay_p90_s": 1.61
+    },
+    "leave_vs_break_start": {
+     "n_ref": 21,
+     "recall": 0.524,
+     "recall_shifted": 0.24,
+     "precision": 0.038,
+     "precision_shifted": 0.017,
+     "cues_per_min": 2.73,
+     "delay_median_s": 0.11,
+     "delay_p90_s": 0.79
+    },
+    "enter_vs_drop": {
+     "n_ref": 39,
+     "recall": 0.795,
+     "recall_shifted": 0.258,
+     "precision": 0.096,
+     "precision_shifted": 0.031,
+     "cues_per_min": 3.04,
+     "delay_median_s": 0.05,
+     "delay_p90_s": 2.23
+    }
+   },
+   "dev, no evidence": {
+    "tracks": 5,
+    "minutes": 25.9,
+    "tension_episodes": {
+     "n": 23,
+     "share_in_build": 0.043,
+     "outside_n": 22,
+     "outside_ending_at_a_mark": 0.045,
+     "outside_peak_median": 0.42,
+     "inside_peak_median": 0.75
+    },
+    "builds": {
+     "n": 5,
+     "tension_inside": 0.123,
+     "tension_outside": 0.076,
+     "auc": 0.566,
+     "auc_shifted": 0.478,
+     "rise_inside": 0.128,
+     "rise_shifted": -0.023
+    },
+    "drops": {
+     "n": 0,
+     "tension_raised_before": 0.0,
+     "shifted": 0.0,
+     "lead_s_median": null,
+     "lead_s_p25_p75": null
+    },
+    "release_vs_drop": {
+     "n_ref": 0,
+     "recall": 0.0,
+     "recall_shifted": 0.0,
+     "precision": 0.0,
+     "precision_shifted": 0.0,
+     "cues_per_min": 3.25,
+     "delay_median_s": null,
+     "delay_p90_s": null
+    },
+    "enter_vs_break_end": {
+     "n_ref": 3,
+     "recall": 0.667,
+     "recall_shifted": 0.333,
+     "precision": 0.024,
+     "precision_shifted": 0.012,
+     "cues_per_min": 3.21,
+     "delay_median_s": 1.31,
+     "delay_p90_s": 1.41
+    },
+    "leave_vs_break_start": {
+     "n_ref": 3,
+     "recall": 1.0,
+     "recall_shifted": 0.2,
+     "precision": 0.037,
+     "precision_shifted": 0.007,
+     "cues_per_min": 3.09,
+     "delay_median_s": 1.07,
+     "delay_p90_s": 2.1
+    },
+    "enter_vs_drop": {
+     "n_ref": 0,
+     "recall": 0.0,
+     "recall_shifted": 0.0,
+     "precision": 0.0,
+     "precision_shifted": 0.0,
+     "cues_per_min": 3.21,
+     "delay_median_s": null,
+     "delay_p90_s": null
+    }
+   },
+   "no evidence": {
+    "tracks": 11,
+    "minutes": 54.1,
+    "tension_episodes": {
+     "n": 47,
+     "share_in_build": 0.191,
+     "outside_n": 38,
+     "outside_ending_at_a_mark": 0.079,
+     "outside_peak_median": 0.42,
+     "inside_peak_median": 0.6
+    },
+    "builds": {
+     "n": 12,
+     "tension_inside": 0.196,
+     "tension_outside": 0.083,
+     "auc": 0.704,
+     "auc_shifted": 0.458,
+     "rise_inside": 0.169,
+     "rise_shifted": -0.018
+    },
+    "drops": {
+     "n": 0,
+     "tension_raised_before": 0.0,
+     "shifted": 0.0,
+     "lead_s_median": null,
+     "lead_s_p25_p75": null
+    },
+    "release_vs_drop": {
+     "n_ref": 0,
+     "recall": 0.0,
+     "recall_shifted": 0.0,
+     "precision": 0.0,
+     "precision_shifted": 0.0,
+     "cues_per_min": 2.83,
+     "delay_median_s": null,
+     "delay_p90_s": null
+    },
+    "enter_vs_break_end": {
+     "n_ref": 6,
+     "recall": 0.667,
+     "recall_shifted": 0.25,
+     "precision": 0.03,
+     "precision_shifted": 0.011,
+     "cues_per_min": 2.48,
+     "delay_median_s": 0.42,
+     "delay_p90_s": 1.36
+    },
+    "leave_vs_break_start": {
+     "n_ref": 6,
+     "recall": 0.833,
+     "recall_shifted": 0.175,
+     "precision": 0.032,
+     "precision_shifted": 0.007,
+     "cues_per_min": 2.88,
+     "delay_median_s": 0.62,
+     "delay_p90_s": 1.84
+    },
+    "enter_vs_drop": {
+     "n_ref": 0,
+     "recall": 0.0,
+     "recall_shifted": 0.0,
+     "precision": 0.0,
+     "precision_shifted": 0.0,
+     "cues_per_min": 2.48,
+     "delay_median_s": null,
+     "delay_p90_s": null
+    }
+   },
+   "dev, doubtful": {
+    "tracks": 41,
+    "minutes": 195.3,
+    "tension_episodes": {
+     "n": 203,
+     "share_in_build": 0.335,
+     "outside_n": 135,
+     "outside_ending_at_a_mark": 0.215,
+     "outside_peak_median": 0.51,
+     "inside_peak_median": 0.65
+    },
+    "builds": {
+     "n": 65,
+     "tension_inside": 0.191,
+     "tension_outside": 0.085,
+     "auc": 0.696,
+     "auc_shifted": 0.486,
+     "rise_inside": 0.186,
+     "rise_shifted": 0.007
+    },
+    "drops": {
+     "n": 51,
+     "tension_raised_before": 0.824,
+     "shifted": 0.374,
+     "lead_s_median": 3.4,
+     "lead_s_p25_p75": [
+      1.5,
+      8.0
+     ]
+    },
+    "release_vs_drop": {
+     "n_ref": 51,
+     "recall": 0.824,
+     "recall_shifted": 0.296,
+     "precision": 0.061,
+     "precision_shifted": 0.022,
+     "cues_per_min": 3.55,
+     "delay_median_s": -0.82,
+     "delay_p90_s": 0.51
+    },
+    "enter_vs_break_end": {
+     "n_ref": 42,
+     "recall": 0.69,
+     "recall_shifted": 0.25,
+     "precision": 0.055,
+     "precision_shifted": 0.02,
+     "cues_per_min": 2.69,
+     "delay_median_s": 0.36,
+     "delay_p90_s": 1.8
+    },
+    "leave_vs_break_start": {
+     "n_ref": 42,
+     "recall": 0.619,
+     "recall_shifted": 0.231,
+     "precision": 0.047,
+     "precision_shifted": 0.017,
+     "cues_per_min": 2.85,
+     "delay_median_s": 0.34,
+     "delay_p90_s": 1.73
+    },
+    "enter_vs_drop": {
+     "n_ref": 51,
+     "recall": 0.667,
+     "recall_shifted": 0.247,
+     "precision": 0.065,
+     "precision_shifted": 0.024,
+     "cues_per_min": 2.69,
+     "delay_median_s": -1.73,
+     "delay_p90_s": 2.29
+    }
+   },
+   "doubtful": {
+    "tracks": 82,
+    "minutes": 395.6,
+    "tension_episodes": {
+     "n": 365,
+     "share_in_build": 0.321,
+     "outside_n": 248,
+     "outside_ending_at_a_mark": 0.21,
+     "outside_peak_median": 0.48,
+     "inside_peak_median": 0.67
+    },
+    "builds": {
+     "n": 127,
+     "tension_inside": 0.176,
+     "tension_outside": 0.081,
+     "auc": 0.68,
+     "auc_shifted": 0.481,
+     "rise_inside": 0.182,
+     "rise_shifted": 0.004
+    },
+    "drops": {
+     "n": 95,
+     "tension_raised_before": 0.853,
+     "shifted": 0.386,
+     "lead_s_median": 2.4,
+     "lead_s_p25_p75": [
+      0.4,
+      6.7
+     ]
+    },
+    "release_vs_drop": {
+     "n_ref": 95,
+     "recall": 0.853,
+     "recall_shifted": 0.318,
+     "precision": 0.058,
+     "precision_shifted": 0.022,
+     "cues_per_min": 3.53,
+     "delay_median_s": -0.53,
+     "delay_p90_s": 1.43
+    },
+    "enter_vs_break_end": {
+     "n_ref": 86,
+     "recall": 0.64,
+     "recall_shifted": 0.245,
+     "precision": 0.051,
+     "precision_shifted": 0.019,
+     "cues_per_min": 2.74,
+     "delay_median_s": 0.74,
+     "delay_p90_s": 1.73
+    },
+    "leave_vs_break_start": {
+     "n_ref": 86,
+     "recall": 0.651,
+     "recall_shifted": 0.217,
+     "precision": 0.052,
+     "precision_shifted": 0.017,
+     "cues_per_min": 2.7,
+     "delay_median_s": 0.75,
+     "delay_p90_s": 2.67
+    },
+    "enter_vs_drop": {
+     "n_ref": 95,
+     "recall": 0.674,
+     "recall_shifted": 0.258,
+     "precision": 0.059,
+     "precision_shifted": 0.023,
+     "cues_per_min": 2.74,
+     "delay_median_s": -0.69,
+     "delay_p90_s": 2.35
+    }
+   },
+   "test, doubtful": {
+    "tracks": 41,
+    "minutes": 200.2,
+    "tension_episodes": {
+     "n": 162,
+     "share_in_build": 0.302,
+     "outside_n": 113,
+     "outside_ending_at_a_mark": 0.204,
+     "outside_peak_median": 0.47,
+     "inside_peak_median": 0.72
+    },
+    "builds": {
+     "n": 62,
+     "tension_inside": 0.159,
+     "tension_outside": 0.077,
+     "auc": 0.663,
+     "auc_shifted": 0.476,
+     "rise_inside": 0.178,
+     "rise_shifted": 0.0
+    },
+    "drops": {
+     "n": 44,
+     "tension_raised_before": 0.886,
+     "shifted": 0.4,
+     "lead_s_median": 1.1,
+     "lead_s_p25_p75": [
+      -0.0,
+      6.0
+     ]
+    },
+    "release_vs_drop": {
+     "n_ref": 44,
+     "recall": 0.886,
+     "recall_shifted": 0.343,
+     "precision": 0.056,
+     "precision_shifted": 0.022,
+     "cues_per_min": 3.5,
+     "delay_median_s": -0.1,
+     "delay_p90_s": 1.46
+    },
+    "enter_vs_break_end": {
+     "n_ref": 44,
+     "recall": 0.591,
+     "recall_shifted": 0.24,
+     "precision": 0.047,
+     "precision_shifted": 0.019,
+     "cues_per_min": 2.79,
+     "delay_median_s": 0.8,
+     "delay_p90_s": 1.62
+    },
+    "leave_vs_break_start": {
+     "n_ref": 44,
+     "recall": 0.682,
+     "recall_shifted": 0.205,
+     "precision": 0.058,
+     "precision_shifted": 0.018,
+     "cues_per_min": 2.56,
+     "delay_median_s": 0.91,
+     "delay_p90_s": 2.75
+    },
+    "enter_vs_drop": {
+     "n_ref": 44,
+     "recall": 0.682,
+     "recall_shifted": 0.272,
+     "precision": 0.054,
+     "precision_shifted": 0.021,
+     "cues_per_min": 2.79,
+     "delay_median_s": -0.17,
+     "delay_p90_s": 2.37
+    }
+   },
+   "test, misaligned": {
+    "tracks": 12,
+    "minutes": 53.7,
+    "tension_episodes": {
+     "n": 47,
+     "share_in_build": 0.404,
+     "outside_n": 28,
+     "outside_ending_at_a_mark": 0.286,
+     "outside_peak_median": 0.5,
+     "inside_peak_median": 0.6
+    },
+    "builds": {
+     "n": 23,
+     "tension_inside": 0.154,
+     "tension_outside": 0.063,
+     "auc": 0.672,
+     "auc_shifted": 0.502,
+     "rise_inside": 0.19,
+     "rise_shifted": -0.014
+    },
+    "drops": {
+     "n": 20,
+     "tension_raised_before": 0.85,
+     "shifted": 0.285,
+     "lead_s_median": 1.7,
+     "lead_s_p25_p75": [
+      0.3,
+      5.3
+     ]
+    },
+    "release_vs_drop": {
+     "n_ref": 20,
+     "recall": 0.8,
+     "recall_shifted": 0.3,
+     "precision": 0.075,
+     "precision_shifted": 0.028,
+     "cues_per_min": 3.97,
+     "delay_median_s": 0.39,
+     "delay_p90_s": 1.73
+    },
+    "enter_vs_break_end": {
+     "n_ref": 14,
+     "recall": 0.714,
+     "recall_shifted": 0.282,
+     "precision": 0.065,
+     "precision_shifted": 0.026,
+     "cues_per_min": 2.87,
+     "delay_median_s": 0.93,
+     "delay_p90_s": 1.41
+    },
+    "leave_vs_break_start": {
+     "n_ref": 14,
+     "recall": 0.357,
+     "recall_shifted": 0.218,
+     "precision": 0.043,
+     "precision_shifted": 0.027,
+     "cues_per_min": 2.14,
+     "delay_median_s": 0.68,
+     "delay_p90_s": 1.57
+    },
+    "enter_vs_drop": {
+     "n_ref": 20,
+     "recall": 0.75,
+     "recall_shifted": 0.212,
+     "precision": 0.097,
+     "precision_shifted": 0.028,
+     "cues_per_min": 2.87,
+     "delay_median_s": 0.05,
+     "delay_p90_s": 1.8
+    }
+   },
+   "test, no evidence": {
+    "tracks": 6,
+    "minutes": 28.2,
+    "tension_episodes": {
+     "n": 24,
+     "share_in_build": 0.333,
+     "outside_n": 16,
+     "outside_ending_at_a_mark": 0.125,
+     "outside_peak_median": 0.43,
+     "inside_peak_median": 0.6
+    },
+    "builds": {
+     "n": 7,
+     "tension_inside": 0.25,
+     "tension_outside": 0.087,
+     "auc": 0.808,
+     "auc_shifted": 0.444,
+     "rise_inside": 0.2,
+     "rise_shifted": -0.014
+    },
+    "drops": {
+     "n": 0,
+     "tension_raised_before": 0.0,
+     "shifted": 0.0,
+     "lead_s_median": null,
+     "lead_s_p25_p75": null
+    },
+    "release_vs_drop": {
+     "n_ref": 0,
+     "recall": 0.0,
+     "recall_shifted": 0.0,
+     "precision": 0.0,
+     "precision_shifted": 0.0,
+     "cues_per_min": 2.44,
+     "delay_median_s": null,
+     "delay_p90_s": null
+    },
+    "enter_vs_break_end": {
+     "n_ref": 3,
+     "recall": 0.667,
+     "recall_shifted": 0.167,
+     "precision": 0.039,
+     "precision_shifted": 0.01,
+     "cues_per_min": 1.81,
+     "delay_median_s": -0.81,
+     "delay_p90_s": -0.43
+    },
+    "leave_vs_break_start": {
+     "n_ref": 3,
+     "recall": 0.667,
+     "recall_shifted": 0.15,
+     "precision": 0.026,
+     "precision_shifted": 0.006,
+     "cues_per_min": 2.69,
+     "delay_median_s": -0.9,
+     "delay_p90_s": -0.8
+    },
+    "enter_vs_drop": {
+     "n_ref": 0,
+     "recall": 0.0,
+     "recall_shifted": 0.0,
+     "precision": 0.0,
+     "precision_shifted": 0.0,
+     "cues_per_min": 1.81,
+     "delay_median_s": null,
+     "delay_p90_s": null
+    }
+   }
+  },
+  "v8": {
+   "test, in sync": {
+    "tracks": 112,
+    "minutes": 570.0,
+    "tension_episodes": {
+     "n": 491,
+     "share_in_build": 0.407,
+     "outside_n": 291,
+     "outside_ending_at_a_mark": 0.258,
+     "outside_peak_median": 0.5,
+     "inside_peak_median": 0.67
+    },
+    "builds": {
+     "n": 211,
+     "tension_inside": 0.192,
+     "tension_outside": 0.087,
+     "auc": 0.704,
+     "auc_shifted": 0.478,
+     "rise_inside": 0.181,
+     "rise_shifted": -0.001
+    },
+    "drops": {
+     "n": 147,
+     "tension_raised_before": 0.973,
+     "shifted": 0.432,
+     "lead_s_median": 1.8,
+     "lead_s_p25_p75": [
+      -0.1,
+      6.0
+     ]
+    },
+    "release_vs_drop": {
+     "n_ref": 147,
+     "recall": 0.905,
+     "recall_shifted": 0.279,
+     "precision": 0.08,
+     "precision_shifted": 0.025,
+     "cues_per_min": 2.9,
+     "delay_median_s": 0.02,
+     "delay_p90_s": 1.06
+    },
+    "enter_vs_break_end": {
+     "n_ref": 131,
+     "recall": 0.824,
+     "recall_shifted": 0.354,
+     "precision": 0.042,
+     "precision_shifted": 0.018,
+     "cues_per_min": 4.53,
+     "delay_median_s": 0.59,
+     "delay_p90_s": 1.65
+    },
+    "leave_vs_break_start": {
+     "n_ref": 131,
+     "recall": 0.893,
+     "recall_shifted": 0.271,
+     "precision": 0.064,
+     "precision_shifted": 0.019,
+     "cues_per_min": 3.22,
+     "delay_median_s": 0.5,
+     "delay_p90_s": 1.77
+    },
+    "enter_vs_drop": {
+     "n_ref": 147,
+     "recall": 0.939,
+     "recall_shifted": 0.396,
+     "precision": 0.053,
+     "precision_shifted": 0.023,
+     "cues_per_min": 4.53,
+     "delay_median_s": 0.05,
+     "delay_p90_s": 1.31
+    }
+   },
+   "dev, in sync": {
+    "tracks": 111,
+    "minutes": 571.7,
+    "tension_episodes": {
+     "n": 558,
+     "share_in_build": 0.418,
+     "outside_n": 325,
+     "outside_ending_at_a_mark": 0.243,
+     "outside_peak_median": 0.5,
+     "inside_peak_median": 0.68
+    },
+    "builds": {
+     "n": 201,
+     "tension_inside": 0.206,
+     "tension_outside": 0.092,
+     "auc": 0.727,
+     "auc_shifted": 0.484,
+     "rise_inside": 0.204,
+     "rise_shifted": -0.002
+    },
+    "drops": {
+     "n": 154,
+     "tension_raised_before": 0.942,
+     "shifted": 0.435,
+     "lead_s_median": 3.1,
+     "lead_s_p25_p75": [
+      -0.1,
+      7.5
+     ]
+    },
+    "release_vs_drop": {
+     "n_ref": 154,
+     "recall": 0.948,
+     "recall_shifted": 0.287,
+     "precision": 0.088,
+     "precision_shifted": 0.027,
+     "cues_per_min": 2.89,
+     "delay_median_s": -0.14,
+     "delay_p90_s": 1.37
+    },
+    "enter_vs_break_end": {
+     "n_ref": 127,
+     "recall": 0.843,
+     "recall_shifted": 0.377,
+     "precision": 0.042,
+     "precision_shifted": 0.019,
+     "cues_per_min": 4.49,
+     "delay_median_s": 0.62,
+     "delay_p90_s": 1.64
+    },
+    "leave_vs_break_start": {
+     "n_ref": 127,
+     "recall": 0.976,
+     "recall_shifted": 0.293,
+     "precision": 0.068,
+     "precision_shifted": 0.02,
+     "cues_per_min": 3.2,
+     "delay_median_s": 0.35,
+     "delay_p90_s": 1.58
+    },
+    "enter_vs_drop": {
+     "n_ref": 154,
+     "recall": 0.974,
+     "recall_shifted": 0.403,
+     "precision": 0.058,
+     "precision_shifted": 0.024,
+     "cues_per_min": 4.49,
+     "delay_median_s": -0.11,
+     "delay_p90_s": 1.44
+    }
+   },
+   "dev, misaligned": {
+    "tracks": 11,
+    "minutes": 52.7,
+    "tension_episodes": {
+     "n": 59,
+     "share_in_build": 0.356,
+     "outside_n": 38,
+     "outside_ending_at_a_mark": 0.211,
+     "outside_peak_median": 0.51,
+     "inside_peak_median": 0.56
+    },
+    "builds": {
+     "n": 21,
+     "tension_inside": 0.172,
+     "tension_outside": 0.074,
+     "auc": 0.706,
+     "auc_shifted": 0.495,
+     "rise_inside": 0.165,
+     "rise_shifted": 0.011
+    },
+    "drops": {
+     "n": 19,
+     "tension_raised_before": 0.947,
+     "shifted": 0.429,
+     "lead_s_median": 1.2,
+     "lead_s_p25_p75": [
+      -0.1,
+      4.2
+     ]
+    },
+    "release_vs_drop": {
+     "n_ref": 19,
+     "recall": 0.895,
+     "recall_shifted": 0.292,
+     "precision": 0.092,
+     "precision_shifted": 0.03,
+     "cues_per_min": 3.49,
+     "delay_median_s": 0.05,
+     "delay_p90_s": 1.41
+    },
+    "enter_vs_break_end": {
+     "n_ref": 7,
+     "recall": 0.857,
+     "recall_shifted": 0.407,
+     "precision": 0.021,
+     "precision_shifted": 0.01,
+     "cues_per_min": 5.42,
+     "delay_median_s": 0.75,
+     "delay_p90_s": 1.72
+    },
+    "leave_vs_break_start": {
+     "n_ref": 7,
+     "recall": 1.0,
+     "recall_shifted": 0.421,
+     "precision": 0.038,
+     "precision_shifted": 0.016,
+     "cues_per_min": 3.49,
+     "delay_median_s": -0.07,
+     "delay_p90_s": 2.11
+    },
+    "enter_vs_drop": {
+     "n_ref": 19,
+     "recall": 0.947,
+     "recall_shifted": 0.45,
+     "precision": 0.063,
+     "precision_shifted": 0.03,
+     "cues_per_min": 5.42,
+     "delay_median_s": 0.21,
+     "delay_p90_s": 2.45
+    }
+   },
+   "misaligned": {
+    "tracks": 23,
+    "minutes": 106.4,
+    "tension_episodes": {
+     "n": 105,
+     "share_in_build": 0.429,
+     "outside_n": 60,
+     "outside_ending_at_a_mark": 0.233,
+     "outside_peak_median": 0.5,
+     "inside_peak_median": 0.61
+    },
+    "builds": {
+     "n": 44,
+     "tension_inside": 0.18,
+     "tension_outside": 0.074,
+     "auc": 0.709,
+     "auc_shifted": 0.486,
+     "rise_inside": 0.191,
+     "rise_shifted": 0.001
+    },
+    "drops": {
+     "n": 39,
+     "tension_raised_before": 0.923,
+     "shifted": 0.394,
+     "lead_s_median": 1.6,
+     "lead_s_p25_p75": [
+      -0.8,
+      4.9
+     ]
+    },
+    "release_vs_drop": {
+     "n_ref": 39,
+     "recall": 0.872,
+     "recall_shifted": 0.264,
+     "precision": 0.097,
+     "precision_shifted": 0.029,
+     "cues_per_min": 3.3,
+     "delay_median_s": -0.01,
+     "delay_p90_s": 1.92
+    },
+    "enter_vs_break_end": {
+     "n_ref": 21,
+     "recall": 0.714,
+     "recall_shifted": 0.39,
+     "precision": 0.028,
+     "precision_shifted": 0.015,
+     "cues_per_min": 5.1,
+     "delay_median_s": 0.98,
+     "delay_p90_s": 1.57
+    },
+    "leave_vs_break_start": {
+     "n_ref": 21,
+     "recall": 0.714,
+     "recall_shifted": 0.31,
+     "precision": 0.044,
+     "precision_shifted": 0.019,
+     "cues_per_min": 3.23,
+     "delay_median_s": 1.0,
+     "delay_p90_s": 1.93
+    },
+    "enter_vs_drop": {
+     "n_ref": 39,
+     "recall": 0.923,
+     "recall_shifted": 0.385,
+     "precision": 0.066,
+     "precision_shifted": 0.028,
+     "cues_per_min": 5.1,
+     "delay_median_s": 0.04,
+     "delay_p90_s": 2.28
+    }
+   },
+   "dev, no evidence": {
+    "tracks": 5,
+    "minutes": 25.9,
+    "tension_episodes": {
+     "n": 16,
+     "share_in_build": 0.25,
+     "outside_n": 12,
+     "outside_ending_at_a_mark": 0.167,
+     "outside_peak_median": 0.43,
+     "inside_peak_median": 0.48
+    },
+    "builds": {
+     "n": 5,
+     "tension_inside": 0.121,
+     "tension_outside": 0.079,
+     "auc": 0.587,
+     "auc_shifted": 0.452,
+     "rise_inside": 0.164,
+     "rise_shifted": -0.025
+    },
+    "drops": {
+     "n": 0,
+     "tension_raised_before": 0.0,
+     "shifted": 0.0,
+     "lead_s_median": null,
+     "lead_s_p25_p75": null
+    },
+    "release_vs_drop": {
+     "n_ref": 0,
+     "recall": 0.0,
+     "recall_shifted": 0.0,
+     "precision": 0.0,
+     "precision_shifted": 0.0,
+     "cues_per_min": 2.71,
+     "delay_median_s": null,
+     "delay_p90_s": null
+    },
+    "enter_vs_break_end": {
+     "n_ref": 3,
+     "recall": 1.0,
+     "recall_shifted": 0.4,
+     "precision": 0.029,
+     "precision_shifted": 0.012,
+     "cues_per_min": 4.02,
+     "delay_median_s": 0.88,
+     "delay_p90_s": 1.08
+    },
+    "leave_vs_break_start": {
+     "n_ref": 3,
+     "recall": 1.0,
+     "recall_shifted": 0.267,
+     "precision": 0.04,
+     "precision_shifted": 0.011,
+     "cues_per_min": 2.9,
+     "delay_median_s": 0.52,
+     "delay_p90_s": 1.74
+    },
+    "enter_vs_drop": {
+     "n_ref": 0,
+     "recall": 0.0,
+     "recall_shifted": 0.0,
+     "precision": 0.0,
+     "precision_shifted": 0.0,
+     "cues_per_min": 4.02,
+     "delay_median_s": null,
+     "delay_p90_s": null
+    }
+   },
+   "no evidence": {
+    "tracks": 11,
+    "minutes": 54.1,
+    "tension_episodes": {
+     "n": 35,
+     "share_in_build": 0.314,
+     "outside_n": 24,
+     "outside_ending_at_a_mark": 0.125,
+     "outside_peak_median": 0.5,
+     "inside_peak_median": 0.44
+    },
+    "builds": {
+     "n": 12,
+     "tension_inside": 0.181,
+     "tension_outside": 0.087,
+     "auc": 0.714,
+     "auc_shifted": 0.445,
+     "rise_inside": 0.188,
+     "rise_shifted": -0.018
+    },
+    "drops": {
+     "n": 0,
+     "tension_raised_before": 0.0,
+     "shifted": 0.0,
+     "lead_s_median": null,
+     "lead_s_p25_p75": null
+    },
+    "release_vs_drop": {
+     "n_ref": 0,
+     "recall": 0.0,
+     "recall_shifted": 0.0,
+     "precision": 0.0,
+     "precision_shifted": 0.0,
+     "cues_per_min": 2.35,
+     "delay_median_s": null,
+     "delay_p90_s": null
+    },
+    "enter_vs_break_end": {
+     "n_ref": 6,
+     "recall": 0.833,
+     "recall_shifted": 0.333,
+     "precision": 0.027,
+     "precision_shifted": 0.011,
+     "cues_per_min": 3.46,
+     "delay_median_s": 0.88,
+     "delay_p90_s": 2.17
+    },
+    "leave_vs_break_start": {
+     "n_ref": 6,
+     "recall": 0.667,
+     "recall_shifted": 0.242,
+     "precision": 0.026,
+     "precision_shifted": 0.009,
+     "cues_per_min": 2.83,
+     "delay_median_s": 0.42,
+     "delay_p90_s": 1.58
+    },
+    "enter_vs_drop": {
+     "n_ref": 0,
+     "recall": 0.0,
+     "recall_shifted": 0.0,
+     "precision": 0.0,
+     "precision_shifted": 0.0,
+     "cues_per_min": 3.46,
+     "delay_median_s": null,
+     "delay_p90_s": null
+    }
+   },
+   "dev, doubtful": {
+    "tracks": 41,
+    "minutes": 195.3,
+    "tension_episodes": {
+     "n": 190,
+     "share_in_build": 0.368,
+     "outside_n": 120,
+     "outside_ending_at_a_mark": 0.283,
+     "outside_peak_median": 0.54,
+     "inside_peak_median": 0.67
+    },
+    "builds": {
+     "n": 65,
+     "tension_inside": 0.224,
+     "tension_outside": 0.099,
+     "auc": 0.732,
+     "auc_shifted": 0.475,
+     "rise_inside": 0.238,
+     "rise_shifted": 0.005
+    },
+    "drops": {
+     "n": 51,
+     "tension_raised_before": 0.882,
+     "shifted": 0.407,
+     "lead_s_median": 3.8,
+     "lead_s_p25_p75": [
+      0.7,
+      8.3
+     ]
+    },
+    "release_vs_drop": {
+     "n_ref": 51,
+     "recall": 0.784,
+     "recall_shifted": 0.227,
+     "precision": 0.075,
+     "precision_shifted": 0.022,
+     "cues_per_min": 2.73,
+     "delay_median_s": -0.73,
+     "delay_p90_s": 1.43
+    },
+    "enter_vs_break_end": {
+     "n_ref": 42,
+     "recall": 0.81,
+     "recall_shifted": 0.355,
+     "precision": 0.041,
+     "precision_shifted": 0.018,
+     "cues_per_min": 4.28,
+     "delay_median_s": 0.63,
+     "delay_p90_s": 1.71
+    },
+    "leave_vs_break_start": {
+     "n_ref": 42,
+     "recall": 0.714,
+     "recall_shifted": 0.254,
+     "precision": 0.051,
+     "precision_shifted": 0.018,
+     "cues_per_min": 2.99,
+     "delay_median_s": 0.52,
+     "delay_p90_s": 1.79
+    },
+    "enter_vs_drop": {
+     "n_ref": 51,
+     "recall": 0.784,
+     "recall_shifted": 0.349,
+     "precision": 0.048,
+     "precision_shifted": 0.021,
+     "cues_per_min": 4.28,
+     "delay_median_s": -0.39,
+     "delay_p90_s": 1.64
+    }
+   },
+   "doubtful": {
+    "tracks": 82,
+    "minutes": 395.6,
+    "tension_episodes": {
+     "n": 349,
+     "share_in_build": 0.361,
+     "outside_n": 223,
+     "outside_ending_at_a_mark": 0.233,
+     "outside_peak_median": 0.52,
+     "inside_peak_median": 0.67
+    },
+    "builds": {
+     "n": 127,
+     "tension_inside": 0.2,
+     "tension_outside": 0.095,
+     "auc": 0.699,
+     "auc_shifted": 0.475,
+     "rise_inside": 0.21,
+     "rise_shifted": 0.005
+    },
+    "drops": {
+     "n": 95,
+     "tension_raised_before": 0.895,
+     "shifted": 0.429,
+     "lead_s_median": 2.7,
+     "lead_s_p25_p75": [
+      -0.1,
+      7.1
+     ]
+    },
+    "release_vs_drop": {
+     "n_ref": 95,
+     "recall": 0.821,
+     "recall_shifted": 0.256,
+     "precision": 0.071,
+     "precision_shifted": 0.022,
+     "cues_per_min": 2.76,
+     "delay_median_s": -0.42,
+     "delay_p90_s": 1.54
+    },
+    "enter_vs_break_end": {
+     "n_ref": 86,
+     "recall": 0.791,
+     "recall_shifted": 0.352,
+     "precision": 0.04,
+     "precision_shifted": 0.018,
+     "cues_per_min": 4.29,
+     "delay_median_s": 0.67,
+     "delay_p90_s": 1.74
+    },
+    "leave_vs_break_start": {
+     "n_ref": 86,
+     "recall": 0.721,
+     "recall_shifted": 0.246,
+     "precision": 0.054,
+     "precision_shifted": 0.019,
+     "cues_per_min": 2.88,
+     "delay_median_s": 0.46,
+     "delay_p90_s": 2.47
+    },
+    "enter_vs_drop": {
+     "n_ref": 95,
+     "recall": 0.832,
+     "recall_shifted": 0.363,
+     "precision": 0.047,
+     "precision_shifted": 0.02,
+     "cues_per_min": 4.29,
+     "delay_median_s": -0.04,
+     "delay_p90_s": 1.77
+    }
+   },
+   "test, doubtful": {
+    "tracks": 41,
+    "minutes": 200.2,
+    "tension_episodes": {
+     "n": 159,
+     "share_in_build": 0.352,
+     "outside_n": 103,
+     "outside_ending_at_a_mark": 0.175,
+     "outside_peak_median": 0.5,
+     "inside_peak_median": 0.61
+    },
+    "builds": {
+     "n": 62,
+     "tension_inside": 0.174,
+     "tension_outside": 0.091,
+     "auc": 0.662,
+     "auc_shifted": 0.474,
+     "rise_inside": 0.18,
+     "rise_shifted": 0.005
+    },
+    "drops": {
+     "n": 44,
+     "tension_raised_before": 0.909,
+     "shifted": 0.455,
+     "lead_s_median": 1.4,
+     "lead_s_p25_p75": [
+      -0.5,
+      4.8
+     ]
+    },
+    "release_vs_drop": {
+     "n_ref": 44,
+     "recall": 0.864,
+     "recall_shifted": 0.29,
+     "precision": 0.068,
+     "precision_shifted": 0.023,
+     "cues_per_min": 2.78,
+     "delay_median_s": 0.16,
+     "delay_p90_s": 1.54
+    },
+    "enter_vs_break_end": {
+     "n_ref": 44,
+     "recall": 0.773,
+     "recall_shifted": 0.349,
+     "precision": 0.04,
+     "precision_shifted": 0.018,
+     "cues_per_min": 4.29,
+     "delay_median_s": 0.67,
+     "delay_p90_s": 1.77
+    },
+    "leave_vs_break_start": {
+     "n_ref": 44,
+     "recall": 0.727,
+     "recall_shifted": 0.239,
+     "precision": 0.058,
+     "precision_shifted": 0.019,
+     "cues_per_min": 2.77,
+     "delay_median_s": 0.44,
+     "delay_p90_s": 2.69
+    },
+    "enter_vs_drop": {
+     "n_ref": 44,
+     "recall": 0.886,
+     "recall_shifted": 0.38,
+     "precision": 0.045,
+     "precision_shifted": 0.019,
+     "cues_per_min": 4.29,
+     "delay_median_s": 0.23,
+     "delay_p90_s": 1.77
+    }
+   },
+   "test, misaligned": {
+    "tracks": 12,
+    "minutes": 53.7,
+    "tension_episodes": {
+     "n": 46,
+     "share_in_build": 0.522,
+     "outside_n": 22,
+     "outside_ending_at_a_mark": 0.273,
+     "outside_peak_median": 0.47,
+     "inside_peak_median": 0.73
+    },
+    "builds": {
+     "n": 23,
+     "tension_inside": 0.189,
+     "tension_outside": 0.075,
+     "auc": 0.712,
+     "auc_shifted": 0.474,
+     "rise_inside": 0.224,
+     "rise_shifted": -0.012
+    },
+    "drops": {
+     "n": 20,
+     "tension_raised_before": 0.9,
+     "shifted": 0.36,
+     "lead_s_median": 2.0,
+     "lead_s_p25_p75": [
+      -1.0,
+      6.8
+     ]
+    },
+    "release_vs_drop": {
+     "n_ref": 20,
+     "recall": 0.85,
+     "recall_shifted": 0.237,
+     "precision": 0.102,
+     "precision_shifted": 0.028,
+     "cues_per_min": 3.11,
+     "delay_median_s": -0.18,
+     "delay_p90_s": 1.59
+    },
+    "enter_vs_break_end": {
+     "n_ref": 14,
+     "recall": 0.643,
+     "recall_shifted": 0.382,
+     "precision": 0.035,
+     "precision_shifted": 0.021,
+     "cues_per_min": 4.79,
+     "delay_median_s": 0.98,
+     "delay_p90_s": 1.53
+    },
+    "leave_vs_break_start": {
+     "n_ref": 14,
+     "recall": 0.571,
+     "recall_shifted": 0.254,
+     "precision": 0.05,
+     "precision_shifted": 0.022,
+     "cues_per_min": 2.98,
+     "delay_median_s": 1.29,
+     "delay_p90_s": 1.74
+    },
+    "enter_vs_drop": {
+     "n_ref": 20,
+     "recall": 0.9,
+     "recall_shifted": 0.323,
+     "precision": 0.07,
+     "precision_shifted": 0.025,
+     "cues_per_min": 4.79,
+     "delay_median_s": -0.25,
+     "delay_p90_s": 2.12
+    }
+   },
+   "test, no evidence": {
+    "tracks": 6,
+    "minutes": 28.2,
+    "tension_episodes": {
+     "n": 19,
+     "share_in_build": 0.368,
+     "outside_n": 12,
+     "outside_ending_at_a_mark": 0.083,
+     "outside_peak_median": 0.55,
+     "inside_peak_median": 0.43
+    },
+    "builds": {
+     "n": 7,
+     "tension_inside": 0.226,
+     "tension_outside": 0.094,
+     "auc": 0.809,
+     "auc_shifted": 0.439,
+     "rise_inside": 0.207,
+     "rise_shifted": -0.013
+    },
+    "drops": {
+     "n": 0,
+     "tension_raised_before": 0.0,
+     "shifted": 0.0,
+     "lead_s_median": null,
+     "lead_s_p25_p75": null
+    },
+    "release_vs_drop": {
+     "n_ref": 0,
+     "recall": 0.0,
+     "recall_shifted": 0.0,
+     "precision": 0.0,
+     "precision_shifted": 0.0,
+     "cues_per_min": 2.02,
+     "delay_median_s": null,
+     "delay_p90_s": null
+    },
+    "enter_vs_break_end": {
+     "n_ref": 3,
+     "recall": 0.667,
+     "recall_shifted": 0.267,
+     "precision": 0.024,
+     "precision_shifted": 0.01,
+     "cues_per_min": 2.94,
+     "delay_median_s": 0.79,
+     "delay_p90_s": 2.45
+    },
+    "leave_vs_break_start": {
+     "n_ref": 3,
+     "recall": 0.333,
+     "recall_shifted": 0.217,
+     "precision": 0.013,
+     "precision_shifted": 0.008,
+     "cues_per_min": 2.76,
+     "delay_median_s": -0.78,
+     "delay_p90_s": -0.78
+    },
+    "enter_vs_drop": {
+     "n_ref": 0,
+     "recall": 0.0,
+     "recall_shifted": 0.0,
+     "precision": 0.0,
+     "precision_shifted": 0.0,
+     "cues_per_min": 2.94,
+     "delay_median_s": null,
+     "delay_p90_s": null
+    }
+   }
+  },
+  "v9": {
+   "test, in sync": {
+    "tracks": 112,
+    "minutes": 570.0,
+    "tension_episodes": {
+     "n": 625,
+     "share_in_build": 0.365,
+     "outside_n": 397,
+     "outside_ending_at_a_mark": 0.239,
+     "outside_peak_median": 0.56,
+     "inside_peak_median": 0.71
+    },
+    "builds": {
+     "n": 211,
+     "tension_inside": 0.249,
+     "tension_outside": 0.134,
+     "auc": 0.704,
+     "auc_shifted": 0.479,
+     "rise_inside": 0.208,
+     "rise_shifted": -0.0
+    },
+    "drops": {
+     "n": 147,
+     "tension_raised_before": 0.973,
+     "shifted": 0.474,
+     "lead_s_median": 2.1,
+     "lead_s_p25_p75": [
+      -0.2,
+      7.0
+     ]
+    },
+    "release_vs_drop": {
+     "n_ref": 147,
+     "recall": 0.918,
+     "recall_shifted": 0.29,
+     "precision": 0.076,
+     "precision_shifted": 0.024,
+     "cues_per_min": 3.11,
+     "delay_median_s": 0.07,
+     "delay_p90_s": 1.08
+    },
+    "enter_vs_break_end": {
+     "n_ref": 131,
+     "recall": 0.863,
+     "recall_shifted": 0.335,
+     "precision": 0.043,
+     "precision_shifted": 0.017,
+     "cues_per_min": 4.65,
+     "delay_median_s": 0.45,
+     "delay_p90_s": 1.69
+    },
+    "leave_vs_break_start": {
+     "n_ref": 131,
+     "recall": 0.908,
+     "recall_shifted": 0.311,
+     "precision": 0.053,
+     "precision_shifted": 0.018,
+     "cues_per_min": 3.96,
+     "delay_median_s": 0.53,
+     "delay_p90_s": 1.7
+    },
+    "enter_vs_drop": {
+     "n_ref": 147,
+     "recall": 0.959,
+     "recall_shifted": 0.402,
+     "precision": 0.053,
+     "precision_shifted": 0.022,
+     "cues_per_min": 4.65,
+     "delay_median_s": 0.09,
+     "delay_p90_s": 1.19
+    }
+   },
+   "dev, in sync": {
+    "tracks": 111,
+    "minutes": 571.7,
+    "tension_episodes": {
+     "n": 645,
+     "share_in_build": 0.375,
+     "outside_n": 403,
+     "outside_ending_at_a_mark": 0.233,
+     "outside_peak_median": 0.55,
+     "inside_peak_median": 0.74
+    },
+    "builds": {
+     "n": 201,
+     "tension_inside": 0.262,
+     "tension_outside": 0.139,
+     "auc": 0.718,
+     "auc_shifted": 0.488,
+     "rise_inside": 0.21,
+     "rise_shifted": -0.001
+    },
+    "drops": {
+     "n": 154,
+     "tension_raised_before": 0.974,
+     "shifted": 0.473,
+     "lead_s_median": 4.4,
+     "lead_s_p25_p75": [
+      0.1,
+      8.5
+     ]
+    },
+    "release_vs_drop": {
+     "n_ref": 154,
+     "recall": 0.974,
+     "recall_shifted": 0.305,
+     "precision": 0.085,
+     "precision_shifted": 0.027,
+     "cues_per_min": 3.07,
+     "delay_median_s": -0.15,
+     "delay_p90_s": 1.3
+    },
+    "enter_vs_break_end": {
+     "n_ref": 127,
+     "recall": 0.843,
+     "recall_shifted": 0.38,
+     "precision": 0.042,
+     "precision_shifted": 0.019,
+     "cues_per_min": 4.44,
+     "delay_median_s": 0.73,
+     "delay_p90_s": 1.82
+    },
+    "leave_vs_break_start": {
+     "n_ref": 127,
+     "recall": 0.976,
+     "recall_shifted": 0.338,
+     "precision": 0.055,
+     "precision_shifted": 0.019,
+     "cues_per_min": 3.94,
+     "delay_median_s": 0.15,
+     "delay_p90_s": 1.38
+    },
+    "enter_vs_drop": {
+     "n_ref": 154,
+     "recall": 0.961,
+     "recall_shifted": 0.412,
+     "precision": 0.058,
+     "precision_shifted": 0.025,
+     "cues_per_min": 4.44,
+     "delay_median_s": -0.06,
+     "delay_p90_s": 1.44
+    }
+   },
+   "dev, misaligned": {
+    "tracks": 11,
+    "minutes": 52.7,
+    "tension_episodes": {
+     "n": 65,
+     "share_in_build": 0.338,
+     "outside_n": 43,
+     "outside_ending_at_a_mark": 0.279,
+     "outside_peak_median": 0.61,
+     "inside_peak_median": 0.64
+    },
+    "builds": {
+     "n": 21,
+     "tension_inside": 0.219,
+     "tension_outside": 0.126,
+     "auc": 0.685,
+     "auc_shifted": 0.499,
+     "rise_inside": 0.152,
+     "rise_shifted": 0.015
+    },
+    "drops": {
+     "n": 19,
+     "tension_raised_before": 0.947,
+     "shifted": 0.447,
+     "lead_s_median": 1.3,
+     "lead_s_p25_p75": [
+      -0.4,
+      4.1
+     ]
+    },
+    "release_vs_drop": {
+     "n_ref": 19,
+     "recall": 0.842,
+     "recall_shifted": 0.321,
+     "precision": 0.08,
+     "precision_shifted": 0.03,
+     "cues_per_min": 3.81,
+     "delay_median_s": -0.15,
+     "delay_p90_s": 2.12
+    },
+    "enter_vs_break_end": {
+     "n_ref": 7,
+     "recall": 0.857,
+     "recall_shifted": 0.421,
+     "precision": 0.021,
+     "precision_shifted": 0.01,
+     "cues_per_min": 5.37,
+     "delay_median_s": 0.31,
+     "delay_p90_s": 1.13
+    },
+    "leave_vs_break_start": {
+     "n_ref": 7,
+     "recall": 1.0,
+     "recall_shifted": 0.436,
+     "precision": 0.029,
+     "precision_shifted": 0.013,
+     "cues_per_min": 4.59,
+     "delay_median_s": -0.12,
+     "delay_p90_s": 1.05
+    },
+    "enter_vs_drop": {
+     "n_ref": 19,
+     "recall": 0.895,
+     "recall_shifted": 0.45,
+     "precision": 0.06,
+     "precision_shifted": 0.03,
+     "cues_per_min": 5.37,
+     "delay_median_s": 0.05,
+     "delay_p90_s": 2.39
+    }
+   },
+   "misaligned": {
+    "tracks": 23,
+    "minutes": 106.4,
+    "tension_episodes": {
+     "n": 117,
+     "share_in_build": 0.41,
+     "outside_n": 69,
+     "outside_ending_at_a_mark": 0.29,
+     "outside_peak_median": 0.59,
+     "inside_peak_median": 0.67
+    },
+    "builds": {
+     "n": 44,
+     "tension_inside": 0.237,
+     "tension_outside": 0.125,
+     "auc": 0.708,
+     "auc_shifted": 0.486,
+     "rise_inside": 0.181,
+     "rise_shifted": 0.002
+    },
+    "drops": {
+     "n": 39,
+     "tension_raised_before": 0.923,
+     "shifted": 0.404,
+     "lead_s_median": 2.4,
+     "lead_s_p25_p75": [
+      -0.8,
+      6.5
+     ]
+    },
+    "release_vs_drop": {
+     "n_ref": 39,
+     "recall": 0.846,
+     "recall_shifted": 0.268,
+     "precision": 0.09,
+     "precision_shifted": 0.029,
+     "cues_per_min": 3.43,
+     "delay_median_s": -0.1,
+     "delay_p90_s": 2.19
+    },
+    "enter_vs_break_end": {
+     "n_ref": 21,
+     "recall": 0.667,
+     "recall_shifted": 0.34,
+     "precision": 0.027,
+     "precision_shifted": 0.014,
+     "cues_per_min": 4.95,
+     "delay_median_s": 0.6,
+     "delay_p90_s": 1.39
+    },
+    "leave_vs_break_start": {
+     "n_ref": 21,
+     "recall": 0.714,
+     "recall_shifted": 0.348,
+     "precision": 0.032,
+     "precision_shifted": 0.016,
+     "cues_per_min": 4.34,
+     "delay_median_s": 0.4,
+     "delay_p90_s": 1.93
+    },
+    "enter_vs_drop": {
+     "n_ref": 39,
+     "recall": 0.897,
+     "recall_shifted": 0.395,
+     "precision": 0.066,
+     "precision_shifted": 0.029,
+     "cues_per_min": 4.95,
+     "delay_median_s": 0.04,
+     "delay_p90_s": 2.24
+    }
+   },
+   "dev, no evidence": {
+    "tracks": 5,
+    "minutes": 25.9,
+    "tension_episodes": {
+     "n": 15,
+     "share_in_build": 0.2,
+     "outside_n": 12,
+     "outside_ending_at_a_mark": 0.167,
+     "outside_peak_median": 0.62,
+     "inside_peak_median": 0.67
+    },
+    "builds": {
+     "n": 5,
+     "tension_inside": 0.169,
+     "tension_outside": 0.131,
+     "auc": 0.601,
+     "auc_shifted": 0.46,
+     "rise_inside": 0.182,
+     "rise_shifted": -0.021
+    },
+    "drops": {
+     "n": 0,
+     "tension_raised_before": 0.0,
+     "shifted": 0.0,
+     "lead_s_median": null,
+     "lead_s_p25_p75": null
+    },
+    "release_vs_drop": {
+     "n_ref": 0,
+     "recall": 0.0,
+     "recall_shifted": 0.0,
+     "precision": 0.0,
+     "precision_shifted": 0.0,
+     "cues_per_min": 2.86,
+     "delay_median_s": null,
+     "delay_p90_s": null
+    },
+    "enter_vs_break_end": {
+     "n_ref": 3,
+     "recall": 1.0,
+     "recall_shifted": 0.383,
+     "precision": 0.031,
+     "precision_shifted": 0.012,
+     "cues_per_min": 3.79,
+     "delay_median_s": 0.74,
+     "delay_p90_s": 1.01
+    },
+    "leave_vs_break_start": {
+     "n_ref": 3,
+     "recall": 1.0,
+     "recall_shifted": 0.383,
+     "precision": 0.026,
+     "precision_shifted": 0.01,
+     "cues_per_min": 4.44,
+     "delay_median_s": 1.02,
+     "delay_p90_s": 1.83
+    },
+    "enter_vs_drop": {
+     "n_ref": 0,
+     "recall": 0.0,
+     "recall_shifted": 0.0,
+     "precision": 0.0,
+     "precision_shifted": 0.0,
+     "cues_per_min": 3.79,
+     "delay_median_s": null,
+     "delay_p90_s": null
+    }
+   },
+   "no evidence": {
+    "tracks": 11,
+    "minutes": 54.1,
+    "tension_episodes": {
+     "n": 33,
+     "share_in_build": 0.242,
+     "outside_n": 25,
+     "outside_ending_at_a_mark": 0.08,
+     "outside_peak_median": 0.59,
+     "inside_peak_median": 0.62
+    },
+    "builds": {
+     "n": 12,
+     "tension_inside": 0.211,
+     "tension_outside": 0.129,
+     "auc": 0.687,
+     "auc_shifted": 0.457,
+     "rise_inside": 0.217,
+     "rise_shifted": -0.016
+    },
+    "drops": {
+     "n": 0,
+     "tension_raised_before": 0.0,
+     "shifted": 0.0,
+     "lead_s_median": null,
+     "lead_s_p25_p75": null
+    },
+    "release_vs_drop": {
+     "n_ref": 0,
+     "recall": 0.0,
+     "recall_shifted": 0.0,
+     "precision": 0.0,
+     "precision_shifted": 0.0,
+     "cues_per_min": 2.35,
+     "delay_median_s": null,
+     "delay_p90_s": null
+    },
+    "enter_vs_break_end": {
+     "n_ref": 6,
+     "recall": 0.833,
+     "recall_shifted": 0.317,
+     "precision": 0.029,
+     "precision_shifted": 0.011,
+     "cues_per_min": 3.22,
+     "delay_median_s": 0.42,
+     "delay_p90_s": 0.95
+    },
+    "leave_vs_break_start": {
+     "n_ref": 6,
+     "recall": 0.833,
+     "recall_shifted": 0.317,
+     "precision": 0.022,
+     "precision_shifted": 0.008,
+     "cues_per_min": 4.29,
+     "delay_median_s": 0.29,
+     "delay_p90_s": 1.63
+    },
+    "enter_vs_drop": {
+     "n_ref": 0,
+     "recall": 0.0,
+     "recall_shifted": 0.0,
+     "precision": 0.0,
+     "precision_shifted": 0.0,
+     "cues_per_min": 3.22,
+     "delay_median_s": null,
+     "delay_p90_s": null
+    }
+   },
+   "dev, doubtful": {
+    "tracks": 41,
+    "minutes": 195.3,
+    "tension_episodes": {
+     "n": 215,
+     "share_in_build": 0.344,
+     "outside_n": 141,
+     "outside_ending_at_a_mark": 0.262,
+     "outside_peak_median": 0.57,
+     "inside_peak_median": 0.74
+    },
+    "builds": {
+     "n": 65,
+     "tension_inside": 0.275,
+     "tension_outside": 0.145,
+     "auc": 0.721,
+     "auc_shifted": 0.479,
+     "rise_inside": 0.246,
+     "rise_shifted": 0.007
+    },
+    "drops": {
+     "n": 51,
+     "tension_raised_before": 0.902,
+     "shifted": 0.435,
+     "lead_s_median": 3.7,
+     "lead_s_p25_p75": [
+      0.9,
+      8.5
+     ]
+    },
+    "release_vs_drop": {
+     "n_ref": 51,
+     "recall": 0.784,
+     "recall_shifted": 0.252,
+     "precision": 0.068,
+     "precision_shifted": 0.022,
+     "cues_per_min": 2.99,
+     "delay_median_s": -1.23,
+     "delay_p90_s": 1.35
+    },
+    "enter_vs_break_end": {
+     "n_ref": 42,
+     "recall": 0.881,
+     "recall_shifted": 0.345,
+     "precision": 0.043,
+     "precision_shifted": 0.017,
+     "cues_per_min": 4.4,
+     "delay_median_s": 0.56,
+     "delay_p90_s": 1.84
+    },
+    "leave_vs_break_start": {
+     "n_ref": 42,
+     "recall": 0.786,
+     "recall_shifted": 0.337,
+     "precision": 0.042,
+     "precision_shifted": 0.018,
+     "cues_per_min": 3.99,
+     "delay_median_s": 0.13,
+     "delay_p90_s": 1.7
+    },
+    "enter_vs_drop": {
+     "n_ref": 51,
+     "recall": 0.824,
+     "recall_shifted": 0.363,
+     "precision": 0.049,
+     "precision_shifted": 0.022,
+     "cues_per_min": 4.4,
+     "delay_median_s": -0.56,
+     "delay_p90_s": 1.88
+    }
+   },
+   "doubtful": {
+    "tracks": 82,
+    "minutes": 395.6,
+    "tension_episodes": {
+     "n": 405,
+     "share_in_build": 0.331,
+     "outside_n": 271,
+     "outside_ending_at_a_mark": 0.229,
+     "outside_peak_median": 0.55,
+     "inside_peak_median": 0.69
+    },
+    "builds": {
+     "n": 127,
+     "tension_inside": 0.248,
+     "tension_outside": 0.141,
+     "auc": 0.684,
+     "auc_shifted": 0.48,
+     "rise_inside": 0.205,
+     "rise_shifted": 0.006
+    },
+    "drops": {
+     "n": 95,
+     "tension_raised_before": 0.947,
+     "shifted": 0.451,
+     "lead_s_median": 1.8,
+     "lead_s_p25_p75": [
+      0.1,
+      6.1
+     ]
+    },
+    "release_vs_drop": {
+     "n_ref": 95,
+     "recall": 0.8,
+     "recall_shifted": 0.272,
+     "precision": 0.066,
+     "precision_shifted": 0.022,
+     "cues_per_min": 2.91,
+     "delay_median_s": -0.61,
+     "delay_p90_s": 1.72
+    },
+    "enter_vs_break_end": {
+     "n_ref": 86,
+     "recall": 0.826,
+     "recall_shifted": 0.349,
+     "precision": 0.042,
+     "precision_shifted": 0.018,
+     "cues_per_min": 4.3,
+     "delay_median_s": 0.58,
+     "delay_p90_s": 1.75
+    },
+    "leave_vs_break_start": {
+     "n_ref": 86,
+     "recall": 0.837,
+     "recall_shifted": 0.32,
+     "precision": 0.046,
+     "precision_shifted": 0.018,
+     "cues_per_min": 3.95,
+     "delay_median_s": 0.3,
+     "delay_p90_s": 2.47
+    },
+    "enter_vs_drop": {
+     "n_ref": 95,
+     "recall": 0.832,
+     "recall_shifted": 0.384,
+     "precision": 0.046,
+     "precision_shifted": 0.021,
+     "cues_per_min": 4.3,
+     "delay_median_s": 0.06,
+     "delay_p90_s": 1.9
+    }
+   },
+   "test, doubtful": {
+    "tracks": 41,
+    "minutes": 200.2,
+    "tension_episodes": {
+     "n": 190,
+     "share_in_build": 0.316,
+     "outside_n": 130,
+     "outside_ending_at_a_mark": 0.192,
+     "outside_peak_median": 0.53,
+     "inside_peak_median": 0.64
+    },
+    "builds": {
+     "n": 62,
+     "tension_inside": 0.218,
+     "tension_outside": 0.138,
+     "auc": 0.644,
+     "auc_shifted": 0.481,
+     "rise_inside": 0.16,
+     "rise_shifted": 0.005
+    },
+    "drops": {
+     "n": 44,
+     "tension_raised_before": 1.0,
+     "shifted": 0.468,
+     "lead_s_median": 0.6,
+     "lead_s_p25_p75": [
+      -0.2,
+      3.6
+     ]
+    },
+    "release_vs_drop": {
+     "n_ref": 44,
+     "recall": 0.818,
+     "recall_shifted": 0.295,
+     "precision": 0.063,
+     "precision_shifted": 0.023,
+     "cues_per_min": 2.84,
+     "delay_median_s": 0.1,
+     "delay_p90_s": 1.72
+    },
+    "enter_vs_break_end": {
+     "n_ref": 44,
+     "recall": 0.773,
+     "recall_shifted": 0.352,
+     "precision": 0.04,
+     "precision_shifted": 0.018,
+     "cues_per_min": 4.2,
+     "delay_median_s": 0.58,
+     "delay_p90_s": 1.7
+    },
+    "leave_vs_break_start": {
+     "n_ref": 44,
+     "recall": 0.886,
+     "recall_shifted": 0.303,
+     "precision": 0.05,
+     "precision_shifted": 0.017,
+     "cues_per_min": 3.9,
+     "delay_median_s": 0.5,
+     "delay_p90_s": 2.61
+    },
+    "enter_vs_drop": {
+     "n_ref": 44,
+     "recall": 0.841,
+     "recall_shifted": 0.408,
+     "precision": 0.044,
+     "precision_shifted": 0.021,
+     "cues_per_min": 4.2,
+     "delay_median_s": 0.28,
+     "delay_p90_s": 1.85
+    }
+   },
+   "test, misaligned": {
+    "tracks": 12,
+    "minutes": 53.7,
+    "tension_episodes": {
+     "n": 52,
+     "share_in_build": 0.5,
+     "outside_n": 26,
+     "outside_ending_at_a_mark": 0.308,
+     "outside_peak_median": 0.54,
+     "inside_peak_median": 0.76
+    },
+    "builds": {
+     "n": 23,
+     "tension_inside": 0.259,
+     "tension_outside": 0.124,
+     "auc": 0.737,
+     "auc_shifted": 0.47,
+     "rise_inside": 0.215,
+     "rise_shifted": -0.013
+    },
+    "drops": {
+     "n": 20,
+     "tension_raised_before": 0.9,
+     "shifted": 0.362,
+     "lead_s_median": 3.1,
+     "lead_s_p25_p75": [
+      -1.0,
+      7.5
+     ]
+    },
+    "release_vs_drop": {
+     "n_ref": 20,
+     "recall": 0.85,
+     "recall_shifted": 0.217,
+     "precision": 0.104,
+     "precision_shifted": 0.027,
+     "cues_per_min": 3.06,
+     "delay_median_s": -0.1,
+     "delay_p90_s": 1.59
+    },
+    "enter_vs_break_end": {
+     "n_ref": 14,
+     "recall": 0.571,
+     "recall_shifted": 0.3,
+     "precision": 0.033,
+     "precision_shifted": 0.017,
+     "cues_per_min": 4.55,
+     "delay_median_s": 0.77,
+     "delay_p90_s": 1.48
+    },
+    "leave_vs_break_start": {
+     "n_ref": 14,
+     "recall": 0.571,
+     "recall_shifted": 0.304,
+     "precision": 0.036,
+     "precision_shifted": 0.019,
+     "cues_per_min": 4.1,
+     "delay_median_s": 1.31,
+     "delay_p90_s": 1.91
+    },
+    "enter_vs_drop": {
+     "n_ref": 20,
+     "recall": 0.9,
+     "recall_shifted": 0.342,
+     "precision": 0.074,
+     "precision_shifted": 0.028,
+     "cues_per_min": 4.55,
+     "delay_median_s": -0.08,
+     "delay_p90_s": 1.52
+    }
+   },
+   "test, no evidence": {
+    "tracks": 6,
+    "minutes": 28.2,
+    "tension_episodes": {
+     "n": 18,
+     "share_in_build": 0.278,
+     "outside_n": 13,
+     "outside_ending_at_a_mark": 0.0,
+     "outside_peak_median": 0.59,
+     "inside_peak_median": 0.55
+    },
+    "builds": {
+     "n": 7,
+     "tension_inside": 0.242,
+     "tension_outside": 0.127,
+     "auc": 0.752,
+     "auc_shifted": 0.455,
+     "rise_inside": 0.242,
+     "rise_shifted": -0.012
+    },
+    "drops": {
+     "n": 0,
+     "tension_raised_before": 0.0,
+     "shifted": 0.0,
+     "lead_s_median": null,
+     "lead_s_p25_p75": null
+    },
+    "release_vs_drop": {
+     "n_ref": 0,
+     "recall": 0.0,
+     "recall_shifted": 0.0,
+     "precision": 0.0,
+     "precision_shifted": 0.0,
+     "cues_per_min": 1.88,
+     "delay_median_s": null,
+     "delay_p90_s": null
+    },
+    "enter_vs_break_end": {
+     "n_ref": 3,
+     "recall": 0.667,
+     "recall_shifted": 0.25,
+     "precision": 0.026,
+     "precision_shifted": 0.01,
+     "cues_per_min": 2.69,
+     "delay_median_s": -0.63,
+     "delay_p90_s": -0.14
+    },
+    "leave_vs_break_start": {
+     "n_ref": 3,
+     "recall": 0.667,
+     "recall_shifted": 0.25,
+     "precision": 0.017,
+     "precision_shifted": 0.006,
+     "cues_per_min": 4.14,
+     "delay_median_s": -1.13,
+     "delay_p90_s": -0.67
+    },
+    "enter_vs_drop": {
+     "n_ref": 0,
+     "recall": 0.0,
+     "recall_shifted": 0.0,
+     "precision": 0.0,
+     "precision_shifted": 0.0,
+     "cues_per_min": 2.69,
+     "delay_median_s": null,
+     "delay_p90_s": null
+    }
+   }
+  },
+  "t1": {
+   "test, in sync": {
+    "tracks": 112,
+    "minutes": 570.0,
+    "tension_episodes": {
+     "n": 781,
+     "share_in_build": 0.319,
+     "outside_n": 532,
+     "outside_ending_at_a_mark": 0.263,
+     "outside_peak_median": 0.52,
+     "inside_peak_median": 0.7
+    },
+    "builds": {
+     "n": 211,
+     "tension_inside": 0.263,
+     "tension_outside": 0.11,
+     "auc": 0.771,
+     "auc_shifted": 0.472,
+     "rise_inside": 0.296,
+     "rise_shifted": -0.005
+    },
+    "drops": {
+     "n": 147,
+     "tension_raised_before": 0.986,
+     "shifted": 0.504,
+     "lead_s_median": 7.7,
+     "lead_s_p25_p75": [
+      1.5,
+      12.1
+     ]
+    },
+    "release_vs_drop": {
+     "n_ref": 147,
+     "recall": 0.932,
+     "recall_shifted": 0.202,
+     "precision": 0.127,
+     "precision_shifted": 0.027,
+     "cues_per_min": 1.9,
+     "delay_median_s": 0.1,
+     "delay_p90_s": 1.46
+    },
+    "enter_vs_break_end": {
+     "n_ref": 131,
+     "recall": 0.847,
+     "recall_shifted": 0.348,
+     "precision": 0.045,
+     "precision_shifted": 0.019,
+     "cues_per_min": 4.29,
+     "delay_median_s": 0.45,
+     "delay_p90_s": 1.58
+    },
+    "leave_vs_break_start": {
+     "n_ref": 131,
+     "recall": 0.863,
+     "recall_shifted": 0.191,
+     "precision": 0.095,
+     "precision_shifted": 0.021,
+     "cues_per_min": 2.08,
+     "delay_median_s": 0.19,
+     "delay_p90_s": 1.34
+    },
+    "enter_vs_drop": {
+     "n_ref": 147,
+     "recall": 0.952,
+     "recall_shifted": 0.377,
+     "precision": 0.057,
+     "precision_shifted": 0.023,
+     "cues_per_min": 4.29,
+     "delay_median_s": 0.07,
+     "delay_p90_s": 1.35
+    }
+   },
+   "dev, in sync": {
+    "tracks": 111,
+    "minutes": 571.7,
+    "tension_episodes": {
+     "n": 784,
+     "share_in_build": 0.338,
+     "outside_n": 519,
+     "outside_ending_at_a_mark": 0.258,
+     "outside_peak_median": 0.53,
+     "inside_peak_median": 0.75
+    },
+    "builds": {
+     "n": 201,
+     "tension_inside": 0.289,
+     "tension_outside": 0.116,
+     "auc": 0.793,
+     "auc_shifted": 0.48,
+     "rise_inside": 0.313,
+     "rise_shifted": -0.007
+    },
+    "drops": {
+     "n": 154,
+     "tension_raised_before": 0.987,
+     "shifted": 0.488,
+     "lead_s_median": 9.4,
+     "lead_s_p25_p75": [
+      2.1,
+      11.8
+     ]
+    },
+    "release_vs_drop": {
+     "n_ref": 154,
+     "recall": 0.935,
+     "recall_shifted": 0.209,
+     "precision": 0.126,
+     "precision_shifted": 0.028,
+     "cues_per_min": 2.0,
+     "delay_median_s": -0.09,
+     "delay_p90_s": 1.74
+    },
+    "enter_vs_break_end": {
+     "n_ref": 127,
+     "recall": 0.85,
+     "recall_shifted": 0.383,
+     "precision": 0.045,
+     "precision_shifted": 0.02,
+     "cues_per_min": 4.19,
+     "delay_median_s": 0.67,
+     "delay_p90_s": 1.69
+    },
+    "leave_vs_break_start": {
+     "n_ref": 127,
+     "recall": 0.961,
+     "recall_shifted": 0.188,
+     "precision": 0.102,
+     "precision_shifted": 0.02,
+     "cues_per_min": 2.1,
+     "delay_median_s": -0.06,
+     "delay_p90_s": 1.28
+    },
+    "enter_vs_drop": {
+     "n_ref": 154,
+     "recall": 0.961,
+     "recall_shifted": 0.395,
+     "precision": 0.062,
+     "precision_shifted": 0.025,
+     "cues_per_min": 4.19,
+     "delay_median_s": 0.07,
+     "delay_p90_s": 1.63
+    }
+   },
+   "dev, misaligned": {
+    "tracks": 11,
+    "minutes": 52.7,
+    "tension_episodes": {
+     "n": 82,
+     "share_in_build": 0.244,
+     "outside_n": 62,
+     "outside_ending_at_a_mark": 0.21,
+     "outside_peak_median": 0.56,
+     "inside_peak_median": 0.72
+    },
+    "builds": {
+     "n": 21,
+     "tension_inside": 0.264,
+     "tension_outside": 0.104,
+     "auc": 0.795,
+     "auc_shifted": 0.489,
+     "rise_inside": 0.278,
+     "rise_shifted": 0.021
+    },
+    "drops": {
+     "n": 19,
+     "tension_raised_before": 0.947,
+     "shifted": 0.482,
+     "lead_s_median": 4.6,
+     "lead_s_p25_p75": [
+      -0.7,
+      6.4
+     ]
+    },
+    "release_vs_drop": {
+     "n_ref": 19,
+     "recall": 0.842,
+     "recall_shifted": 0.258,
+     "precision": 0.116,
+     "precision_shifted": 0.036,
+     "cues_per_min": 2.62,
+     "delay_median_s": 0.62,
+     "delay_p90_s": 2.48
+    },
+    "enter_vs_break_end": {
+     "n_ref": 7,
+     "recall": 0.857,
+     "recall_shifted": 0.4,
+     "precision": 0.023,
+     "precision_shifted": 0.011,
+     "cues_per_min": 4.95,
+     "delay_median_s": 0.43,
+     "delay_p90_s": 1.84
+    },
+    "leave_vs_break_start": {
+     "n_ref": 7,
+     "recall": 1.0,
+     "recall_shifted": 0.336,
+     "precision": 0.048,
+     "precision_shifted": 0.016,
+     "cues_per_min": 2.75,
+     "delay_median_s": -0.21,
+     "delay_p90_s": 1.67
+    },
+    "enter_vs_drop": {
+     "n_ref": 19,
+     "recall": 0.895,
+     "recall_shifted": 0.426,
+     "precision": 0.065,
+     "precision_shifted": 0.031,
+     "cues_per_min": 4.95,
+     "delay_median_s": 0.72,
+     "delay_p90_s": 2.46
+    }
+   },
+   "misaligned": {
+    "tracks": 23,
+    "minutes": 106.4,
+    "tension_episodes": {
+     "n": 147,
+     "share_in_build": 0.313,
+     "outside_n": 101,
+     "outside_ending_at_a_mark": 0.178,
+     "outside_peak_median": 0.53,
+     "inside_peak_median": 0.78
+    },
+    "builds": {
+     "n": 44,
+     "tension_inside": 0.271,
+     "tension_outside": 0.103,
+     "auc": 0.789,
+     "auc_shifted": 0.48,
+     "rise_inside": 0.277,
+     "rise_shifted": 0.001
+    },
+    "drops": {
+     "n": 39,
+     "tension_raised_before": 0.949,
+     "shifted": 0.465,
+     "lead_s_median": 4.9,
+     "lead_s_p25_p75": [
+      -0.0,
+      9.9
+     ]
+    },
+    "release_vs_drop": {
+     "n_ref": 39,
+     "recall": 0.846,
+     "recall_shifted": 0.204,
+     "precision": 0.134,
+     "precision_shifted": 0.032,
+     "cues_per_min": 2.32,
+     "delay_median_s": 0.72,
+     "delay_p90_s": 2.39
+    },
+    "enter_vs_break_end": {
+     "n_ref": 21,
+     "recall": 0.762,
+     "recall_shifted": 0.367,
+     "precision": 0.032,
+     "precision_shifted": 0.016,
+     "cues_per_min": 4.65,
+     "delay_median_s": 0.93,
+     "delay_p90_s": 1.62
+    },
+    "leave_vs_break_start": {
+     "n_ref": 21,
+     "recall": 0.714,
+     "recall_shifted": 0.26,
+     "precision": 0.056,
+     "precision_shifted": 0.02,
+     "cues_per_min": 2.53,
+     "delay_median_s": 0.02,
+     "delay_p90_s": 1.73
+    },
+    "enter_vs_drop": {
+     "n_ref": 39,
+     "recall": 0.872,
+     "recall_shifted": 0.371,
+     "precision": 0.069,
+     "precision_shifted": 0.029,
+     "cues_per_min": 4.65,
+     "delay_median_s": 0.67,
+     "delay_p90_s": 2.24
+    }
+   },
+   "dev, no evidence": {
+    "tracks": 5,
+    "minutes": 25.9,
+    "tension_episodes": {
+     "n": 27,
+     "share_in_build": 0.185,
+     "outside_n": 22,
+     "outside_ending_at_a_mark": 0.136,
+     "outside_peak_median": 0.52,
+     "inside_peak_median": 0.5
+    },
+    "builds": {
+     "n": 5,
+     "tension_inside": 0.198,
+     "tension_outside": 0.126,
+     "auc": 0.703,
+     "auc_shifted": 0.44,
+     "rise_inside": 0.204,
+     "rise_shifted": -0.022
+    },
+    "drops": {
+     "n": 0,
+     "tension_raised_before": 0.0,
+     "shifted": 0.0,
+     "lead_s_median": null,
+     "lead_s_p25_p75": null
+    },
+    "release_vs_drop": {
+     "n_ref": 0,
+     "recall": 0.0,
+     "recall_shifted": 0.0,
+     "precision": 0.0,
+     "precision_shifted": 0.0,
+     "cues_per_min": 2.47,
+     "delay_median_s": null,
+     "delay_p90_s": null
+    },
+    "enter_vs_break_end": {
+     "n_ref": 3,
+     "recall": 1.0,
+     "recall_shifted": 0.383,
+     "precision": 0.027,
+     "precision_shifted": 0.01,
+     "cues_per_min": 4.25,
+     "delay_median_s": 1.08,
+     "delay_p90_s": 1.22
+    },
+    "leave_vs_break_start": {
+     "n_ref": 3,
+     "recall": 1.0,
+     "recall_shifted": 0.25,
+     "precision": 0.054,
+     "precision_shifted": 0.013,
+     "cues_per_min": 2.16,
+     "delay_median_s": 1.16,
+     "delay_p90_s": 1.31
+    },
+    "enter_vs_drop": {
+     "n_ref": 0,
+     "recall": 0.0,
+     "recall_shifted": 0.0,
+     "precision": 0.0,
+     "precision_shifted": 0.0,
+     "cues_per_min": 4.25,
+     "delay_median_s": null,
+     "delay_p90_s": null
+    }
+   },
+   "no evidence": {
+    "tracks": 11,
+    "minutes": 54.1,
+    "tension_episodes": {
+     "n": 59,
+     "share_in_build": 0.22,
+     "outside_n": 46,
+     "outside_ending_at_a_mark": 0.109,
+     "outside_peak_median": 0.55,
+     "inside_peak_median": 0.58
+    },
+    "builds": {
+     "n": 12,
+     "tension_inside": 0.255,
+     "tension_outside": 0.113,
+     "auc": 0.81,
+     "auc_shifted": 0.438,
+     "rise_inside": 0.228,
+     "rise_shifted": -0.02
+    },
+    "drops": {
+     "n": 0,
+     "tension_raised_before": 0.0,
+     "shifted": 0.0,
+     "lead_s_median": null,
+     "lead_s_p25_p75": null
+    },
+    "release_vs_drop": {
+     "n_ref": 0,
+     "recall": 0.0,
+     "recall_shifted": 0.0,
+     "precision": 0.0,
+     "precision_shifted": 0.0,
+     "cues_per_min": 2.0,
+     "delay_median_s": null,
+     "delay_p90_s": null
+    },
+    "enter_vs_break_end": {
+     "n_ref": 6,
+     "recall": 1.0,
+     "recall_shifted": 0.358,
+     "precision": 0.028,
+     "precision_shifted": 0.01,
+     "cues_per_min": 3.95,
+     "delay_median_s": 0.68,
+     "delay_p90_s": 2.01
+    },
+    "leave_vs_break_start": {
+     "n_ref": 6,
+     "recall": 0.833,
+     "recall_shifted": 0.175,
+     "precision": 0.049,
+     "precision_shifted": 0.01,
+     "cues_per_min": 1.88,
+     "delay_median_s": 0.38,
+     "delay_p90_s": 1.27
+    },
+    "enter_vs_drop": {
+     "n_ref": 0,
+     "recall": 0.0,
+     "recall_shifted": 0.0,
+     "precision": 0.0,
+     "precision_shifted": 0.0,
+     "cues_per_min": 3.95,
+     "delay_median_s": null,
+     "delay_p90_s": null
+    }
+   },
+   "dev, doubtful": {
+    "tracks": 41,
+    "minutes": 195.3,
+    "tension_episodes": {
+     "n": 282,
+     "share_in_build": 0.301,
+     "outside_n": 197,
+     "outside_ending_at_a_mark": 0.254,
+     "outside_peak_median": 0.53,
+     "inside_peak_median": 0.78
+    },
+    "builds": {
+     "n": 65,
+     "tension_inside": 0.304,
+     "tension_outside": 0.118,
+     "auc": 0.79,
+     "auc_shifted": 0.47,
+     "rise_inside": 0.322,
+     "rise_shifted": 0.002
+    },
+    "drops": {
+     "n": 51,
+     "tension_raised_before": 0.941,
+     "shifted": 0.45,
+     "lead_s_median": 7.4,
+     "lead_s_p25_p75": [
+      1.8,
+      13.6
+     ]
+    },
+    "release_vs_drop": {
+     "n_ref": 51,
+     "recall": 0.745,
+     "recall_shifted": 0.172,
+     "precision": 0.104,
+     "precision_shifted": 0.024,
+     "cues_per_min": 1.86,
+     "delay_median_s": -1.24,
+     "delay_p90_s": 1.77
+    },
+    "enter_vs_break_end": {
+     "n_ref": 42,
+     "recall": 0.881,
+     "recall_shifted": 0.33,
+     "precision": 0.047,
+     "precision_shifted": 0.018,
+     "cues_per_min": 4.04,
+     "delay_median_s": 0.88,
+     "delay_p90_s": 1.85
+    },
+    "leave_vs_break_start": {
+     "n_ref": 42,
+     "recall": 0.643,
+     "recall_shifted": 0.177,
+     "precision": 0.067,
+     "precision_shifted": 0.019,
+     "cues_per_min": 2.06,
+     "delay_median_s": 0.13,
+     "delay_p90_s": 1.45
+    },
+    "enter_vs_drop": {
+     "n_ref": 51,
+     "recall": 0.824,
+     "recall_shifted": 0.325,
+     "precision": 0.053,
+     "precision_shifted": 0.021,
+     "cues_per_min": 4.04,
+     "delay_median_s": -0.33,
+     "delay_p90_s": 1.43
+    }
+   },
+   "doubtful": {
+    "tracks": 82,
+    "minutes": 395.6,
+    "tension_episodes": {
+     "n": 531,
+     "share_in_build": 0.307,
+     "outside_n": 368,
+     "outside_ending_at_a_mark": 0.264,
+     "outside_peak_median": 0.53,
+     "inside_peak_median": 0.68
+    },
+    "builds": {
+     "n": 127,
+     "tension_inside": 0.276,
+     "tension_outside": 0.113,
+     "auc": 0.778,
+     "auc_shifted": 0.47,
+     "rise_inside": 0.279,
+     "rise_shifted": 0.002
+    },
+    "drops": {
+     "n": 95,
+     "tension_raised_before": 0.937,
+     "shifted": 0.467,
+     "lead_s_median": 6.3,
+     "lead_s_p25_p75": [
+      1.7,
+      11.3
+     ]
+    },
+    "release_vs_drop": {
+     "n_ref": 95,
+     "recall": 0.789,
+     "recall_shifted": 0.182,
+     "precision": 0.104,
+     "precision_shifted": 0.024,
+     "cues_per_min": 1.83,
+     "delay_median_s": -0.45,
+     "delay_p90_s": 1.74
+    },
+    "enter_vs_break_end": {
+     "n_ref": 86,
+     "recall": 0.837,
+     "recall_shifted": 0.344,
+     "precision": 0.044,
+     "precision_shifted": 0.018,
+     "cues_per_min": 4.1,
+     "delay_median_s": 0.69,
+     "delay_p90_s": 1.72
+    },
+    "leave_vs_break_start": {
+     "n_ref": 86,
+     "recall": 0.721,
+     "recall_shifted": 0.17,
+     "precision": 0.083,
+     "precision_shifted": 0.019,
+     "cues_per_min": 1.9,
+     "delay_median_s": 0.16,
+     "delay_p90_s": 2.32
+    },
+    "enter_vs_drop": {
+     "n_ref": 95,
+     "recall": 0.853,
+     "recall_shifted": 0.335,
+     "precision": 0.05,
+     "precision_shifted": 0.02,
+     "cues_per_min": 4.1,
+     "delay_median_s": -0.18,
+     "delay_p90_s": 1.63
+    }
+   },
+   "test, doubtful": {
+    "tracks": 41,
+    "minutes": 200.2,
+    "tension_episodes": {
+     "n": 249,
+     "share_in_build": 0.313,
+     "outside_n": 171,
+     "outside_ending_at_a_mark": 0.275,
+     "outside_peak_median": 0.53,
+     "inside_peak_median": 0.6
+    },
+    "builds": {
+     "n": 62,
+     "tension_inside": 0.246,
+     "tension_outside": 0.106,
+     "auc": 0.765,
+     "auc_shifted": 0.469,
+     "rise_inside": 0.23,
+     "rise_shifted": 0.003
+    },
+    "drops": {
+     "n": 44,
+     "tension_raised_before": 0.932,
+     "shifted": 0.487,
+     "lead_s_median": 5.9,
+     "lead_s_p25_p75": [
+      1.0,
+      9.9
+     ]
+    },
+    "release_vs_drop": {
+     "n_ref": 44,
+     "recall": 0.841,
+     "recall_shifted": 0.194,
+     "precision": 0.103,
+     "precision_shifted": 0.024,
+     "cues_per_min": 1.8,
+     "delay_median_s": 0.14,
+     "delay_p90_s": 1.68
+    },
+    "enter_vs_break_end": {
+     "n_ref": 44,
+     "recall": 0.795,
+     "recall_shifted": 0.358,
+     "precision": 0.042,
+     "precision_shifted": 0.019,
+     "cues_per_min": 4.16,
+     "delay_median_s": 0.64,
+     "delay_p90_s": 1.66
+    },
+    "leave_vs_break_start": {
+     "n_ref": 44,
+     "recall": 0.795,
+     "recall_shifted": 0.163,
+     "precision": 0.101,
+     "precision_shifted": 0.021,
+     "cues_per_min": 1.74,
+     "delay_median_s": 0.23,
+     "delay_p90_s": 2.42
+    },
+    "enter_vs_drop": {
+     "n_ref": 44,
+     "recall": 0.886,
+     "recall_shifted": 0.347,
+     "precision": 0.047,
+     "precision_shifted": 0.018,
+     "cues_per_min": 4.16,
+     "delay_median_s": -0.04,
+     "delay_p90_s": 1.7
+    }
+   },
+   "test, misaligned": {
+    "tracks": 12,
+    "minutes": 53.7,
+    "tension_episodes": {
+     "n": 65,
+     "share_in_build": 0.4,
+     "outside_n": 39,
+     "outside_ending_at_a_mark": 0.128,
+     "outside_peak_median": 0.47,
+     "inside_peak_median": 0.79
+    },
+    "builds": {
+     "n": 23,
+     "tension_inside": 0.278,
+     "tension_outside": 0.103,
+     "auc": 0.78,
+     "auc_shifted": 0.468,
+     "rise_inside": 0.277,
+     "rise_shifted": -0.023
+    },
+    "drops": {
+     "n": 20,
+     "tension_raised_before": 0.95,
+     "shifted": 0.45,
+     "lead_s_median": 8.5,
+     "lead_s_p25_p75": [
+      1.4,
+      10.6
+     ]
+    },
+    "release_vs_drop": {
+     "n_ref": 20,
+     "recall": 0.85,
+     "recall_shifted": 0.153,
+     "precision": 0.156,
+     "precision_shifted": 0.028,
+     "cues_per_min": 2.03,
+     "delay_median_s": 0.93,
+     "delay_p90_s": 2.2
+    },
+    "enter_vs_break_end": {
+     "n_ref": 14,
+     "recall": 0.714,
+     "recall_shifted": 0.35,
+     "precision": 0.043,
+     "precision_shifted": 0.021,
+     "cues_per_min": 4.36,
+     "delay_median_s": 0.96,
+     "delay_p90_s": 1.58
+    },
+    "leave_vs_break_start": {
+     "n_ref": 14,
+     "recall": 0.571,
+     "recall_shifted": 0.221,
+     "precision": 0.065,
+     "precision_shifted": 0.025,
+     "cues_per_min": 2.31,
+     "delay_median_s": 0.71,
+     "delay_p90_s": 1.58
+    },
+    "enter_vs_drop": {
+     "n_ref": 20,
+     "recall": 0.85,
+     "recall_shifted": 0.318,
+     "precision": 0.073,
+     "precision_shifted": 0.027,
+     "cues_per_min": 4.36,
+     "delay_median_s": 0.63,
+     "delay_p90_s": 1.9
+    }
+   },
+   "test, no evidence": {
+    "tracks": 6,
+    "minutes": 28.2,
+    "tension_episodes": {
+     "n": 32,
+     "share_in_build": 0.25,
+     "outside_n": 24,
+     "outside_ending_at_a_mark": 0.083,
+     "outside_peak_median": 0.55,
+     "inside_peak_median": 0.58
+    },
+    "builds": {
+     "n": 7,
+     "tension_inside": 0.298,
+     "tension_outside": 0.103,
+     "auc": 0.891,
+     "auc_shifted": 0.436,
+     "rise_inside": 0.246,
+     "rise_shifted": -0.018
+    },
+    "drops": {
+     "n": 0,
+     "tension_raised_before": 0.0,
+     "shifted": 0.0,
+     "lead_s_median": null,
+     "lead_s_p25_p75": null
+    },
+    "release_vs_drop": {
+     "n_ref": 0,
+     "recall": 0.0,
+     "recall_shifted": 0.0,
+     "precision": 0.0,
+     "precision_shifted": 0.0,
+     "cues_per_min": 1.56,
+     "delay_median_s": null,
+     "delay_p90_s": null
+    },
+    "enter_vs_break_end": {
+     "n_ref": 3,
+     "recall": 1.0,
+     "recall_shifted": 0.333,
+     "precision": 0.029,
+     "precision_shifted": 0.01,
+     "cues_per_min": 3.68,
+     "delay_median_s": -0.89,
+     "delay_p90_s": 2.04
+    },
+    "leave_vs_break_start": {
+     "n_ref": 3,
+     "recall": 0.667,
+     "recall_shifted": 0.1,
+     "precision": 0.043,
+     "precision_shifted": 0.007,
+     "cues_per_min": 1.63,
+     "delay_median_s": 0.26,
+     "delay_p90_s": 0.35
+    },
+    "enter_vs_drop": {
+     "n_ref": 0,
+     "recall": 0.0,
+     "recall_shifted": 0.0,
+     "precision": 0.0,
+     "precision_shifted": 0.0,
+     "cues_per_min": 3.68,
+     "delay_median_s": null,
+     "delay_p90_s": null
+    }
+   }
+  }
+ }
+}

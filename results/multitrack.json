@@ -1,0 +1,156 @@
+{
+ "v3-mix-long": {
+  "enter": {
+   "f": 0.32,
+   "chance": 0.116,
+   "found": 0.364,
+   "right": 0.286,
+   "big_found": 0.442,
+   "small_found": 0.217,
+   "threshold": 0.55,
+   "n": 972
+  },
+  "leave": {
+   "f": 0.248,
+   "chance": 0.075,
+   "found": 0.231,
+   "right": 0.268,
+   "big_found": 0.281,
+   "small_found": 0.161,
+   "threshold": 0.7,
+   "n": 752
+  }
+ },
+ "v4.1": {
+  "enter": {
+   "f": 0.343,
+   "chance": 0.11,
+   "found": 0.374,
+   "right": 0.316,
+   "big_found": 0.462,
+   "small_found": 0.208,
+   "threshold": 0.6,
+   "n": 972
+  },
+  "leave": {
+   "f": 0.236,
+   "chance": 0.063,
+   "found": 0.194,
+   "right": 0.302,
+   "big_found": 0.247,
+   "small_found": 0.119,
+   "threshold": 0.75,
+   "n": 752
+  }
+ },
+ "v6": {
+  "enter": {
+   "f": 0.354,
+   "chance": 0.1,
+   "found": 0.318,
+   "right": 0.398,
+   "big_found": 0.407,
+   "small_found": 0.149,
+   "threshold": 0.65,
+   "n": 972
+  },
+  "leave": {
+   "f": 0.284,
+   "chance": 0.071,
+   "found": 0.265,
+   "right": 0.307,
+   "big_found": 0.324,
+   "small_found": 0.18,
+   "threshold": 0.7,
+   "n": 752
+  }
+ },
+ "v7": {
+  "enter": {
+   "f": 0.354,
+   "chance": 0.109,
+   "found": 0.362,
+   "right": 0.347,
+   "big_found": 0.461,
+   "small_found": 0.176,
+   "threshold": 0.55,
+   "n": 972
+  },
+  "leave": {
+   "f": 0.312,
+   "chance": 0.09,
+   "found": 0.358,
+   "right": 0.277,
+   "big_found": 0.431,
+   "small_found": 0.254,
+   "threshold": 0.65,
+   "n": 752
+  }
+ },
+ "v8": {
+  "enter": {
+   "f": 0.416,
+   "chance": 0.117,
+   "found": 0.502,
+   "right": 0.356,
+   "big_found": 0.602,
+   "small_found": 0.312,
+   "threshold": 0.5,
+   "n": 972
+  },
+  "leave": {
+   "f": 0.343,
+   "chance": 0.088,
+   "found": 0.351,
+   "right": 0.335,
+   "big_found": 0.449,
+   "small_found": 0.212,
+   "threshold": 0.7,
+   "n": 752
+  }
+ },
+ "v9": {
+  "enter": {
+   "f": 0.416,
+   "chance": 0.103,
+   "found": 0.41,
+   "right": 0.421,
+   "big_found": 0.503,
+   "small_found": 0.235,
+   "threshold": 0.55,
+   "n": 972
+  },
+  "leave": {
+   "f": 0.338,
+   "chance": 0.074,
+   "found": 0.294,
+   "right": 0.397,
+   "big_found": 0.367,
+   "small_found": 0.19,
+   "threshold": 0.7,
+   "n": 752
+  }
+ },
+ "t1": {
+  "enter": {
+   "f": 0.468,
+   "chance": 0.105,
+   "found": 0.49,
+   "right": 0.448,
+   "big_found": 0.577,
+   "small_found": 0.324,
+   "threshold": 0.5,
+   "n": 972
+  },
+  "leave": {
+   "f": 0.384,
+   "chance": 0.085,
+   "found": 0.364,
+   "right": 0.406,
+   "big_found": 0.429,
+   "small_found": 0.273,
+   "threshold": 0.65,
+   "n": 752
+  }
+ }
+}

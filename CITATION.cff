@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+title: "Tension, Change and Beat: A Small Causal Model That Listens to Music for Stage Light"
+message: "Technical report and model, not peer reviewed."
+type: software
+authors:
+  - family-names: Rafreider
+    given-names: Fabian
+version: 0.9.1
+date-released: 2026-12-26
