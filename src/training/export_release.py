@@ -1,4 +1,4 @@
-"""Packs a trained run into the folder that src/music_cue loads: config.json + model.safetensors.
+"""Packs a trained run into the folder that src/pixelmapper_auris loads: config.json + model.safetensors.
 
 Usage (repo root): $PY src/training/export_release.py --run v9.1 --out model
 """

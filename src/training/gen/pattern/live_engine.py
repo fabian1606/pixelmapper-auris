@@ -58,7 +58,7 @@ def build_app() -> Path:
     if not exe.exists() or exe.stat().st_mtime < src.stat().st_mtime or b"only while you press Record" not in (APP / "Contents" / "Info.plist").read_bytes():
         exe.parent.mkdir(parents=True, exist_ok=True)
         (APP / "Contents" / "Info.plist").write_bytes(plistlib.dumps({
-            "CFBundleIdentifier": "local.music-cue.pattern-live", "CFBundleName": "Pattern Live", "CFBundleExecutable": "PatternLive",
+            "CFBundleIdentifier": "local.pixelmapper-auris.pattern-live", "CFBundleName": "Pattern Live", "CFBundleExecutable": "PatternLive",
             "CFBundlePackageType": "APPL", "LSUIElement": True, "LSMinimumSystemVersion": "14.4",
             "NSAudioCaptureUsageDescription": "Pattern Live listens to the music your Mac plays to show the live analysis. Audio is stored only while you press Record, and only on this Mac."}))
         subprocess.run(["xcrun", "swiftc", "-O", str(src), "-o", str(exe)], check=True, capture_output=True, text=True)

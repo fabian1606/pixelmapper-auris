@@ -8,10 +8,10 @@ tags:
 - beat-tracking
 - real-time
 - stage-lighting
-library_name: music-cue
+library_name: pixelmapper-auris
 ---
 
-# music-cue v9.1
+# Pixelmapper Auris v9.1
 
 > Draft of the model card. **Not published.** For the training data see "Licence" below.
 
@@ -27,9 +27,9 @@ Not intended for: judging or ranking music, exact transcription, identifying son
 ## Use
 
 ```python
-from music_cue import CueModel        # package in the repository of this model
+from pixelmapper_auris import Auris        # package in the repository of this model
 
-model = CueModel.load("path/to/this/folder")
+model = Auris.load("path/to/this/folder")
 result = model.analyze("song.wav")    # result.curves, result.events, result.beats
 live = model.stream(48000)            # live.push(samples) for live audio
 ```

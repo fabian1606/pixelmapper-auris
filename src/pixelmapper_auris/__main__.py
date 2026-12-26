@@ -1,4 +1,4 @@
-"""Command line: python -m music_cue song.wav [--model model] [--json out.json]"""
+"""Command line: python -m pixelmapper_auris song.wav [--model model] [--json out.json]"""
 
 from __future__ import annotations
 
@@ -6,17 +6,17 @@ import argparse
 import json
 from pathlib import Path
 
-from .analyzer import CueModel
+from .analyzer import Auris
 
 
 def main() -> int:
     """Analyses one file and prints the changes, or writes everything as JSON."""
-    ap = argparse.ArgumentParser(prog="music_cue", description="Tension, changes, beat and bar of a song.")
+    ap = argparse.ArgumentParser(prog="pixelmapper_auris", description="Tension, changes, beat and bar of a song.")
     ap.add_argument("audio")
     ap.add_argument("--model", default="model", help="folder with config.json and model.safetensors")
     ap.add_argument("--json", metavar="FILE", help="write curves, events and beats")
     args = ap.parse_args()
-    r = CueModel.load(args.model).analyze(args.audio)
+    r = Auris.load(args.model).analyze(args.audio)
     if args.json:
         Path(args.json).write_text(json.dumps(r.to_dict()))
         return 0

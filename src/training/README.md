@@ -1,7 +1,7 @@
 # Training code
 
 Everything that produced the model. It grew in eight days inside another project and was copied here unchanged apart from paths and names, so that the published numbers can be reproduced; it is
-research code, not a library. To *use* the model you only need `src/music_cue`.
+research code, not a library. To *use* the model you only need `src/pixelmapper_auris`.
 
 | folder | what | start reading at |
 |---|---|---|

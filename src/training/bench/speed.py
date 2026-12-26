@@ -18,9 +18,9 @@ sys.path[:0] = [str(ROOT / "src"), str(ROOT / "src" / "training")]
 import numpy as np
 import torch
 
-from music_cue import CueModel
-from music_cue.analyzer import WINDOW, Reader
-from music_cue.features import FPS, AutoGain, MelStream
+from pixelmapper_auris import Auris
+from pixelmapper_auris.analyzer import WINDOW, Reader
+from pixelmapper_auris.features import FPS, AutoGain, MelStream
 
 SECONDS = 180
 
@@ -37,8 +37,8 @@ def measure(net: torch.nn.Module, x: torch.Tensor) -> dict:
     return {"parameters_m": round(sum(p.numel() for p in net.parameters()) / 1e6, 2), "ms_per_second": round(best / SECONDS * 1000, 2)}
 
 
-def package(model: CueModel) -> dict:
-    """Milliseconds per second of audio for every step of `CueModel.analyze`, one thread."""
+def package(model: Auris) -> dict:
+    """Milliseconds per second of audio for every step of `Auris.analyze`, one thread."""
     audio = np.random.default_rng(0).normal(size=SECONDS * 44100) * 0.1
     t0 = time.time()
     mel = MelStream(44100)
@@ -51,7 +51,7 @@ def package(model: CueModel) -> dict:
     return {k: round(v / SECONDS * 1000, 1) for k, v in (("features", t1 - t0), ("networks", t2 - t1), ("events and bars", t3 - t2), ("total", t3 - t0))}
 
 
-def update(model: CueModel, threads: int) -> float:
+def update(model: Auris, threads: int) -> float:
     """Milliseconds of the networks for one live update."""
     torch.set_num_threads(threads)
     x, best = np.random.default_rng(0).random((WINDOW, 80), np.float32) * 4, 1e9
@@ -70,7 +70,7 @@ def main() -> int:
     args = ap.parse_args()
     torch.set_num_threads(1)
     x = torch.rand(1, int(SECONDS * FPS) // 8 * 8, 80) * 4
-    model = CueModel.load(ROOT / "model")
+    model = Auris.load(ROOT / "model")
     net = model.net
     res = {"v9.1": measure(net, x), "pattern": measure(net.pattern, x), "grid": measure(net.grid, x)}
     res["package_ms_per_second"] = package(model)

@@ -1,4 +1,4 @@
-# Tension, Change and Beat: A Lightweight Causal Model for Music-Reactive Stage Lighting
+# Pixelmapper Auris: A Lightweight Causal Model of Tension, Change and Beat for Music-Reactive Stage Lighting
 
 Fabian Rafreider · December 2026 · technical report, not peer reviewed
 
@@ -6,7 +6,7 @@ Fabian Rafreider · December 2026 · technical report, not peer reviewed
 
 Automatic stage light needs to know three things about music while it plays: is something building up, does something change now, and
 where is the beat. Beat tracking is well studied. For the first two we found no public model that works live, and no labelled data with
-audio. We describe a causal model with 2.9 million parameters that outputs a tension curve, moments of change and the beat with bar
+audio. We describe Pixelmapper Auris, a causal model with 2.9 million parameters that outputs a tension curve, moments of change and the beat with bar
 position, 21.5 times per second. Its labels come from five sources: a music generator whose tracks are labelled by construction, songs
 with separate stems, recordings with aligned scores, songs annotated by an audio language model, and an offline teacher that
 hears the whole song. On 76 held-out real songs the correlation of the live tension curve with the machine-made reference rose from 0.15 to 0.39

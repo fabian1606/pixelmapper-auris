@@ -3,7 +3,7 @@ requires = ["setuptools>=77"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "music-cue"
+name = "pixelmapper-auris"
 version = "0.9.1"
 description = "Tension, change and beat of music, live"
 readme = "README.md"
@@ -16,8 +16,8 @@ dependencies = ["numpy>=1.24", "scipy>=1.10", "torch>=2.1", "safetensors>=0.4", 
 training = ["numba", "librosa", "pandas", "matplotlib", "mido", "mir_eval", "soxr", "pytest", "beat_this @ git+https://github.com/CPJKU/beat_this", "demucs"]
 
 [project.scripts]
-music-cue = "music_cue.__main__:main"
+pixelmapper-auris = "pixelmapper_auris.__main__:main"
 
 [tool.setuptools.packages.find]
 where = ["src"]
-include = ["music_cue*"]
+include = ["pixelmapper_auris*"]

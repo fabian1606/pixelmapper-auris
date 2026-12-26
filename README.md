@@ -1,7 +1,7 @@
-# music-cue-model
+# Pixelmapper Auris
 
 A small model that listens to music live and says what stage light needs to know: **is tension building, does something change now, where
-is the beat.** Working title; not published yet.
+is the beat.** *Auris* is Latin for ear. It is the audio model of Pixelmapper, an open-source app for stage light, and works without the app.
 
 * **Live:** the result at any moment depends on the past only. 21.5 values per second.
 * **Small:** 2.9 million parameters, 11.6 MB, about 2 % of one CPU core for a file, more when used live.
@@ -25,14 +25,14 @@ The full story is in **[PAPER.md](PAPER.md)**.
 
 ```bash
 pip install -e .
-python -m music_cue song.wav                 # prints changes with time and tension
-python -m music_cue song.wav --json out.json # curves, events, beats
+python -m pixelmapper_auris song.wav                 # prints changes with time and tension
+python -m pixelmapper_auris song.wav --json out.json # curves, events, beats
 ```
 
 ```python
-from music_cue import CueModel
+from pixelmapper_auris import Auris
 
-model = CueModel.load("model")
+model = Auris.load("model")
 result = model.analyze("song.wav")
 result.curves["tension"]     # numpy array, result.fps values per second
 result.events[0]             # Event(time=12.4, type='enter', probability=0.71, size=0.35)
@@ -56,7 +56,7 @@ The thresholds in `model/config.json` set how many events you get. In the first 
 | [DATA_LICENSES.md](DATA_LICENSES.md) | licences of the training data, open points |
 | [ATTRIBUTION.csv](ATTRIBUTION.csv) | credits for all 2 671 real songs |
 | `model/` | weights, settings, [model card](model/README.md) |
-| `src/music_cue/` | the package for using the model (numpy, scipy, torch) |
+| `src/pixelmapper_auris/` | the package for using the model (numpy, scipy, torch) |
 | `src/training/` | everything that produced it: generator (`gen/compose`, `gen/render`), labels, training, viewer (`gen/pattern`), evaluations (`bench`) |
 | `results/`, `figures/` | numbers and pictures of the paper |
 | `data/` | not in the repository: a link to the data folder (about 280 GB) |

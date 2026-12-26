@@ -5,7 +5,7 @@
 * harmonix  our 20 test songs that are validation songs of Beat This. Harmonix is published as mel spectrograms only, so both Beat
             This models get a converted spectrogram there: a lower bound for them.
 Metric: mir_eval F-measure, +-70 ms, first 5 s left out, mean over songs; differences by paired bootstrap over songs. Our networks
-run with the live bar tracker (music_cue.bars). Beat This runs with its own peak picking, the live one causally as published.
+run with the live bar tracker (pixelmapper_auris.bars). Beat This runs with its own peak picking, the live one causally as published.
 
 Needs `git clone https://github.com/CPJKU/beat_this_live` and its checkpoints (link in its README), and single.split of
 https://github.com/CPJKU/beat_this_annotations (harmonix) as `harmonix.split`:
@@ -40,7 +40,7 @@ from gen.pattern import rwc
 from gen.pattern.common import FPS, HARMONIX_CACHE, RUNS
 from gen.pattern.pattern_data import iter_full_tracks, load_real
 from gen.pattern.pattern_model import load_checkpoint
-from music_cue.bars import BarTracker
+from pixelmapper_auris.bars import BarTracker
 
 OURS = {"v9": "v8-grid", "v9.1": "v10-grid"}  # version -> its beat network
 CPU = torch.device("cpu")

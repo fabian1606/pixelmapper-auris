@@ -21,8 +21,8 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path[:0] = [str(ROOT / "src"), str(ROOT / "src" / "training")]
 os.environ.setdefault("PATTERN_SET", "v4")
 
-from music_cue import BarTracker, CueModel  # noqa: E402
-from music_cue.features import FPS, AutoGain, MelStream, mel_filterbank  # noqa: E402
+from pixelmapper_auris import BarTracker, Auris  # noqa: E402
+from pixelmapper_auris.features import FPS, AutoGain, MelStream, mel_filterbank  # noqa: E402
 
 RUN = ROOT / "data" / "gen" / "pattern" / "runs" / "v9.1" / "final.pt"
 needs_run = pytest.mark.skipif(not RUN.exists() or not (ROOT / "model" / "model.safetensors").exists(), reason="no trained run")
@@ -61,21 +61,21 @@ def test_network_equals_the_training_code():
     net, _ = load_checkpoint(str(RUN))
     with torch.no_grad():
         theirs = probabilities(net(torch.from_numpy(mel)[None]))[0].numpy()
-    np.testing.assert_allclose(CueModel.load(ROOT / "model").probabilities(mel), theirs, atol=2e-5)
+    np.testing.assert_allclose(Auris.load(ROOT / "model").probabilities(mel), theirs, atol=2e-5)
 
 
 @needs_run
 def test_events_equal_the_training_code():
     from gen.pattern.decode import FALL, stream_events
 
-    model = CueModel.load(ROOT / "model")
+    model = Auris.load(ROOT / "model")
     r = model.analyze(song(), 44100)
     thr = model.config["thresholds"]
     for name, t in thr.items():
         low = min(t, float(np.quantile(r.curves[name], 0.97)))  # low enough to see events on a made-up loop
         want = stream_events(r.curves[name], low, 2.0 if name == "section" else 1.0, 0.0 if name == "section" else FALL)[0]
         model.config["thresholds"] = {name: low}
-        from music_cue.analyzer import Reader
+        from pixelmapper_auris.analyzer import Reader
 
         got = Reader(model).push(np.stack([r.curves[c] for c in model.channels]))[0]
         assert [round(e.time * FPS) for e in got] == want.tolist(), name
@@ -84,7 +84,7 @@ def test_events_equal_the_training_code():
 
 @needs_run
 def test_live_equals_file_and_never_changes():
-    model, x = CueModel.load(ROOT / "model"), song(90)
+    model, x = Auris.load(ROOT / "model"), song(90)
     whole, live = model.analyze(x, 44100), model.stream(44100)
     parts = [live.push(x[i : i + 9000]) for i in range(0, len(x), 9000)]
     tension = np.concatenate([p.curves["tension"] for p in parts])

@@ -63,7 +63,7 @@ class EventPicker:
         return out
 
 
-class CueModel:
+class Auris:
     """The trained model with its settings."""
 
     def __init__(self, net: CueNet, config: dict, device: str = "cpu") -> None:
@@ -71,7 +71,7 @@ class CueModel:
         self.channels: list[str] = config["channels"]
 
     @classmethod
-    def load(cls, folder: str | Path, device: str = "cpu") -> "CueModel":
+    def load(cls, folder: str | Path, device: str = "cpu") -> "Auris":
         """From a folder with config.json and model.safetensors."""
         from safetensors.torch import load_file
 
@@ -109,7 +109,7 @@ class CueModel:
 class Reader:
     """Turns rows of probabilities into events and beats, frame by frame."""
 
-    def __init__(self, model: CueModel) -> None:
+    def __init__(self, model: Auris) -> None:
         c = model.config
         self.index = {n: i for i, n in enumerate(model.channels)}
         self.pickers = {n: EventPicker(t, c["fall"] if n != "section" else 0.0, c["gap"].get(n, 1.0)) for n, t in c["thresholds"].items()}
@@ -135,7 +135,7 @@ class Stream:
     """Live analysis. Gives the same numbers as `analyze`: the network is run again over the last 74 s on every call, so push
     blocks of about 100 ms (an update takes about 40 ms on four laptop cores, 70 ms on one)."""
 
-    def __init__(self, model: CueModel, rate: int) -> None:
+    def __init__(self, model: Auris, rate: int) -> None:
         self.model, self.mel, self.gain, self.reader = model, MelStream(rate), AutoGain(), Reader(model)
         self.past = np.zeros((0, 80), np.float32)
 
