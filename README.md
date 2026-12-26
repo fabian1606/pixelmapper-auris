@@ -1,7 +1,7 @@
 # Pixelmapper Auris
 
 A small model that listens to music live and says what stage light needs to know: **is tension building, does something change now, where
-is the beat.** *Auris* is Latin for ear. It is the audio model of Pixelmapper, an open-source app for stage light, and works without the app.
+is the beat.** *Auris* is Latin for ear. It is the audio model of [Pixelmapper](https://github.com/fabian1606/pixelmapper), an open-source app for stage light, and works without the app.
 
 * **Live:** the result at any moment depends on the past only. 21.5 values per second.
 * **Small:** 2.9 million parameters, 11.6 MB, about 2 % of one CPU core for a file, more when used live.
@@ -24,6 +24,7 @@ The full story is in **[PAPER.md](PAPER.md)**.
 ## Use
 
 ```bash
+git clone https://github.com/fabian1606/pixelmapper-auris && cd pixelmapper-auris
 pip install -e .
 python -m pixelmapper_auris song.wav                 # prints changes with time and tension
 python -m pixelmapper_auris song.wav --json out.json # curves, events, beats
