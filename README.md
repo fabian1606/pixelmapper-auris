@@ -53,7 +53,7 @@ The thresholds in `model/config.json` set how many events you get. In the first 
 | [HISTORY.md](HISTORY.md) | what was done when and why, version by version |
 | [AI_COLLABORATION.md](AI_COLLABORATION.md) | who had which idea, how the agents were set up and prompted, with quotes and dates |
 | [DATA.md](DATA.md) | how every data source was obtained and prepared, with commands |
-| [DATA_LICENSES.md](DATA_LICENSES.md) | licences of the training data, open questions before publishing |
+| [DATA_LICENSES.md](DATA_LICENSES.md) | licences of the training data, open points |
 | [ATTRIBUTION.csv](ATTRIBUTION.csv) | credits for all 2 671 real songs |
 | `model/` | weights, settings, [model card](model/README.md) |
 | `src/music_cue/` | the package for using the model (numpy, scipy, torch) |
@@ -74,5 +74,5 @@ PATTERN_SET=v4 python -m pytest src/training --import-mode=importlib   # 590 tes
 | weights (`model/`) | CC BY-NC-SA 4.0, non-commercial | [model/LICENSE](model/LICENSE) |
 | paper, documentation, figures, results | CC BY 4.0 | [LICENSE-DOCS](LICENSE-DOCS) |
 
-The weights are non-commercial because much of the training music is licensed that way. Two questions about the training data are open and should be cleared before anything is published; see [DATA_LICENSES.md](DATA_LICENSES.md).
+The weights are non-commercial because much of the training music is licensed that way. What is certain and what is not about the training data is written in [DATA_LICENSES.md](DATA_LICENSES.md).
 The training data itself is not part of this repository and keeps its own licences.
