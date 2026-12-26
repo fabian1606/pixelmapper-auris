@@ -388,8 +388,8 @@ networks again over the last 74 s for every update: about 40 ms on four cores, 7
 
 ## 10. Data licences
 
-About two thirds of the real songs with a Creative Commons licence require ShareAlike and non-commercial use, so we intend to release the weights for non-commercial
-use only. Two questions are open: the licence text of the Harmonix spectrograms, and the terms for training on the output of a commercial language model. [DATA_LICENSES.md](DATA_LICENSES.md) lists every source, what we
+About two thirds of the real songs with a Creative Commons licence require ShareAlike and non-commercial use, so the weights are under CC BY-NC-SA 4.0, for non-commercial
+use only. The code is under Apache 2.0, this paper under CC BY 4.0. Two questions are open: the licence text of the Harmonix spectrograms, and the terms for training on the output of a commercial language model. [DATA_LICENSES.md](DATA_LICENSES.md) lists every source, what we
 checked and what we did not. No audio is distributed.
 
 ## 11. How this work was made: the author and the AI agents

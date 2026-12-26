@@ -3,7 +3,7 @@
 This is our reading, not legal advice. Checked on 25 December 2026: *live* means read on the page of the source, *local* means taken from files that came with the data. Credits for every song: [ATTRIBUTION.csv](ATTRIBUTION.csv).
 
 **In short.** The data allows a non-commercial release of the weights in our reading, with two doubts that should be cleared first: the Harmonix spectrograms and the annotations by a commercial language model. The cautious licence for the
-weights is **CC BY-NC-SA 4.0**. A permissive release is not possible with this training set.
+weights is **CC BY-NC-SA 4.0**, and it is the one we chose. A permissive release is not possible with this training set.
 
 ## Sources
 

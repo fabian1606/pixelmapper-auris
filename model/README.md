@@ -1,6 +1,5 @@
 ---
-license: other
-license_name: not-decided-intended-cc-by-nc-sa-4.0
+license: cc-by-nc-sa-4.0
 language: en
 tags:
 - music
@@ -14,7 +13,7 @@ library_name: music-cue
 
 # music-cue v9.1
 
-> Draft of the model card. **Not published.** The licence is not decided; see "Licence" below.
+> Draft of the model card. **Not published.** Two licence questions about the training data are open; see "Licence" below.
 
 A causal network with 2.9 million parameters that listens to music and outputs, 21.5 times per second: a **tension** curve (is something building up), moments of **change** (pattern switch, fill, something joins or drops out, release, section) with their size, a coarse song state, and
 **beat and downbeat**.
@@ -72,4 +71,4 @@ live = model.stream(48000)            # live.push(samples) for live audio
 
 ## Licence
 
-Intended: CC BY-NC-SA 4.0, because about two thirds of the Creative Commons songs require it. Two questions about the training data are open; they and all sources are described in `DATA_LICENSES.md`.
+Weights: CC BY-NC-SA 4.0 (`LICENSE` in this folder), because about two thirds of the Creative Commons songs require it. The code is Apache 2.0. Two questions about the training data are open; they and all sources are described in `DATA_LICENSES.md`.

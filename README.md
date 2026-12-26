@@ -68,5 +68,11 @@ PATTERN_SET=v4 python -m pytest src/training --import-mode=importlib   # 590 tes
 
 ## Licence
 
-Not decided. The weights are meant for non-commercial use, because much of the training music is licensed that way; see [DATA_LICENSES.md](DATA_LICENSES.md).
-Until a licence file is added, all rights are reserved.
+| part | licence | text |
+|---|---|---|
+| code (`src/`, `tests/`) | Apache 2.0 | [LICENSE](LICENSE) |
+| weights (`model/`) | CC BY-NC-SA 4.0, non-commercial | [model/LICENSE](model/LICENSE) |
+| paper, documentation, figures, results | CC BY 4.0 | [LICENSE-DOCS](LICENSE-DOCS) |
+
+The weights are non-commercial because much of the training music is licensed that way. Two questions about the training data are open and should be cleared before anything is published; see [DATA_LICENSES.md](DATA_LICENSES.md).
+The training data itself is not part of this repository and keeps its own licences.
