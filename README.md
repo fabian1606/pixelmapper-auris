@@ -46,6 +46,12 @@ part = live.push(samples)    # mono blocks of about 100 ms, gives new curve valu
 **Advice for light:** use tension as a slow control. Treat every event as "something changes" with its `size`, and its type as a hint; types are often confused.
 The thresholds in `model/config.json` set how many events you get. In the first seconds the beat is still searching.
 
+## Pace, a third network
+
+`model/pace.safetensors` hears how fast music *feels* at the same tempo: hits per second of everything that plays a rhythm, singers left out, and when that doubles or
+halves. 0.44 M parameters, 86 values per second. It is newer than the paper and not yet part of the Python package; Pixelmapper uses it. How it was made and measured:
+[src/training/gen/pace](src/training/gen/pace/README.md).
+
 ## What is where
 
 | | |
@@ -56,7 +62,7 @@ The thresholds in `model/config.json` set how many events you get. In the first 
 | [DATA.md](DATA.md) | how every data source was obtained and prepared, with commands |
 | [DATA_LICENSES.md](DATA_LICENSES.md) | licences of the training data, open points |
 | [ATTRIBUTION.csv](ATTRIBUTION.csv) | credits for all 2 671 real songs |
-| `model/` | weights, settings, [model card](model/README.md) |
+| `model/` | weights, settings, [model card](model/README.md); `model/app/` the same in the format Pixelmapper reads (`src/app/`) |
 | `src/pixelmapper_auris/` | the package for using the model (numpy, scipy, torch) |
 | `src/training/` | everything that produced it: generator (`gen/compose`, `gen/render`), labels, training, viewer (`gen/pattern`), evaluations (`bench`) |
 | `results/`, `figures/` | numbers and pictures of the paper |

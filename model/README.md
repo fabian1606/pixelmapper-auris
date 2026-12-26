@@ -35,6 +35,8 @@ live = model.stream(48000)            # live.push(samples) for live audio
 ```
 
 `config.json` holds the names of the 24 outputs and the threshold of each event type; `model.safetensors` the weights.
+`pace.json` and `pace.safetensors` are a separate network for the pace of the music (hits per second; see `src/training/gen/pace/README.md` in the repository), trained on
+generated tracks, songs with stems and RWC pieces from the list in `ATTRIBUTION.csv`. `app/` holds all weights as float16 for the Pixelmapper app. Same licence.
 
 | output | range | meaning |
 |---|---|---|

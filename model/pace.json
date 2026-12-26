@@ -1,0 +1,42 @@
+{
+ "name": "p3",
+ "sample_rate": 22050,
+ "window": 1024,
+ "hop": 256,
+ "outputs": [
+  "hit",
+  "pulse",
+  "level",
+  "faster",
+  "slower"
+ ],
+ "level_range": [
+  -1.5,
+  4.5
+ ],
+ "network": {
+  "stem_channels": 8,
+  "fast_channels": 72,
+  "slow_channels": 104,
+  "head_channels": 72,
+  "kernel": 3,
+  "fast_dilations": [
+   1,
+   2,
+   4,
+   8,
+   16,
+   32,
+   64
+  ],
+  "slow_dilations": [
+   1,
+   2,
+   4,
+   8,
+   16,
+   32
+  ],
+  "bands": 48
+ }
+}
