@@ -51,6 +51,7 @@ The thresholds in `model/config.json` set how many events you get. In the first 
 |---|---|
 | [PAPER.md](PAPER.md) | the report: task, data, model, evaluation, results, failures, limits |
 | [HISTORY.md](HISTORY.md) | what was done when and why, version by version |
+| [AI_COLLABORATION.md](AI_COLLABORATION.md) | who had which idea, how the agents were set up and prompted, with quotes and dates |
 | [DATA.md](DATA.md) | how every data source was obtained and prepared, with commands |
 | [DATA_LICENSES.md](DATA_LICENSES.md) | licences of the training data, open questions before publishing |
 | [ATTRIBUTION.csv](ATTRIBUTION.csv) | credits for all 2 671 real songs |

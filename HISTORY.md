@@ -1,6 +1,7 @@
 # How the model came about
 
-Eight days, 18 to 25 December 2026. Work and code by AI agents (Claude), directed by the author. This file keeps the order of events and the reasons;
+Eight days, 18 to 25 December 2026. Guiding ideas and decisions by the author, methods, code and experiments mostly by AI agents; who contributed what is described in
+[section 11 of the paper](PAPER.md#11-how-this-work-was-made-the-author-and-the-ai-agents). This file keeps the order of events and the reasons;
 the numbers are in [PAPER.md](PAPER.md). Scores in this file were often measured with older, more generous rules and are left out where they would mislead.
 
 ## 18 December: the wish, and a first model

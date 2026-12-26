@@ -1,4 +1,4 @@
-# Tension, Change and Beat: A Small Causal Model That Listens to Music for Stage Light
+# Tension, Change and Beat: A Lightweight Causal Model for Music-Reactive Stage Lighting
 
 Fabian Rafreider · December 2026 · technical report, not peer reviewed
 
@@ -36,7 +36,8 @@ Our contributions are:
    measured reliability (section 3);
 3. a **noise ceiling** for evaluations against machine-made annotations, which shows when a benchmark can no longer tell models apart
    (section 6.2);
-4. an honest account of the development, including the versions that were not better and the ideas that failed (sections 7 and 8).
+4. an honest account of the development, including the versions that were not better, the ideas that failed (sections 7 and 8), and how a
+   person and AI agents divided the work (section 11).
 
 ## 2. Related work
 
@@ -232,7 +233,7 @@ Every configuration was trained once. Differences of 0.01 to 0.02 between versio
 Early in the project we counted more generously: with a decoder that looked ahead, several detections allowed for one reference, and a tolerance of a bar. With a live decoder, one-to-one matching and a tolerance of one beat, the hit
 rate on our first real reference (30 light changes marked by the author) fell from 47 % to 23 %. We mention this because such choices are easy to miss in reports.
 
-### 6.2 What could a perfect model score?
+### 6.2 Estimating the Limits of Machine-Generated References
 
 The reference is itself imperfect. To see how much that limits a score, we take the exact truth of the 28 hidden control tracks, pretend it is the
 output of a model, and score it against the annotator's marks:
@@ -366,7 +367,7 @@ networks again over the last 74 s for every update: about 40 ms on four cores, 7
 
 * **A melody line.** The wish was light that follows the notes people hum. A public note detector heard 95 % of the melody notes in real songs, but choosing them among all
   others failed (best F 0.38 on real songs with known melody). Twice the network and four times the training changed nothing.
-* **Special tones.** Finding the one sound that makes a song recognisable worked on the song it was developed with and fired at random on others. Tuned strictly it was
+* **Special tones.** Finding the one sound that makes a song recognisable worked on the song it was developed with and was unreliable on others: 41 % of the announced notes were really played in recordings, 62 % in generated tracks. Tuned strictly it was
   almost always silent. We dropped it: the system does not know what is special to a listener.
 * **Longer training.** 25 minutes instead of 4 on 87 annotated songs made the result worse (v6). The mean validation score of v9 hardly moved in the last two thirds of its training; only tension still rose a little.
 * **Real grid labels only** in a shared network: +0.03 downbeat F on real music, at the cost of generated music. Below the gain of 0.05 we had fixed beforehand, so it was dropped.
@@ -385,17 +386,102 @@ networks again over the last 74 s for every update: about 40 ms on four cores, 7
 * **Microphones.** Training simulates a room. The effect was not measured on real room recordings with a reference.
 * **One run per configuration**, and the 76 test songs were looked at after several versions. The released numbers may be slightly optimistic.
 
-## 10. Data licences, and how this work was made
+## 10. Data licences
 
-**Licences.** About two thirds of the real songs with a Creative Commons licence require ShareAlike and non-commercial use, so we intend to release the weights for non-commercial
+About two thirds of the real songs with a Creative Commons licence require ShareAlike and non-commercial use, so we intend to release the weights for non-commercial
 use only. Two questions are open: the licence text of the Harmonix spectrograms, and the terms for training on the output of a commercial language model. [DATA_LICENSES.md](DATA_LICENSES.md) lists every source, what we
 checked and what we did not. No audio is distributed.
 
-**Use of AI.** Code, experiments and this text were written by AI agents (Claude, Anthropic) in eight days, directed by the author, who set the goals, chose among proposals, listened to results and decided
-what to drop. Annotations of real songs come from GPT-6.3 Astra (OpenAI). The tables listed under "Reproducibility" were recomputed with the published scripts; other numbers in the text come from
-the working notes of the project. A separate AI agent checked this report against the data and found 44 points, which were corrected.
+## 11. How this work was made: the author and the AI agents
 
-## 11. Conclusion
+This project was carried out with AI agents, which wrote all code and most of the text, ran the experiments and drafted this report. The author is a lighting designer, not an audio engineer. Because "made with AI" can mean
+anything from a spell check to a single prompt, this section says who contributed what. It is based on the complete chat log; [AI_COLLABORATION.md](AI_COLLABORATION.md) gives dates, quotes and example prompts. An agent that had not written
+this section checked it against the log, in both directions; several ideas were then moved from "author" to "exchange", and some from "agents" to "author".
+
+### 11.1 Who had which idea
+
+**Most of the guiding ideas came from the author**, usually from the practice of operating light: what to listen for, which direction to take, and when something was wrong. **The methods came from the agents**: how to turn an idea into labels, networks and tests. Some ideas
+arose between the two, and a few reached the project through the author from conversations with another AI assistant.
+
+**Ideas of the author**
+
+| idea | what the agents made of it |
+|---|---|
+| Train an own model for *live* use, with the good existing models as a basis | causal network, choice of teachers and data |
+| How light follows a build-up: take the energy down before the drop, so that it can come up again | the reason why the model needs more than loudness |
+| **A change is noticed when an expected sound is missing or a new one appears**; compute repetition from the separate stems of songs | change types, "established pattern" rule, search for legal sources, rules for joins and drop-outs |
+| **Name no instruments, only changes of behaviour** | events merged over all layers, with a size |
+| **Generate training music**, close to real genres in its patterns, and measure how close it is | composer, renderer, exact labels, realism test |
+| Take the form of generated songs from real songs | song skeletons from the Harmonix training split |
+| Let the author judge the result by listening, on real music | viewer with live mode |
+| **Let a language model that can hear annotate songs**, and send it to songs that contain what the model does badly | blind test, hidden controls, weights by measured reliability |
+| Long withholding is tension, too ("Let It Happen") | a separate curve; only partly solved |
+| The beat is steady, so expect it where it would come next | bar-pointer tracker |
+| **First an own large model that knows the whole song, then let it label many songs for the small live model** | two-directional teacher, admission test, soft labels |
+
+**Ideas that arose in the exchange**
+
+| idea | how |
+|---|---|
+| **Tension** as an output | The author described the light logic. An agent proposed a tension value. The author's marks then showed that loudness and energy do not explain where to dim, "because you can already hear that a drop is coming". Later the author asked for it as a training target of the new model. |
+| Repetition and novelty instead of energy | Both terms came from a list by another AI assistant. The author recognised their own way of mixing light in them and made them the new direction of the project. |
+| Teacher and student | Described by an agent on the first day as the usual way to a live model; extended by the author to an own teacher (above). |
+| Synthetic music first, then real | Known from the literature [8], proposed by an agent, confirmed by our transfer test, made the general strategy by the author. |
+| Train for what has no labels | An agent offered it as the second of two options and recommended the other. The author chose this one, and it became the core of the model. |
+| Decoys: a rise that leads to nothing | On a list of difficult cases by another assistant, brought in by the author, built by agents. |
+
+**Ideas of the agents:** the network with two speeds and the repetition sensor, separate networks for beat and behaviour, the simulated microphone, tension as a sum of devices, soft targets that allow a delay, hidden controls and trust weights, the live decoder, masking unsure moments of the beat teacher, the
+noise ceiling, and limits fixed before a test. Agents also found the RWC and TU Delft data.
+
+None of the building blocks is new in itself; section 2 names the sources we know.
+
+**The main decisions** were the author's: the change from energy to patterns, the generator, no instruments, which version felt right, dropping the melody and special-sound line, freezing the model, and keeping the smaller beat network of our own although a public one is better on some genres. Within
+these limits the agents decided a lot on their own, for example the architecture of v4 in one evening with nothing but a goal and a deadline.
+
+### 11.2 Setup
+
+* **One lead agent in one long conversation** with the author (18 to 25 December, about 285 runs, the first ones about the light software itself), in the coding environment Claude Code inside the desktop app T3 Code, with access to the files, the shell and the web of one laptop. It ran on Claude Fable 5.2 and Claude Opus 5.5 / 5.6 (Anthropic), for three runs on GPT-6.3 Astra (OpenAI).
+* **130 delegated tasks** to other agents: 69 to Claude Opus, 23 to Claude Fable, 31 to GPT-6.3 Astra, 7 to smaller models. 96 were completed, 22 failed (usage limits, network), 12 were cancelled. They usually worked in a folder of their own and knew only their brief, not the conversation.
+* **Memory outside the conversation.** Agents forget and break off. Every work stream therefore kept a status file with results, open points and the exact commands to resume; long jobs could be continued, and rules that applied to all agents stood in one common brief.
+* **A second conversation** (25 to 26 December), which knew the first only from its log, took stock of the project, trained the beat network of v9.1 and built this repository.
+
+### 11.3 Prompting
+
+**Author to lead agent.** No prompt templates and no technical specifications: about 200 short messages in German, often dictated, with a median length of 18 words. They describe what was heard, what a person at the desk would do, and what to try next. For example: *"After a drop there are
+almost always two pattern switches."* From this the agent worked out that 31 % of the switches were second events on the same hump, and changed the decoder.
+
+**Lead agent to other agents.** The opposite: written briefs in English with a median of about 600 words. They had recurring parts: the goal *and the reason for it*; which files to read first; what is already known or ruled out; the exact scope and what must not be touched; how success is measured; limits (memory, licences, no publishing);
+and the request to report honestly what could not be verified.
+
+**Patterns that helped.** (a) *Independent answers first, discussion afterwards:* two reviewers from different companies each wrote a review without seeing the other, then exchanged up to three rounds until they agreed. (b) *Asking for an attack:* one agent was told to find the most likely way a plan fails.
+(c) *Not telling the expected answer* to an agent that checks something. (d) *Letting an agent say no:* the language model had to stop when it could not hear, instead of guessing.
+
+### 11.4 How ideas were tested
+
+1. **Research and proposal.** The agent answered with options, costs and a recommendation. The author chose.
+2. **The cheapest test that could prove the idea wrong,** before any training where possible. The value of the repetition sensor was first measured as a single untrained number; the language model first had to annotate 12 tracks with known answers.
+3. **A limit fixed beforehand** for larger steps. The teacher had to beat the live model clearly before it was allowed to label songs. A change to the beat training needed +0.05 and was dropped at +0.03. v9.1 missed its limit (0.75, reached 0.69); it was kept because it is better than its predecessor, and this report says so.
+4. **Measurement on songs the model had not seen,** always next to the previous version and to chance.
+5. **Listening.** The author played music of their choice through the viewer or live and described what was wrong. This found or made clear what the scores did not: double events, missing slow suspense, fills that never came (which led an agent to the error in their labels), builds that should climb steadily. Single impressions can mislead: one tension curve looked
+   better than another although both came from the same network. The author suspected the different starting point, and a measurement confirmed it.
+
+### 11.5 A typical iteration
+
+A round took between ten minutes and a night: *listening → description → proposal → decision → implementation by one or more agents → training → comparison → listening.* Two examples:
+
+* **v6 to v8, 22 to 24 December.** In the evening the author asked whether a language model could annotate the songs. A blind test followed at once, and about an hour later more than 100 songs were annotated. Four minutes of training on 87 of them showed a gain; 25 minutes gave less (too few songs). The next day the total rose to 587 songs, in an order chosen by an error
+  analysis; stems came in as a second source, and overnight a network five times larger was trained.
+* **The melody, 24 to 25 December.** The author wished for light that follows a recurring tune. Six attempts in about 30 hours each fixed the last complaint, mostly on the same song. The agent proposed a limit at which to stop; the author preferred to continue. In the end it worked on that song and unreliably on others, and was removed.
+
+The second example shows the main weakness of this way of working. Trying things is so cheap that one can go on for a long time without a reference that says whether it gets better. The two reviewers had advised on 20 December to record a blind reference by the author first. The tool was built, the session never took place. The expert marks of TU Delft filled the gap only for club music.
+
+### 11.6 Reliability of the agents' work
+
+Agents made errors that looked like results: labels more than half a second too early, thresholds chosen on the songs that were then reported, a claim that v8 was better at switches, which vanished on more songs. What helped were parity tests between implementations (590 automatic tests in the training code), hidden controls, and checks by agents that did not know the
+expected answer. One such agent compared this report with the raw data and found 44 points to correct, several of them flattering to us. The tables listed under "Reproducibility" can be recomputed with the published scripts; other numbers in the text come from the working notes. The author has not verified the code line by line, and readers should treat
+the results accordingly.
+
+## 12. Conclusion
 
 A useful live model for tension and change can be trained on a laptop, about eight hours for the released parts, without a single human annotation of these targets. For pattern switches, fills and releases, our reference can hardly tell better
 models apart any more, so better labels are worth more there than another version. For tension there is a clear gap to a model that hears the whole song, and we do not know yet how much of it a live model can close. The most
