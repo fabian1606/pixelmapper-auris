@@ -13,7 +13,7 @@ library_name: pixelmapper-auris
 
 # Pixelmapper Auris v9.1
 
-> Draft of the model card. **Not published.** For the training data see "Licence" below.
+> Research model with a technical report, not peer reviewed. For the training data see "Licence" below.
 
 A causal network with 2.9 million parameters that listens to music and outputs, 21.5 times per second: a **tension** curve (is something building up), moments of **change** (pattern switch, fill, something joins or drops out, release, section) with their size, a coarse song state, and
 **beat and downbeat**.
